@@ -130,15 +130,17 @@ export const services: Service[] = [
   {
     slug: "identite-visuelle-logo-tours",
     name: "Identité visuelle et logo",
-    title: "Création de logo et identité visuelle à Tours | FDA Studio",
+    title: "Graphiste à Tours : logo et identité visuelle | FDA Studio",
     description:
-      "Création de logo et d’identité visuelle à Tours, Orléans et Le Mans : logo, charte graphique, couleurs et déclinaisons pour vos supports, votre site et vos réseaux.",
+      "Graphiste à Tours, Orléans et Le Mans : création de logo, identité visuelle et charte graphique, déclinées sur vos supports, votre site et vos réseaux.",
     keywords: [
+      "graphiste Tours",
       "création logo Tours",
       "identité visuelle Tours",
       "agence communication Tours",
       "charte graphique Tours",
-      "graphiste Tours",
+      "graphiste Orléans",
+      "graphiste Le Mans",
       "refonte logo",
       "identité de marque Indre-et-Loire",
       "création logo Orléans",
@@ -146,17 +148,17 @@ export const services: Service[] = [
       "identité visuelle Orléans",
       "identité visuelle Le Mans",
     ],
-    h1: ["Identité visuelle et logo", "à Tours, Orléans et Le Mans"],
+    h1: ["Graphiste à Tours", "logo et identité visuelle, aussi à Orléans et au Mans"],
     headings: {
       offers: "Ce que nous créons pour votre image.",
       forWhom: "À qui s’adresse une identité visuelle.",
       steps: "Comment nous créons votre identité.",
       included: "Ce que comprend chaque identité visuelle.",
-      local: "Identité visuelle et logo à Tours, Orléans, Le Mans et partout en France.",
+      local: "Graphiste à Tours, Orléans, Le Mans et partout en France.",
       faq: "Questions fréquentes sur la création de logo.",
     },
     intro:
-      "Un logo, des couleurs, des typographies : c’est ce que vos clients retiennent avant même de lire ce que vous faites. FDA Studio crée l’identité visuelle des entreprises de Tours, d’Orléans, du Mans et de toute la France, puis la fait vivre partout où vos clients vous voient : site internet, réseaux sociaux, documents et supports imprimés.",
+      "Un logo, des couleurs, des typographies : c’est ce que vos clients retiennent avant même de lire ce que vous faites. En graphiste, FDA Studio crée l’identité visuelle des entreprises de Tours, d’Orléans, du Mans et de toute la France, puis la fait vivre partout où vos clients vous voient : site internet, réseaux sociaux, documents et supports imprimés.",
     serviceType: "Création d’identité visuelle et de logo",
     offers: [
       { title: "Création de logo", text: "Un logo pensé pour votre métier et vos clients, lisible en petit comme en grand, sur écran comme sur papier." },
@@ -195,15 +197,16 @@ export const services: Service[] = [
       { q: "Serai-je propriétaire de mon logo ?", a: "Les droits d’utilisation et les fichiers livrés sont précisés dans le devis, avant le début du travail. Vous savez dès le départ ce que vous pourrez faire de votre logo." },
       { q: "Pouvez-vous moderniser mon logo actuel ?", a: "Oui. Une refonte peut garder ce que vos clients reconnaissent déjà, tout en rendant votre image plus actuelle et plus lisible." },
       { q: "Faites-vous aussi le site internet ?", a: "Oui. C’est même l’intérêt de travailler avec un seul studio : l’identité visuelle et le site sont pensés ensemble, pour une image cohérente partout." },
+      { q: "Faut-il un graphiste ou une agence pour son logo ?", a: "Chez FDA Studio, c’est le même interlocuteur : le travail de graphiste (logo, couleurs, typographies, charte) et la suite, site internet et réseaux sociaux, sont pensés ensemble." },
       { q: "Travaillez-vous avec des entreprises d’Orléans et du Mans ?", a: "Oui. Nous créons des identités visuelles pour des entreprises de Tours, d’Orléans, du Mans et de toute la France, en visioconférence ou sur place." },
     ],
   },
   {
     slug: "agence-ia-tours",
     name: "Intégration de l’IA",
-    title: "Agence IA à Tours — Intégration de l’intelligence artificielle",
+    title: "Agence IA à Tours — Intégration de l’IA | FDA Studio",
     description:
-      "Agence IA à Tours : agents vocaux, chatbots, automatisation des e-mails et du CRM, lecture de documents. L’intelligence artificielle intégrée à votre entreprise.",
+      "Agence IA à Tours : agents vocaux, chatbots, automatisation des e-mails et du CRM, lecture de documents. L’intelligence artificielle dans votre entreprise.",
     keywords: [
       "agence IA Tours",
       "intégration intelligence artificielle entreprise",
@@ -296,12 +299,13 @@ export const services: Service[] = [
   {
     slug: "agent-vocal-chatbot-ia-tours",
     name: "Agent vocal et chatbot IA",
-    title: "Agent vocal et chatbot IA à Tours, Orléans, Le Mans | FDA Studio",
+    title: "Agent vocal, standard téléphonique et chatbot IA à Tours",
     description:
-      "Agents vocaux IA et chatbots IA pour les PME de Tours, Orléans et Le Mans : réponse aux appels et aux visiteurs, prise de rendez-vous, lien avec votre CRM.",
+      "Agent vocal et standard téléphonique IA, chatbot IA pour les PME de Tours, Orléans et Le Mans : appels pris, rendez-vous posés, demandes dans votre CRM.",
     keywords: [
       "agent vocal IA Tours",
       "chatbot IA Tours",
+      "standard téléphonique IA",
       "standard téléphonique IA Tours",
       "assistant vocal IA PME",
       "agent conversationnel entreprise Tours",
@@ -318,14 +322,14 @@ export const services: Service[] = [
       forWhom: "À qui s’adressent un agent vocal et un chatbot IA.",
       steps: "Comment se passe l’installation.",
       included: "Ce que comprend chaque installation.",
-      local: "Agent vocal IA et chatbot IA à Tours, Orléans, Le Mans et partout en France.",
+      local: "Agent vocal, standard téléphonique IA et chatbot IA à Tours, Orléans, Le Mans et partout en France.",
       faq: "Questions fréquentes sur les agents vocaux et les chatbots IA.",
     },
     intro:
-      "Un appel pendant un rendez-vous, une question posée sur votre site à 21 h : quand personne ne répond, le client contacte quelqu’un d’autre. FDA Studio installe, pour les PME de Tours, d’Orléans et du Mans, des agents vocaux IA qui décrochent au nom de votre entreprise et des chatbots IA qui répondent aux visiteurs de votre site. Ils s’appuient sur vos informations, notent chaque demande et la transmettent à votre équipe.",
+      "Un appel pendant un rendez-vous, une question posée sur votre site à 21 h : quand personne ne répond, le client contacte quelqu’un d’autre. FDA Studio installe, pour les PME de Tours, d’Orléans et du Mans, des agents vocaux IA qui décrochent au nom de votre entreprise, comme un standard téléphonique IA, et des chatbots IA qui répondent aux visiteurs de votre site. Ils s’appuient sur vos informations, notent chaque demande et la transmettent à votre équipe.",
     serviceType: "Installation d’agents vocaux IA et de chatbots IA",
     offers: [
-      { title: "Agent vocal IA", text: "Il décroche quand vous ne pouvez pas, se présente au nom de votre entreprise, répond à partir de vos informations et note la demande." },
+      { title: "Agent vocal et standard téléphonique IA", text: "Il décroche quand vous ne pouvez pas, se présente au nom de votre entreprise, répond à partir de vos informations et note la demande." },
       { title: "Prise de rendez-vous par téléphone", text: "L’agent vocal propose un créneau ou réserve un rappel, selon les règles que vous fixez." },
       { title: "Chatbot IA sur votre site", text: "Il répond aux questions des visiteurs à toute heure, à partir de vos contenus, et recueille leurs coordonnées quand ils souhaitent être rappelés." },
       { title: "Lien avec votre CRM", text: "Chaque appel et chaque conversation arrivent dans votre outil, avec un résumé, prêts pour le rappel." },
@@ -358,6 +362,7 @@ export const services: Service[] = [
     areaServed: ["Tours", "Indre-et-Loire", "Orléans", "Loiret", "Le Mans", "Sarthe", "Centre-Val de Loire", "Pays de la Loire", "France"],
     faq: [
       { q: "Quelle différence entre un agent vocal IA et un chatbot IA ?", a: "L’agent vocal répond au téléphone, à la voix. Le chatbot répond par écrit aux visiteurs de votre site. Les deux s’appuient sur les mêmes informations et transmettent les demandes à votre équipe." },
+      { q: "Un agent vocal IA peut-il servir de standard téléphonique ?", a: "Oui, c’est son usage le plus courant : il décroche, se présente au nom de votre entreprise, renseigne, prend le message ou le rendez-vous et transmet la demande. Quand un appel demande une personne, il note les coordonnées et votre équipe rappelle." },
       { q: "L’agent peut-il dire n’importe quoi à mes clients ?", a: "Il répond à partir des informations que vous lui donnez et suit les règles fixées avec vous. Il ne donne pas de prix et ne s’engage pas à votre place : en cas de doute, il prend le message et vous le transmet." },
       { q: "Peut-on écouter l’agent vocal avant de se décider ?", a: "Oui. Une démonstration est disponible sur fdastudio.fr, et vous testez votre propre agent avant sa mise en service." },
       { q: "Combien coûte un agent vocal IA ou un chatbot IA ?", a: "Cela dépend du nombre d’appels, des outils à relier et de ce que l’agent doit faire. Après un premier échange, vous recevez un devis détaillé et gratuit." },
@@ -367,7 +372,7 @@ export const services: Service[] = [
   {
     slug: "developpement-application-tours",
     name: "Développement d’applications",
-    title: "Développement d’application mobile et web à Tours — FDA Studio",
+    title: "Application mobile et web sur mesure à Tours | FDA Studio",
     description:
       "Développement d’applications à Tours : applications mobiles iOS et Android, applications web et outils métiers sur mesure, de la maquette aux stores.",
     keywords: [
@@ -460,7 +465,7 @@ export const services: Service[] = [
   {
     slug: "crm-sur-mesure-tours",
     name: "CRM sur mesure",
-    title: "CRM sur mesure à Tours — Logiciel de suivi client | FDA Studio",
+    title: "CRM sur mesure à Tours — Suivi client | FDA Studio",
     description:
       "CRM sur mesure à Tours : contacts, devis, relances, agenda et application iPhone, pensés pour votre façon de vendre. Agent vocal et IA branchés. Devis gratuit.",
     keywords: [
@@ -528,18 +533,18 @@ export const services: Service[] = [
   {
     slug: "referencement-naturel-tours",
     name: "Référencement naturel (SEO)",
-    title: "Référencement naturel à Tours — Agence SEO et local | FDA Studio",
+    title: "Agence SEO à Tours — Référencement naturel | FDA Studio",
     description:
-      "Référencement naturel à Tours : audit SEO, corrections techniques, contenus, fiche Google Business et visibilité dans les réponses des IA. Sans promesse de position.",
+      "Agence SEO à Tours : audit, corrections techniques, contenus, fiche Google Business et visibilité dans les réponses des IA. Sans promesse de position.",
     keywords: [
-      "référencement naturel Tours",
       "agence SEO Tours",
+      "référencement naturel Tours",
       "référencement local Tours",
       "audit SEO",
       "référencement Google Business Profile",
       "visibilité IA GEO",
     ],
-    h1: ["Référencement naturel", "à Tours et en Touraine"],
+    h1: ["Agence SEO à Tours", "référencement naturel et local en Touraine"],
     headings: {
       offers: "Ce que nous faisons pour votre référencement.",
       forWhom: "À qui s’adresse notre accompagnement SEO.",
