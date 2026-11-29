@@ -17,6 +17,8 @@ export const site = {
     siren: "133185223",
     siret: "133 185 223 00012",
     euid: "FR3701.133185223",
+    /** Numéro D-U-N-S (Dun & Bradstreet), donné par Antoine le 29/11/2026. */
+    duns: "290046621",
     /** Numéro de TVA intracommunautaire : vide tant qu'il n'est pas confirmé par l'administration (rien n'est alors affiché ni déclaré). */
     vat: "FR71133185223",
     director: "Antoine Donabella",

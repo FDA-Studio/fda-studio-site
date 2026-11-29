@@ -71,9 +71,11 @@ export const organizationJsonLd = {
   slogan: site.tagline,
   foundingDate: site.founded,
   knowsLanguage: "fr",
+  duns: site.company.duns,
   identifier: [
     { "@type": "PropertyValue", propertyID: "SIREN", value: site.company.siren },
     { "@type": "PropertyValue", propertyID: "SIRET", value: site.company.siret.replace(/\s/g, "") },
+    { "@type": "PropertyValue", propertyID: "DUNS", value: site.company.duns },
   ],
   address: {
     "@type": "PostalAddress",

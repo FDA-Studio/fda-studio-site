@@ -148,6 +148,7 @@ export default function AboutPage() {
               ["Groupe", site.group.name],
               ["Adresse", c.address],
               ["Immatriculation", c.rcs],
+              ["Numéro D-U-N-S", c.duns],
               ["Zone d’intervention", "Tours et la Touraine, Orléans, Le Mans et toute la France"],
             ].map(([k, v]) => (
               <div key={k} className="contents">
