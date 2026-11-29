@@ -219,9 +219,9 @@ export const localPages: Service[] = [
   {
     slug: "agent-vocal-artisans-tours",
     name: "Agent vocal pour artisans",
-    title: "Agent vocal pour artisans à Tours, Orléans, Le Mans | FDA Studio",
+    title: "Agent vocal pour artisans à Tours, Orléans, Le Mans",
     description:
-      "Un agent vocal IA qui répond quand vous êtes sur un chantier : demande comprise, rendez-vous pris, résumé envoyé. Pour les artisans de Tours, Orléans et Le Mans.",
+      "Un agent vocal IA qui répond quand vous êtes sur un chantier : demande comprise, rendez-vous pris, résumé envoyé. Artisans de Tours, Orléans et Le Mans.",
     keywords: ["agent vocal artisan", "standard téléphonique artisan Tours", "secrétariat téléphonique artisan", "agent vocal IA Orléans", "répondeur intelligent artisan Le Mans", "prise de rendez-vous automatique"],
     h1: ["Agent vocal pour artisans", "à Tours, Orléans et Le Mans"],
     headings: {
@@ -268,7 +268,7 @@ export const localPages: Service[] = [
   {
     slug: "site-internet-restaurant-tours",
     name: "Site internet pour restaurant",
-    title: "Site internet pour restaurant à Tours, Orléans et Le Mans — FDA Studio",
+    title: "Site internet pour restaurant à Tours, Orléans, Le Mans",
     description:
       "Site internet pour restaurants, bars et traiteurs à Tours, Orléans et Le Mans : carte à jour, réservation, horaires, avis Google et agent vocal au téléphone.",
     keywords: ["site internet restaurant Tours", "création site restaurant Orléans", "site restaurant Le Mans", "réservation en ligne restaurant", "agent vocal restaurant", "site web bar traiteur"],
@@ -317,7 +317,7 @@ export const localPages: Service[] = [
   {
     slug: "ia-professions-liberales-tours",
     name: "IA pour cabinets et professions libérales",
-    title: "IA pour cabinets et professions libérales à Tours, Orléans, Le Mans",
+    title: "IA pour professions libérales à Tours, Orléans, Le Mans",
     description:
       "Agent vocal, prise de rendez-vous, tri des e-mails, préparation des documents : l’IA pour les cabinets de Tours, Orléans et Le Mans, sans perdre la main.",
     keywords: ["IA cabinet comptable Tours", "IA cabinet avocat Orléans", "agent vocal cabinet", "automatisation profession libérale", "prise de rendez-vous automatique cabinet", "intelligence artificielle Le Mans"],
@@ -366,7 +366,7 @@ export const localPages: Service[] = [
   {
     slug: "site-agence-immobiliere-tours",
     name: "Site et IA pour agences immobilières",
-    title: "Site internet et IA pour agence immobilière à Tours, Orléans, Le Mans",
+    title: "Site et IA pour agence immobilière à Tours, Orléans, Le Mans",
     description:
       "Site d’agence immobilière, mise en avant des biens, demandes d’estimation et agent vocal pour les appels : pour les agences de Tours, Orléans et Le Mans.",
     keywords: ["site agence immobilière Tours", "création site immobilier Orléans", "site agence immobilière Le Mans", "agent vocal agence immobilière", "demande d’estimation en ligne", "IA immobilier"],

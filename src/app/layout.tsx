@@ -12,7 +12,7 @@ import { site } from "@/lib/site";
 export const metadata: Metadata = {
   metadataBase: new URL(site.url),
   title: {
-    default: "FDA Studio — Agence web et IA à Tours : sites, applications, IA",
+    default: "FDA Studio — Agence web et IA à Tours, Orléans, Le Mans",
     template: "%s | FDA Studio",
   },
   description: site.description,

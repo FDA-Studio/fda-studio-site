@@ -8,7 +8,7 @@ const path = "/rendez-vous/";
 export const metadata: Metadata = pageMeta({
   title: "Prendre rendez-vous avec une agence web à Tours",
   description:
-    "Réservez en ligne un appel ou une visio de 30 minutes avec Antoine, de FDA Studio, pour parler de votre site internet, de votre application ou de votre projet d’IA.",
+    "Réservez en ligne un appel ou une visio de 30 minutes avec Antoine, de FDA Studio, pour parler de votre site, de votre application ou de votre projet IA.",
   path,
   keywords: ["rendez-vous FDA Studio", "prendre rendez-vous agence web Tours", "visio agence web", "FDA Studio contact"],
 });
