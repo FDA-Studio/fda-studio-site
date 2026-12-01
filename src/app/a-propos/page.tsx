@@ -149,7 +149,7 @@ export default function AboutPage() {
               ["Adresse", c.address],
               ["Immatriculation", c.rcs],
               ["Numéro D-U-N-S", c.duns],
-              ["Zone d’intervention", "Tours et la Touraine, Orléans, Le Mans et toute la France"],
+              ["Zone d’intervention", "Tours et la Touraine, Orléans, Le Mans, Blois et toute la France"],
             ].map(([k, v]) => (
               <div key={k} className="contents">
                 <dt className="border-t border-line pt-4 text-sm text-muted sm:pb-4">{k}</dt>

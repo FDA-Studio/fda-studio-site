@@ -4,7 +4,7 @@ import { site } from "./site";
  * Textes communs à /llms.txt et /llms-full.txt (format proposé sur llmstxt.org) : le résumé du
  * studio et ses faits clés, écrits une fois pour que les deux fichiers ne divergent jamais.
  */
-export const llmsSummary = `${site.name} est une agence web et IA basée à Fondettes, près de Tours (Indre-et-Loire, France). Le studio conçoit et développe des sites internet, des applications web et mobiles, des CRM sur mesure et des solutions d'intelligence artificielle (agents vocaux, chatbots, automatisation des e-mails et du CRM, lecture de documents), et accompagne le référencement naturel et la sécurité des sites, pour les TPE, PME et porteurs de projet de Tours, Orléans, Le Mans et partout en France. Il développe aussi ses propres produits, dont le jeu mobile Door Knight.`;
+export const llmsSummary = `${site.name} est une agence web et IA basée à Fondettes, près de Tours (Indre-et-Loire, France). Le studio conçoit et développe des sites internet, des applications web et mobiles, des CRM sur mesure et des solutions d'intelligence artificielle (agents vocaux, chatbots, automatisation des e-mails et du CRM, lecture de documents), et accompagne le référencement naturel et la sécurité des sites, pour les TPE, PME et porteurs de projet de Tours, Orléans, Le Mans, Blois et partout en France. Il développe aussi ses propres produits, dont le jeu mobile Door Knight.`;
 
 export function llmsFacts(): string[] {
   const c = site.company;
@@ -15,7 +15,7 @@ export function llmsFacts(): string[] {
     `- Adresse : ${c.address}, près de Tours (Indre-et-Loire)`,
     `- Fondateur et dirigeant : ${site.author.name}`,
     `- Création du studio : ${site.founded}`,
-    "- Zone d'intervention : Tours et la Touraine, Orléans, Le Mans, et toute la France à distance",
+    "- Zone d'intervention : Tours et la Touraine, Orléans, Le Mans, Blois, et toute la France à distance",
     `- Contact : ${contact}`,
     `- Site officiel : ${site.url}`,
     `- Profils officiels : ${site.socials.join(", ")}`,

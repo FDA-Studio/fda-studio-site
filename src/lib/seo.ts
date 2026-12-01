@@ -95,6 +95,9 @@ export const organizationJsonLd = {
     { "@type": "City", name: "Saint-Cyr-sur-Loire" },
     { "@type": "City", name: "Chambray-lès-Tours" },
     { "@type": "City", name: "Amboise" },
+    { "@type": "City", name: "Saint-Avertin" },
+    { "@type": "City", name: "Saint-Pierre-des-Corps" },
+    { "@type": "City", name: "La Riche" },
     { "@type": "AdministrativeArea", name: "Indre-et-Loire" },
     { "@type": "AdministrativeArea", name: "Centre-Val de Loire" },
     // Villes visées par les pages locales /agence-web-orleans/ et /agence-web-le-mans/
@@ -102,6 +105,9 @@ export const organizationJsonLd = {
     { "@type": "AdministrativeArea", name: "Loiret" },
     { "@type": "City", name: "Le Mans" },
     { "@type": "AdministrativeArea", name: "Sarthe" },
+    // Blois, ajouté le 01/12/2026 (page /agence-web-blois/)
+    { "@type": "City", name: "Blois" },
+    { "@type": "AdministrativeArea", name: "Loir-et-Cher" },
     { "@type": "Country", name: "France" },
   ],
   knowsAbout: [

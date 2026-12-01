@@ -1,7 +1,7 @@
 import type { Service } from "./services";
 
 /**
- * Pages locales : une page par ville (Orléans, Le Mans) et une page par métier de client
+ * Pages locales : une page par ville (Orléans, Le Mans, Blois) et une page par métier de client
  * (Tours, Orléans, Le Mans). Même gabarit que les pages de service, contenu propre à chaque
  * public : jamais une copie où seule la ville change. Contenu factuel uniquement : aucun client,
  * chiffre, délai ou prix inventé. Tours est déjà couvert par les trois pages de service.
@@ -23,8 +23,8 @@ export const localPages: Service[] = [
     name: "Agence web et IA à Orléans",
     title: "Agence web et IA pour les entreprises d’Orléans — FDA Studio",
     description:
-      "Sites internet, applications et IA pour les entreprises d’Orléans et du Loiret : agent vocal, automatisation, site rapide et bien référencé. Devis gratuit.",
-    keywords: ["agence web Orléans", "création site internet Orléans", "agence IA Orléans", "agent vocal Orléans", "développement application Orléans", "site internet Loiret"],
+      "Sites internet, graphisme, référencement et IA pour les entreprises d’Orléans et du Loiret : site rapide, logo, agent vocal, automatisation. Devis gratuit.",
+    keywords: ["agence web Orléans", "création site internet Orléans", "graphiste Orléans", "agence SEO Orléans", "agence IA Orléans", "agent vocal Orléans", "développement application Orléans", "site internet Loiret"],
     h1: ["Agence web et IA", "pour les entreprises d’Orléans"],
     headings: {
       offers: "Ce que nous réalisons pour les entreprises d’Orléans.",
@@ -37,13 +37,14 @@ export const localPages: Service[] = [
     intro:
       "FDA Studio accompagne les entreprises d’Orléans et du Loiret dans leurs projets numériques : site internet, application mobile ou web, et intelligence artificielle intégrée au quotidien, comme un agent vocal qui répond au téléphone ou l’automatisation des tâches répétitives.",
     serviceType: "Agence web et intelligence artificielle",
-    areaServed: ["Orléans", "Olivet", "Saint-Jean-de-Braye", "Fleury-les-Aubrais", "Loiret", "Centre-Val de Loire"],
+    areaServed: ["Orléans", "Olivet", "Saint-Jean-de-Braye", "Fleury-les-Aubrais", "Saran", "Saint-Jean-de-la-Ruelle", "La Chapelle-Saint-Mesmin", "Loiret", "Centre-Val de Loire"],
     offers: [
       { title: "Site internet", text: "Site vitrine, boutique en ligne ou refonte : rapide, pensé pour le téléphone et construit pour être trouvé sur Google à Orléans." },
       { title: "Agent vocal", text: "Un assistant qui décroche quand vous ne pouvez pas, comprend la demande, prend le rendez-vous et vous transmet le résumé." },
       { title: "Automatisation", text: "Relances, devis, e-mails, saisie dans vos outils : les tâches qui reviennent chaque semaine, faites sans vous." },
       { title: "Application", text: "Application mobile ou outil web sur mesure pour vos clients ou votre équipe." },
-      { title: "Identité visuelle et logo", text: "Logo, charte graphique et supports aux couleurs de votre entreprise, pensés avec votre site pour une image cohérente partout." },
+      { title: "Graphiste : logo et identité visuelle", text: "Logo, charte graphique et supports aux couleurs de votre entreprise, pensés avec votre site pour une image cohérente partout." },
+      { title: "Référencement naturel (SEO)", text: "Audit, corrections techniques, contenus et fiche Google Business pour être trouvé quand on cherche votre métier à Orléans. Sans promesse de position." },
     ],
     steps: SHARED_STEPS,
     forWhom: [
@@ -59,11 +60,12 @@ export const localPages: Service[] = [
       "Vos données protégées et des accès qui restent à votre nom",
     ],
     local:
-      "Le studio est installé à Fondettes, près de Tours, et travaille avec les entreprises d’Orléans, d’Olivet, de Saint-Jean-de-Braye, de Fleury-les-Aubrais et de tout le Loiret. La plupart des échanges se font en visio ; nous nous déplaçons à Orléans quand le projet le demande.",
+      "Le studio est installé à Fondettes, près de Tours, et travaille avec les entreprises d’Orléans, d’Olivet, de Saint-Jean-de-Braye, de Fleury-les-Aubrais, de Saran, de Saint-Jean-de-la-Ruelle, de La Chapelle-Saint-Mesmin et de tout le Loiret. La plupart des échanges se font en visio ; nous nous déplaçons à Orléans quand le projet le demande.",
     faq: [
       { q: "Travaillez-vous vraiment avec des entreprises d’Orléans sans y avoir de bureau ?", a: "Oui. Les rendez-vous se font en visio ou sur place quand c’est utile, et tout le suivi se fait à distance. Vous avez un interlocuteur unique, joignable directement." },
       { q: "Combien coûte un projet ?", a: "Cela dépend de ce que vous voulez faire. Après un premier échange, vous recevez un devis détaillé et gratuit." },
       { q: "Mon site sera-t-il visible à Orléans sur Google ?", a: "Le référencement local est pris en compte dès la conception : contenus ciblés sur votre activité et votre zone, données structurées, fiche Google Business Profile reliée au site. Personne ne peut garantir une position, mais toutes les bases sont posées." },
+      { q: "Faites-vous le référencement et le graphisme pour des entreprises d’Orléans ?", a: "Oui. Le même interlocuteur crée votre logo et votre identité visuelle, construit le site et travaille son référencement sur les recherches locales d’Orléans et du Loiret." },
       { q: "Un agent vocal peut-il remplacer notre secrétariat ?", a: "Il prend en charge les appels simples et répétitifs (horaires, prise de rendez-vous, prise de message) et vous transmet le reste. Il complète une équipe plutôt qu’il ne la remplace." },
     ],
     demo: { href: "/#creations", label: "Voir les démos" },
@@ -73,8 +75,8 @@ export const localPages: Service[] = [
     name: "Agence web et IA au Mans",
     title: "Agence web et IA pour les entreprises du Mans — FDA Studio",
     description:
-      "Sites internet, applications et IA pour les entreprises du Mans et de la Sarthe : agent vocal, automatisation, site rapide et bien référencé. Devis gratuit.",
-    keywords: ["agence web Le Mans", "création site internet Le Mans", "agence IA Le Mans", "agent vocal Le Mans", "développement application Le Mans", "site internet Sarthe"],
+      "Sites internet, graphisme, référencement et IA pour les entreprises du Mans et de la Sarthe : site rapide, logo, agent vocal, automatisation. Devis gratuit.",
+    keywords: ["agence web Le Mans", "création site internet Le Mans", "graphiste Le Mans", "agence SEO Le Mans", "agence IA Le Mans", "agent vocal Le Mans", "développement application Le Mans", "site internet Sarthe"],
     h1: ["Agence web et IA", "pour les entreprises du Mans"],
     headings: {
       offers: "Ce que nous réalisons pour les entreprises du Mans.",
@@ -87,13 +89,14 @@ export const localPages: Service[] = [
     intro:
       "FDA Studio accompagne les entreprises du Mans et de la Sarthe : un site internet qui amène des demandes, une application quand il en faut une, et l’intelligence artificielle pour décharger l’équipe des appels et des tâches qui reviennent sans cesse.",
     serviceType: "Agence web et intelligence artificielle",
-    areaServed: ["Le Mans", "Allonnes", "Coulaines", "Arnage", "Sarthe", "Pays de la Loire"],
+    areaServed: ["Le Mans", "Allonnes", "Coulaines", "Arnage", "Changé", "Sargé-lès-le-Mans", "Sarthe", "Pays de la Loire"],
     offers: [
       { title: "Site internet", text: "Site vitrine, boutique en ligne ou refonte, rapide sur téléphone et préparé pour les recherches locales au Mans." },
       { title: "Agent vocal", text: "Les appels pris même quand l’équipe est occupée : demande comprise, rendez-vous posé, résumé envoyé." },
       { title: "Automatisation", text: "Devis, relances, comptes rendus, saisie dans le CRM : moins de copier-coller, plus de temps pour vos clients." },
       { title: "Application", text: "Application mobile ou outil interne sur mesure, relié à vos données." },
-      { title: "Identité visuelle et logo", text: "Un logo et une charte graphique qui vous ressemblent, déclinés sur votre site, vos réseaux et vos documents." },
+      { title: "Graphiste : logo et identité visuelle", text: "Un logo et une charte graphique qui vous ressemblent, déclinés sur votre site, vos réseaux et vos documents." },
+      { title: "Référencement naturel (SEO)", text: "Audit, corrections techniques, contenus et fiche Google Business pour apparaître quand on cherche votre métier au Mans. Sans promesse de position." },
     ],
     steps: SHARED_STEPS,
     forWhom: [
@@ -109,12 +112,63 @@ export const localPages: Service[] = [
       "Vos données protégées et des accès qui restent à votre nom",
     ],
     local:
-      "Le studio est installé à Fondettes, près de Tours, et travaille avec les entreprises du Mans, d’Allonnes, de Coulaines, d’Arnage et de toute la Sarthe. Les échanges se font surtout en visio ; nous nous déplaçons au Mans quand le projet le demande.",
+      "Le studio est installé à Fondettes, près de Tours, et travaille avec les entreprises du Mans, d’Allonnes, de Coulaines, d’Arnage, de Changé, de Sargé-lès-le-Mans et de toute la Sarthe. Les échanges se font surtout en visio ; nous nous déplaçons au Mans quand le projet le demande.",
     faq: [
       { q: "Pourquoi une agence de Touraine pour une entreprise du Mans ?", a: "Pour un interlocuteur unique qui maîtrise à la fois le site, l’application et l’intelligence artificielle. La distance ne change rien au suivi, qui se fait en visio et par téléphone, avec des déplacements quand c’est utile." },
       { q: "Combien coûte un projet ?", a: "Cela dépend de ce que vous voulez faire. Après un premier échange, vous recevez un devis détaillé et gratuit." },
       { q: "Pouvez-vous reprendre notre site existant ?", a: "Oui, en conservant les adresses des pages et le référencement déjà acquis." },
+      { q: "Faites-vous le référencement et le graphisme pour des entreprises du Mans ?", a: "Oui. Le même interlocuteur crée votre logo et votre identité visuelle, construit le site et travaille son référencement sur les recherches locales du Mans et de la Sarthe." },
       { q: "L’intelligence artificielle est-elle utile pour une petite entreprise ?", a: "Souvent oui, sur des tâches précises : répondre au téléphone, trier les e-mails, préparer des devis ou des comptes rendus. Nous commençons par ce qui vous fait perdre le plus de temps." },
+    ],
+    demo: { href: "/#creations", label: "Voir les démos" },
+  },
+  {
+    slug: "agence-web-blois",
+    name: "Agence web et graphiste à Blois",
+    title: "Agence web et graphiste à Blois — FDA Studio",
+    description:
+      "Sites internet, logo et identité visuelle, référencement et IA pour les entreprises de Blois et du Loir-et-Cher. Un seul interlocuteur, devis gratuit.",
+    keywords: ["agence web Blois", "création site internet Blois", "graphiste Blois", "agence SEO Blois", "agent vocal Blois", "site internet Loir-et-Cher"],
+    h1: ["Agence web et graphiste", "pour les entreprises de Blois"],
+    headings: {
+      offers: "Ce que nous réalisons pour les entreprises de Blois.",
+      forWhom: "Pour qui, dans le Loir-et-Cher.",
+      steps: "Comment nous travaillons ensemble.",
+      included: "Ce que comprend chaque projet.",
+      local: "Blois et le Loir-et-Cher.",
+      faq: "Questions fréquentes des entreprises de Blois.",
+    },
+    intro:
+      "Blois est sur la Loire, entre Tours et Orléans, deux villes où le studio travaille déjà. FDA Studio accompagne les entreprises de Blois et du Loir-et-Cher de la première image jusqu’aux outils du quotidien : logo et identité visuelle, site internet pensé pour être trouvé sur Google, et intelligence artificielle pour ne plus manquer un appel.",
+    serviceType: "Agence web, graphisme et intelligence artificielle",
+    areaServed: ["Blois", "Vineuil", "La Chaussée-Saint-Victor", "Saint-Gervais-la-Forêt", "Loir-et-Cher", "Centre-Val de Loire"],
+    offers: [
+      { title: "Site internet", text: "Site vitrine, réservation ou boutique en ligne : rapide sur téléphone, à jour, et construit pour les recherches locales à Blois." },
+      { title: "Graphiste : logo et identité visuelle", text: "Un logo, des couleurs et une charte graphique créés pour votre entreprise, puis déclinés sur le site, les réseaux et vos documents." },
+      { title: "Référencement naturel (SEO)", text: "Fiche Google Business, contenus et corrections techniques pour apparaître quand un client cherche votre métier à Blois. Sans promesse de position." },
+      { title: "Agent vocal et chatbot IA", text: "Les appels et les questions des visiteurs pris à toute heure : demande comprise, rendez-vous ou rappel noté, résumé transmis." },
+      { title: "Automatisation", text: "Devis, relances, e-mails et saisie dans vos outils : les tâches qui reviennent chaque semaine, faites sans vous." },
+    ],
+    steps: SHARED_STEPS,
+    forWhom: [
+      { title: "Hébergements, restaurants et activités de loisirs", text: "Une clientèle qui réserve depuis son téléphone, souvent la veille : des informations claires, des réservations simples et des réponses en dehors des heures d’ouverture." },
+      { title: "Artisans du Blésois", text: "Ne plus perdre une demande de devis pendant un chantier, et montrer vos réalisations à ceux qui cherchent un artisan près de chez eux." },
+      { title: "Commerces et entreprises de services", text: "Une image soignée, un site qui inspire confiance et des demandes qui arrivent directement dans vos outils." },
+    ],
+    included: [
+      "Un interlocuteur unique pour le logo, le site et la suite",
+      "Un design sur mesure, sans modèle recyclé",
+      "Un affichage pensé d’abord pour le téléphone",
+      "Les bases du référencement local : balises, données structurées, fiche Google à relier",
+      "Vos données protégées et des accès qui restent à votre nom",
+    ],
+    local:
+      "Le studio est installé à Fondettes, près de Tours, à environ une heure de Blois. Il travaille avec les entreprises de Blois, de Vineuil, de La Chaussée-Saint-Victor, de Saint-Gervais-la-Forêt et de tout le Loir-et-Cher, surtout en visio, et se déplace quand le projet le demande.",
+    faq: [
+      { q: "Pourquoi un studio de Touraine pour une entreprise de Blois ?", a: "Pour un seul interlocuteur qui fait à la fois le graphisme, le site et l’intelligence artificielle. Blois est à environ une heure du studio : le suivi se fait en visio et par téléphone, avec des rendez-vous sur place quand c’est utile." },
+      { q: "Combien coûte un projet ?", a: "Cela dépend de ce que vous voulez faire. Après un premier échange, vous recevez un devis détaillé et gratuit." },
+      { q: "Pouvez-vous créer seulement un logo ?", a: "Oui. Le logo et l’identité visuelle peuvent être un projet à part entière ; le site peut venir ensuite, dans la même charte." },
+      { q: "Mon site sera-t-il visible à Blois sur Google ?", a: "Le référencement local est prévu dès la conception : contenus ciblés sur votre activité et votre zone, données structurées, fiche Google Business Profile reliée au site. Personne ne peut garantir une position, mais toutes les bases sont posées." },
     ],
     demo: { href: "/#creations", label: "Voir les démos" },
   },
@@ -186,7 +240,7 @@ export const localPages: Service[] = [
     intro:
       "FDA Studio aide les entreprises du Mans et de la Sarthe à confier à l’intelligence artificielle les tâches qui leur prennent du temps sans créer de valeur : répondre au téléphone, trier les demandes, préparer les devis, relancer. Chaque outil est branché sur votre organisation actuelle et reste sous votre contrôle.",
     serviceType: "Intégration de l'intelligence artificielle",
-    areaServed: ["Le Mans", "Allonnes", "Coulaines", "Arnage", "Sarthe", "Pays de la Loire"],
+    areaServed: ["Le Mans", "Allonnes", "Coulaines", "Arnage", "Changé", "Sargé-lès-le-Mans", "Sarthe", "Pays de la Loire"],
     offers: [
       { title: "Agent vocal", text: "Les appels pris même quand l’atelier ou le bureau est occupé : demande comprise, rendez-vous posé, résumé envoyé." },
       { title: "Préparation des devis", text: "Les informations d’une demande sont réunies et un brouillon de devis est préparé pour validation." },

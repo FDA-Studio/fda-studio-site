@@ -91,7 +91,8 @@ export const services: Service[] = [
       "Le branchement de Google Search Console pour suivre votre présence sur Google",
     ],
     local:
-      "Le studio est installé à Fondettes, aux portes de Tours. Nous rencontrons volontiers les entreprises de Tours, Joué-lès-Tours, Saint-Cyr-sur-Loire, Chambray-lès-Tours, Amboise et du reste de l’Indre-et-Loire, et nous travaillons à distance avec des clients partout en France.",
+      "Le studio est installé à Fondettes, aux portes de Tours. Nous rencontrons volontiers les entreprises de Tours, Joué-lès-Tours, Saint-Cyr-sur-Loire, Saint-Avertin, Chambray-lès-Tours, Saint-Pierre-des-Corps, La Riche, Amboise et du reste de l’Indre-et-Loire, et nous travaillons à distance avec des clients partout en France.",
+    areaServed: ["Tours", "Joué-lès-Tours", "Saint-Cyr-sur-Loire", "Saint-Avertin", "Chambray-lès-Tours", "Saint-Pierre-des-Corps", "La Riche", "Fondettes", "Amboise", "Indre-et-Loire", "Centre-Val de Loire"],
     faq: [
       {
         q: "Combien coûte la création d’un site internet ?",
@@ -141,6 +142,7 @@ export const services: Service[] = [
       "charte graphique Tours",
       "graphiste Orléans",
       "graphiste Le Mans",
+      "graphiste Blois",
       "refonte logo",
       "identité de marque Indre-et-Loire",
       "création logo Orléans",
@@ -259,7 +261,8 @@ export const services: Service[] = [
       "Un suivi régulier de la qualité des réponses et des coûts",
     ],
     local:
-      "Basé à Fondettes, près de Tours, le studio accompagne les PME, artisans, commerces et professions libérales de Touraine, ainsi que des entreprises partout en France à distance. Les données sont traitées dans le respect du RGPD et les choix de fournisseurs d’IA vous sont expliqués.",
+      "Basé à Fondettes, près de Tours, le studio accompagne les PME, artisans, commerces et professions libérales de Tours, Joué-lès-Tours, Saint-Cyr-sur-Loire, Saint-Avertin, Chambray-lès-Tours et de toute la Touraine, ainsi que des entreprises partout en France à distance. Les données sont traitées dans le respect du RGPD et les choix de fournisseurs d’IA vous sont expliqués.",
+    areaServed: ["Tours", "Joué-lès-Tours", "Saint-Cyr-sur-Loire", "Saint-Avertin", "Chambray-lès-Tours", "Saint-Pierre-des-Corps", "La Riche", "Fondettes", "Amboise", "Indre-et-Loire", "Centre-Val de Loire"],
     faq: [
       {
         q: "L’IA est-elle adaptée à une petite entreprise ?",
@@ -539,6 +542,8 @@ export const services: Service[] = [
     keywords: [
       "agence SEO Tours",
       "référencement naturel Tours",
+      "agence SEO Orléans",
+      "agence SEO Le Mans",
       "référencement local Tours",
       "audit SEO",
       "référencement Google Business Profile",
@@ -586,7 +591,8 @@ export const services: Service[] = [
       "Un compte rendu qui distingue ce qui est mesuré de ce qui est estimé",
     ],
     local:
-      "Le studio est installé à Fondettes, près de Tours. Nous travaillons le référencement local d’entreprises de Tours et de Touraine, et à distance pour Orléans, Le Mans et le reste de la France.",
+      "Le studio est installé à Fondettes, près de Tours. Nous travaillons le référencement local d’entreprises de Tours, Joué-lès-Tours, Saint-Cyr-sur-Loire, Saint-Avertin, Chambray-lès-Tours et de toute la Touraine, et à distance pour Orléans, Le Mans, Blois et le reste de la France.",
+    areaServed: ["Tours", "Joué-lès-Tours", "Saint-Cyr-sur-Loire", "Saint-Avertin", "Chambray-lès-Tours", "Indre-et-Loire", "Orléans", "Loiret", "Le Mans", "Sarthe", "Blois", "Loir-et-Cher"],
     faq: [
       { q: "Pouvez-vous garantir la première place sur Google ?", a: "Non, et personne ne le peut honnêtement : Google décide seul de son classement. Nous mettons en place tout ce qui dépend de vous et nous mesurons les progrès dans votre Search Console." },
       { q: "Combien de temps avant de voir des résultats ?", a: "Les corrections techniques peuvent jouer en quelques semaines ; les contenus et la notoriété demandent généralement plusieurs mois. Un site neuf part de zéro et doit d’abord gagner la confiance de Google." },
