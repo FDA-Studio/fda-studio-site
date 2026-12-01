@@ -26,7 +26,7 @@ Le plus récent en haut. Une ligne par passage de l'agent, un bloc par rapport m
 
 - 2026-12-01 (mardi, passage planifié, tâche du Bureau) — Article « Combien coûte un site e-commerce en 2026 ? Prix,
   abonnements et frais » (slug prix-site-e-commerce ; mot-clé principal : prix site e-commerce ; ~1 350 mots ;
-  PR #107). Anti-doublon : 11 articles existants, aucune PR ouverte ; voisin prix-site-vitrine (autre question),
+  PR #107 fusionnée, en ligne vers 08:54 UTC). Anti-doublon : 11 articles existants, aucune PR ouverte ; voisin prix-site-vitrine (autre question),
   lié. Cite Tours, Orléans et Le Mans avec liens vers les pages locales. Sources ouvertes le 01/12 : baromètre
   La Fabrique du Net (mis à jour le 22/10/2026, 4 050 budgets : médiane e-commerce 10 000 €, 3 000–40 000 € ; par
   outil WooCommerce 4 000 €, Shopify 15 000 €, PrestaShop 20 000 €), tarifs Shopify France et Stripe France,
