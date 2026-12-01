@@ -30,7 +30,7 @@ export const WORLD_SECTIONS: WorldSection[] = [
     accent: "#2f5bff",
     eyebrow: "Sites, identité visuelle, applications, IA",
     title: "Agence web et IA",
-    body: "Tours, Orléans, Le Mans et partout en France.",
+    body: "Tours, Orléans, Le Mans, Blois et partout en France.",
     tags: [],
   },
   {
