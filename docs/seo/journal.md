@@ -2,6 +2,42 @@
 
 Le plus récent en haut. Une ligne par passage de l'agent, un bloc par rapport mensuel.
 
+### Rapport mensuel — novembre 2026 (rédigé le mardi 1er décembre)
+
+- **Articles publiés** : 11 en novembre (domaine enregistré le 07/11), plus « Combien coûte un site e-commerce
+  en 2026 ? » le 01/12. Rythme normal de 2 par semaine, dépassé deux fois à la demande d'Antoine (15/11 et 20/11).
+  Répartition : 5 sites internet (dont 2 études de cas), 4 IA et agents vocaux, 1 application, 1 automatisation.
+- **Pages** : 36 adresses au plan du site au 01/12 (8 au 10/11) : services CRM, référencement, sécurité, identité
+  visuelle, agent vocal et chatbot ; pages locales Orléans, Le Mans et Blois ; 4 pages métiers ; /a-propos/,
+  /rendez-vous/. Mentions légales désormais indexables.
+- **Search Console** (rapport hebdomadaire du 30/11, fenêtre 21–27/11) : 166 impressions et 11 clics contre 17 et 3
+  la semaine précédente ; premières requêtes hors marque (≈ 80 impressions), aucun clic hors marque ; aucune des
+  recherches suivies (« agence web Tours », « … Orléans », « … Le Mans ») n'apparaît encore, sauf « agence ia tours »
+  (position moyenne 74,5). Pages indexées par Google : 27 au 27/11 (13 au 20/11). Bing : accueil seule au 27/11.
+- **IA** : robots IA autorisés, /llms.txt et /llms-full.txt en ligne, identité de l'entreprise renforcée
+  (désambiguïsation avec la FDA américaine, SIREN, D-U-N-S). Les assistants répondent juste sur « Qu'est-ce que
+  FDA Studio ? » mais ne citent pas encore le studio sur « meilleures agences web à Tours » (relevé du 20/11).
+- **Hors site** (actions d'Antoine) : fiche Google Business validée le 25/11 (1 avis), Bing Places en attente du
+  courrier, annuaires remplis (Sortlist, La Fabrique du Net, PagesJaunes en modération…). Liens entrants : 1 seul
+  selon OpenSEO au 29/11 : c'est le principal frein.
+- **Priorités de décembre** : avis Google de clients réels ; liens locaux (partenaires de Tours, annuaires validés) ;
+  2 articles par semaine en alternant les sujets d'intention d'achat (CRM sur mesure, fiche Google Business,
+  sécuriser son site, Orléans et Le Mans) ; activer une mesure des visites et des demandes (toujours absente).
+
+- 2026-12-01 (mardi, passage planifié, tâche du Bureau) — Article « Combien coûte un site e-commerce en 2026 ? Prix,
+  abonnements et frais » (slug prix-site-e-commerce ; mot-clé principal : prix site e-commerce ; ~1 350 mots ;
+  PR #107). Anti-doublon : 11 articles existants, aucune PR ouverte ; voisin prix-site-vitrine (autre question),
+  lié. Cite Tours, Orléans et Le Mans avec liens vers les pages locales. Sources ouvertes le 01/12 : baromètre
+  La Fabrique du Net (mis à jour le 22/10/2026, 4 050 budgets : médiane e-commerce 10 000 €, 3 000–40 000 € ; par
+  outil WooCommerce 4 000 €, Shopify 15 000 €, PrestaShop 20 000 €), tarifs Shopify France et Stripe France,
+  Service Public F37351 (CGV, 15 000 €), baromètre France Num 2026 (A19079 : 46 % et 17 %).
+  Audit : 38 pages construites, un title, une meta description et un seul H1 partout (hors fichier de
+  vérification Google), 42 liens internes sans erreur, BlogPosting et BreadcrumbList présents ; en ligne :
+  robots.txt avec le groupe des robots IA en `Allow: /` et le sitemap, /llms.txt et /llms-full.txt en 200,
+  sitemap en ligne de 35 adresses dont /agence-web-blois/ (200, un seul H1) ; dernier IndexNow vert (01/12, 04:41 UTC).
+  Accès direct à fdastudio.fr toujours refusé par le proxy de l'agent : vérifications en ligne via un service de
+  lecture de pages. Rapport mensuel de novembre ajouté ci-dessus.
+
 - 2026-11-27 (vendredi, passage planifié, tâche du Bureau) — Article P0 demandé par Antoine le 23/11 : « Créer le site
   internet de son entreprise à Tours : étapes, délais et préparation » (slug etapes-creation-site-internet-entreprise-tours ;
   mot-clé principal : étapes création site internet entreprise ; ~1 550 mots ; angle guide, renvoie vers
