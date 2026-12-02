@@ -38,9 +38,18 @@ export const site = {
    * /a-propos/. Ce sont les sources que citent ChatGPT et le mode IA de Google sur FDA Studio (relevé du 20/11/2026).
    */
   directories: [
+    { name: "Google Maps", url: "https://maps.google.com/?cid=483118133658845995" },
     { name: "Sortlist", url: "https://www.sortlist.fr/agency/fda-studio" },
     { name: "La Fabrique du Net", url: "https://www.lafabriquedunet.fr/agences/agence/fda-studio" },
   ] as { name: string; url: string }[],
+  /**
+   * Fiche Google Business Profile (place_id relevé le 02/12/2026). Le lien d'avis ouvre directement
+   * la fenêtre « Laisser un avis » de Google.
+   */
+  google: {
+    maps: "https://maps.google.com/?cid=483118133658845995",
+    review: "https://search.google.com/local/writereview?placeid=ChIJLUoiyyFZcAYRKwNJBWJhtAY",
+  },
   /** Auteur des articles de la rubrique Ressources (affiché et déclaré en données structurées). */
   author: { name: "Antoine Donabella", jobTitle: "Fondateur et dirigeant de FDA Studio" },
   /** Année de création du studio, telle que déclarée sur les fiches (décision d'Antoine, nov. 2026). */

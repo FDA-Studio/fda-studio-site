@@ -15,6 +15,9 @@ export function Footer() {
             {site.phone.display && (
               <a href={`tel:${site.phone.e164}`} className="link-line mt-3 block w-fit text-xl text-paper">{site.phone.display}</a>
             )}
+            <a href={site.google.review} target="_blank" rel="noopener noreferrer" className="link-line mt-3 block w-fit text-sm text-muted hover:text-paper">
+              Laisser un avis Google<span className="sr-only"> (nouvel onglet)</span>
+            </a>
             <PreferredSource className="mt-8" />
           </div>
         </div>
@@ -30,6 +33,7 @@ export function Footer() {
           <nav aria-label="Toutes les pages" className="pb-2 pt-3">
             <ul className="flex flex-wrap gap-x-6 gap-y-2 text-xs text-muted">
               <li><Link href="/creation-site-internet-tours/" className="link-line hover:text-paper">Création de site internet à Tours</Link></li>
+              <li><Link href="/agence-communication-tours/" className="link-line hover:text-paper">Agence de communication</Link></li>
               <li><Link href="/identite-visuelle-logo-tours/" className="link-line hover:text-paper">Identité visuelle et logo</Link></li>
               <li><Link href="/agence-ia-tours/" className="link-line hover:text-paper">Agence IA à Tours</Link></li>
               <li><Link href="/agent-vocal-chatbot-ia-tours/" className="link-line hover:text-paper">Agent vocal et chatbot IA</Link></li>
