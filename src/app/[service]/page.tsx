@@ -105,7 +105,7 @@ export default async function ServicePage({ params }: Props) {
       <section aria-labelledby="service-title" className="service-hero">
         <picture aria-hidden>
           <source media="(max-width: 860px)" srcSet={asset(`/world/frames/n${visual.scene}/130.webp`)} />
-          <img src={asset(`/world/frames/d${visual.scene}/130.webp`)} alt="" width={1920} height={1080} fetchPriority="high" decoding="async" className="service-hero__img" />
+          <img src={asset(`/world/frames/d${visual.scene}/130.webp`)} alt={`Studio FDA Studio en 3D, la nuit : ${s.name}`} width={1920} height={1080} fetchPriority="high" decoding="async" className="service-hero__img" />
         </picture>
         <div className="service-hero__shade" aria-hidden />
         <div className="wrap relative">
