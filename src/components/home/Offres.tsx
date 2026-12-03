@@ -7,7 +7,6 @@ const offres = [
   { visual: "vitrine" as OffreVisualKind, title: "Site vitrine", text: "Présenter votre entreprise, vos services et vos réalisations, avec un formulaire de contact qui fonctionne.", href: "/creation-site-internet-tours/" },
   { visual: "ecommerce" as OffreVisualKind, title: "Site e-commerce", text: "Vendre en ligne avec un catalogue, un paiement sécurisé et une gestion des commandes simple.", href: "/creation-site-internet-tours/" },
   { visual: "landing" as OffreVisualKind, title: "Landing page et refonte", text: "Une page pour une offre ou une campagne, ou un site existant modernisé sans perdre son référencement.", href: "/creation-site-internet-tours/" },
-  { visual: "communication" as OffreVisualKind, title: "Communication et réseaux sociaux", text: "Des visuels et des contenus cohérents avec votre image, pour vos réseaux, vos campagnes et vos documents.", href: "/agence-communication-tours/" },
   { visual: "applications" as OffreVisualKind, title: "Applications mobiles et web", text: "Des applications pour vos clients ou vos équipes, sur iPhone, Android et navigateur.", href: "/developpement-application-tours/" },
 ];
 
@@ -26,9 +25,9 @@ export function Offres() {
             Identité visuelle, site vitrine, e‑commerce : tout ce qu’il faut pour être trouvé et choisi, conçu sur mesure par le studio.
           </p>
         </div>
-        <ul className="mt-14 grid gap-px overflow-hidden rounded-[1.5rem] border border-line bg-line md:mt-20 md:grid-cols-2 lg:grid-cols-3">
+        <ul className="mt-14 grid gap-px overflow-hidden rounded-[1.5rem] border border-line bg-line md:mt-20 md:grid-cols-2 lg:grid-cols-6">
           {offres.map((o, i) => (
-            <li key={o.title} className="bg-ink">
+            <li key={o.title} className={`bg-ink ${i < 3 ? "lg:col-span-2" : "lg:col-span-3"} ${i === offres.length - 1 ? "md:col-span-2 lg:col-span-3" : ""}`}>
               <Link href={o.href} className="offer-card group flex h-full flex-col p-6 md:p-8">
                 <OffreVisual kind={o.visual} />
                 <span className="tabular mt-6 text-sm text-accent-bright" aria-hidden>{String(i + 1).padStart(2, "0")}</span>

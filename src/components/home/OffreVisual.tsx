@@ -5,10 +5,10 @@ import { asset } from "@/lib/site";
  * Scènes des cartes d'offres de l'accueil : chacune montre concrètement le métier.
  * Identité : la charte de FDA Studio. Vitrine : le site réalisé pour Alexandra Degans
  * (accord pour apparaître en réalisation). Refonte : avant / après, avec une page du studio.
- * E-commerce, publication et application : maquettes avec données d'exemple.
+ * E-commerce et application : maquettes avec données d'exemple.
  * Purement décoratives (aria-hidden) ; légère animation au survol (voir .ov dans globals.css).
  */
-export type OffreVisualKind = "identite" | "vitrine" | "ecommerce" | "landing" | "communication" | "applications";
+export type OffreVisualKind = "identite" | "vitrine" | "ecommerce" | "landing" | "applications";
 
 const Bar = ({ url }: { url?: string }) => (
   <div className="ov-browser__bar">
@@ -119,34 +119,6 @@ export function OffreVisual({ kind }: { kind: OffreVisualKind }) {
                 className="ov-shot"
               />
             </div>
-          </div>
-        </div>
-      )}
-
-      {kind === "communication" && (
-        <div className="ov-post">
-          <div className="ov-post__head">
-            <span className="ov-post__avatar">
-              <Logo variant="symbol" decorative className="h-2.5 w-auto text-white" />
-            </span>
-            <strong>fda_studio_fr</strong>
-            <small>···</small>
-          </div>
-          <div className="ov-post__img">
-            <img
-              src={asset("/media/realisations/site-kinesiologue-chambery-version-mobile-fda-studio.webp")}
-              alt=""
-              width={780}
-              height={1688}
-              loading="lazy"
-              decoding="async"
-            />
-            <span className="ov-post__caption">Nouveau site en ligne</span>
-          </div>
-          <div className="ov-post__actions">
-            <span className="ov-post__heart">♥</span>
-            <i className="ov-post__icon ov-post__icon--bubble" />
-            <i className="ov-post__icon ov-post__icon--share" />
           </div>
         </div>
       )}
