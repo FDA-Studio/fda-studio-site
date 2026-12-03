@@ -152,18 +152,16 @@ export function World() {
         requestAnimationFrame(tick);
       };
       requestAnimationFrame(tick);
-      // Avant d’ouvrir les portes : tous les sons, le premier film, et assez des suivants pour que,
-      // au débit mesuré, chaque film soit arrivé avant sa scène (tampon, voir preloadFrames). Le
-      // reste continue de charger pendant le vol :
-      // la musique démarre à l'instant du clic « Entrer avec le son ».
-      Promise.all([
-        world.preload((p) => {
-          // ~1 200 fichiers : on ne redessine l'écran d'arrivée qu'à chaque pour cent gagné
-          const pct = Math.floor(p * 100) / 100;
-          if (!disposed && pct !== lastPct) { lastPct = pct; setProgress(pct); }
-        }),
-        getSound().prefetch(),
-      ]).then(() => { if (!disposed) { setProgress(1); setReady(true); } });
+      // Avant d’ouvrir les portes : le premier film, et sur une connexion lente le suivant (tampon,
+      // voir preloadFrames). Le reste se charge après le clic « Entrer ».
+      // Les sons courts se préchargent en parallèle mais n'empêchent plus l'ouverture des portes :
+      // seul le film compte (l'activation du son charge ce qui manque, voir sound.ts).
+      void getSound().prefetch();
+      world.preload((p) => {
+        // ~1 200 fichiers : on ne redessine l'écran d'arrivée qu'à chaque pour cent gagné
+        const pct = Math.floor(p * 100) / 100;
+        if (!disposed && pct !== lastPct) { lastPct = pct; setProgress(pct); }
+      }).then(() => { if (!disposed) { setProgress(1); setReady(true); } });
     })();
 
     return () => {

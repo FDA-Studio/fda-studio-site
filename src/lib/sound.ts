@@ -108,7 +108,10 @@ class SoundEngine {
    */
   prefetch(): Promise<void> {
     if (this.prefetched) return this.prefetched;
-    const keys = Object.keys(FILES) as (keyof typeof FILES)[];
+    // La nappe d'ambiance (1,3 Mo) n'est pas préchargée : elle ne part qu'au clic « Entrer avec le
+    // son », juste après le son d'ouverture. Avant, elle pesait 1,3 Mo sur chaque arrivée, même sans
+    // le son (PageSpeed : poids de la page et Speed Index).
+    const keys = (Object.keys(FILES) as (keyof typeof FILES)[]).filter((k) => k !== "ambient");
     this.prefetched = Promise.all(
       keys.map(async (key) => {
         if (this.buffers.has(key)) return;
