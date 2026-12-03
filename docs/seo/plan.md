@@ -85,15 +85,54 @@ quand le sujet est déjà couvert par un article (voir AGENT.md, étape 3).
 L'agent peut ajouter des sujets (en bas de la bonne section, statut `à faire`) quand une recherche
 montre une question fréquente des prospects, et l'indique dans sa PR. Il ne supprime pas de sujet.
 
-## Orléans et Le Mans — pages : agence-web-orleans, agence-web-le-mans (décision d'Antoine du 26/11/2026)
+## Articles locaux — le mardi, tournée Tours → Orléans → Le Mans → Blois (décision d'Antoine du 03/12/2026)
+
+Règles : voir AGENT.md, « Rythme : un article local, un article généraliste ». Jamais de mot-clé
+réservé aux pages (« agence web <ville> », « création site internet <ville> »…). Titres de travail :
+chaque fait (aide, date, chiffre) doit être vérifié sur une page officielle au moment d'écrire ;
+si ce n'est pas possible, changer d'angle ou écarter le sujet.
+
+### Tours et l'Indre-et-Loire
 
 | Prio | Sujet (titre de travail) | Mot-clé principal | Statut |
 | --- | --- | --- | --- |
-| P1 | Agence web à Orléans : comment choisir son prestataire | choisir agence web Orléans | à faire |
-| P1 | Agence web au Mans : les points à vérifier avant de signer | choisir agence web Le Mans | à faire |
-| P1 | Création de site internet à Orléans : prix et étapes en 2026 | création site internet Orléans | à faire |
-| P1 | Création de site internet au Mans : prix et étapes en 2026 | création site internet Le Mans | à faire |
-| P2 | Agent vocal IA pour les artisans d'Orléans et du Mans | agent vocal artisan | à faire |
+| P1 | Aides au numérique pour les TPE d'Indre-et-Loire et du Centre-Val de Loire : ce qui existe en 2026 | aide numérique TPE Centre-Val de Loire | à faire |
+| P2 | Commerçants de Tours : fiche Google, site et avis, ce qui fait vraiment venir des clients | visibilité commerce Tours | à faire |
+| P2 | Tourisme en Touraine : réservations directes pour les gîtes et chambres d'hôtes, sans commission | réservation directe gîte Touraine | à faire |
+
+### Orléans et le Loiret
+
+| Prio | Sujet (titre de travail) | Mot-clé principal | Statut |
+| --- | --- | --- | --- |
+| P1 | Artisans du Loiret : être trouvé sur Google quand on est sur les chantiers toute la journée | artisan Loiret Google | à faire |
+| P2 | Entreprises des parcs d'activités d'Orléans : recruter grâce à son site internet | recruter site internet Orléans | à faire |
+| P2 | Commerces d'Orléans : proposer la réservation ou la commande en ligne, par où commencer | commande en ligne commerce Orléans | à faire |
+
+### Le Mans et la Sarthe
+
+| Prio | Sujet (titre de travail) | Mot-clé principal | Statut |
+| --- | --- | --- | --- |
+| P1 | 24 Heures du Mans : préparer le site d'un hébergement ou d'un restaurant pour la clientèle internationale | site hébergement 24 Heures du Mans | à faire |
+| P1 | Aides au numérique pour les TPE de la Sarthe et des Pays de la Loire : ce qui existe en 2026 | aide numérique TPE Sarthe | à faire |
+| P2 | Garages et ateliers mécaniques de la Sarthe : ne plus perdre d'appels pendant les interventions | appels manqués garage | à faire |
+
+### Blois et le Loir-et-Cher
+
+| Prio | Sujet (titre de travail) | Mot-clé principal | Statut |
+| --- | --- | --- | --- |
+| P1 | Gîtes et hébergements autour de Blois et Chambord : réserver en direct sur son site | réservation directe gîte Loir-et-Cher | à faire |
+| P2 | Logistique et industrie autour de Blois et de Mer : un site qui aide à recruter | site recrutement entreprise Loir-et-Cher | à faire |
+| P2 | Aides au numérique pour les TPE du Loir-et-Cher : ce qui existe en 2026 | aide numérique TPE Loir-et-Cher | à faire |
+
+### Anciens sujets « Orléans et Le Mans » (26/11/2026)
+
+| Prio | Sujet | Mot-clé principal | Statut |
+| --- | --- | --- | --- |
+| P1 | Agence web à Orléans : comment choisir son prestataire | choisir agence web Orléans | écarté (mot-clé réservé à la page /agence-web-orleans/, décision du 03/12/2026) |
+| P1 | Agence web au Mans : les points à vérifier avant de signer | choisir agence web Le Mans | écarté (mot-clé réservé à la page /agence-web-le-mans/, décision du 03/12/2026) |
+| P1 | Création de site internet à Orléans : prix et étapes en 2026 | création site internet Orléans | écarté (mot-clé réservé aux pages de ville, décision du 03/12/2026) |
+| P1 | Création de site internet au Mans : prix et étapes en 2026 | création site internet Le Mans | écarté (mot-clé réservé aux pages de ville, décision du 03/12/2026) |
+| P2 | Agent vocal IA pour les artisans d'Orléans et du Mans | agent vocal artisan | doublon (voir la page /agent-vocal-artisans-tours/) |
 
 ## Identité visuelle — service : identite-visuelle-logo-tours
 
