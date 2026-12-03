@@ -10,7 +10,7 @@ import type { Service } from "./services";
 const CITIES = ["Tours", "Orléans", "Le Mans"];
 
 const SHARED_STEPS: Service["steps"] = [
-  { title: "Échange", text: "Un premier rendez-vous, sur place ou en visio, pour comprendre votre activité, vos clients et ce qui vous fait perdre du temps." },
+  { title: "Échange", text: "Un premier rendez-vous, en visio ou chez vous, pour comprendre votre activité, vos clients et ce qui vous fait perdre du temps." },
   { title: "Proposition", text: "Un devis détaillé et gratuit, avec ce qui sera fait, comment et dans quel ordre." },
   { title: "Réalisation", text: "Maquettes validées avant le développement, puis construction et tests sur mobile, tablette et ordinateur." },
   { title: "Mise en service", text: "Branchement de vos outils, réglages, vérifications, et une prise en main simple pour vous et votre équipe." },
@@ -62,7 +62,7 @@ export const localPages: Service[] = [
     local:
       "Le studio est installé à Fondettes, près de Tours, et travaille avec les entreprises d’Orléans, d’Olivet, de Saint-Jean-de-Braye, de Fleury-les-Aubrais, de Saran, de Saint-Jean-de-la-Ruelle, de La Chapelle-Saint-Mesmin et de tout le Loiret. La plupart des échanges se font en visio ; nous nous déplaçons à Orléans quand le projet le demande.",
     faq: [
-      { q: "Travaillez-vous vraiment avec des entreprises d’Orléans sans y avoir de bureau ?", a: "Oui. Les rendez-vous se font en visio ou sur place quand c’est utile, et tout le suivi se fait à distance. Vous avez un interlocuteur unique, joignable directement." },
+      { q: "Travaillez-vous vraiment avec des entreprises d’Orléans sans y avoir de bureau ?", a: "Oui. Les rendez-vous se font en visio, ou chez vous quand c’est utile, et tout le suivi se fait à distance. Vous avez un interlocuteur unique, joignable directement." },
       { q: "Combien coûte un projet ?", a: "Cela dépend de ce que vous voulez faire. Après un premier échange, vous recevez un devis détaillé et gratuit." },
       { q: "Mon site sera-t-il visible à Orléans sur Google ?", a: "Le référencement local est pris en compte dès la conception : contenus ciblés sur votre activité et votre zone, données structurées, fiche Google Business Profile reliée au site. Personne ne peut garantir une position, mais toutes les bases sont posées." },
       { q: "Faites-vous le référencement et le graphisme pour des entreprises d’Orléans ?", a: "Oui. Le même interlocuteur crée votre logo et votre identité visuelle, construit le site et travaille son référencement sur les recherches locales d’Orléans et du Loiret." },
@@ -165,7 +165,7 @@ export const localPages: Service[] = [
     local:
       "Le studio est installé à Fondettes, près de Tours, à environ une heure de Blois. Il travaille avec les entreprises de Blois, de Vineuil, de La Chaussée-Saint-Victor, de Saint-Gervais-la-Forêt et de tout le Loir-et-Cher, surtout en visio, et se déplace quand le projet le demande.",
     faq: [
-      { q: "Pourquoi un studio de Touraine pour une entreprise de Blois ?", a: "Pour un seul interlocuteur qui fait à la fois le graphisme, le site et l’intelligence artificielle. Blois est à environ une heure du studio : le suivi se fait en visio et par téléphone, avec des rendez-vous sur place quand c’est utile." },
+      { q: "Pourquoi un studio de Touraine pour une entreprise de Blois ?", a: "Pour un seul interlocuteur qui fait à la fois le graphisme, le site et l’intelligence artificielle. Blois est à environ une heure du studio : le suivi se fait en visio et par téléphone, avec des rendez-vous chez vous quand c’est utile." },
       { q: "Combien coûte un projet ?", a: "Cela dépend de ce que vous voulez faire. Après un premier échange, vous recevez un devis détaillé et gratuit." },
       { q: "Pouvez-vous créer seulement un logo ?", a: "Oui. Le logo et l’identité visuelle peuvent être un projet à part entière ; le site peut venir ensuite, dans la même charte." },
       { q: "Mon site sera-t-il visible à Blois sur Google ?", a: "Le référencement local est prévu dès la conception : contenus ciblés sur votre activité et votre zone, données structurées, fiche Google Business Profile reliée au site. Personne ne peut garantir une position, mais toutes les bases sont posées." },
@@ -262,7 +262,7 @@ export const localPages: Service[] = [
       "Des données traitées au strict nécessaire et des accès à votre nom",
     ],
     local:
-      "Le studio est installé à Fondettes, près de Tours, à un peu plus d’une heure d’Orléans par l’autoroute. Nous accompagnons les entreprises d’Orléans, d’Olivet, de Saint-Jean-de-Braye, de Saran, de Fleury-les-Aubrais et de tout le Loiret, en visio et sur place pour le lancement quand le projet le demande.",
+      "Le studio est installé à Fondettes, près de Tours, à un peu plus d’une heure d’Orléans par l’autoroute. Nous accompagnons les entreprises d’Orléans, d’Olivet, de Saint-Jean-de-Braye, de Saran, de Fleury-les-Aubrais et de tout le Loiret, en visio, et chez vous pour le lancement quand le projet le demande.",
     faq: [
       { q: "Faut-il de grandes quantités de données pour utiliser l’IA ?", a: "Non. Un agent vocal ou un chatbot fonctionne à partir de vos informations pratiques, de vos documents et de vos règles. Le diagnostic de départ permet de vérifier ce dont vous disposez." },
       { q: "Les appels et les données de mes clients sont-ils protégés ?", a: "Les données sont traitées au strict nécessaire, pour l’usage prévu, et vos clients sont informés qu’ils échangent avec un assistant. Nous vous aidons à le faire figurer dans votre politique de confidentialité." },
@@ -311,7 +311,7 @@ export const localPages: Service[] = [
       "Des données traitées au strict nécessaire et des accès à votre nom",
     ],
     local:
-      "Le studio est installé à Fondettes, près de Tours, à environ une heure du Mans par l’autoroute. Nous accompagnons les entreprises du Mans, d’Allonnes, de Coulaines, d’Arnage et de toute la Sarthe, en visio et sur place pour le lancement quand le projet le demande.",
+      "Le studio est installé à Fondettes, près de Tours, à environ une heure du Mans par l’autoroute. Nous accompagnons les entreprises du Mans, d’Allonnes, de Coulaines, d’Arnage et de toute la Sarthe, en visio, et chez vous pour le lancement quand le projet le demande.",
     faq: [
       { q: "L’IA va-t-elle remplacer mes salariés ?", a: "Elle prend en charge les tâches répétitives : décrocher pour un horaire, ressaisir une commande, relancer un devis. Vos équipes gardent les échanges et les décisions qui demandent du jugement." },
       { q: "Mes logiciels actuels sont-ils compatibles ?", a: "Dans la plupart des cas, oui, dès qu’ils proposent un export ou une API. Nous le vérifions pendant le diagnostic, avant tout engagement." },
@@ -360,7 +360,7 @@ export const localPages: Service[] = [
       "Des données d’appel protégées et conservées le temps nécessaire",
     ],
     local:
-      "Le studio est installé à Fondettes, près de Tours, et met en place l’agent vocal pour des artisans de Tours, d’Orléans, du Mans et de leurs alentours. La mise en place se fait à distance ; nous pouvons aussi nous rencontrer sur place.",
+      "Le studio est installé à Fondettes, près de Tours, et met en place l’agent vocal pour des artisans de Tours, d’Orléans, du Mans et de leurs alentours. La mise en place se fait à distance ; nous pouvons aussi venir vous rencontrer.",
     faq: [
       { q: "Mes clients sauront-ils qu’ils parlent à une IA ?", a: "Oui, l’agent se présente comme l’assistant de votre entreprise. Il est là pour ne pas laisser un appel sans réponse, et vous restez joignable pour les cas qui le demandent." },
       { q: "Faut-il changer de numéro ?", a: "Non. Les appels que vous ne prenez pas sont renvoyés vers l’agent, depuis votre numéro actuel." },
@@ -458,7 +458,7 @@ export const localPages: Service[] = [
       "Une prise en main simple pour toute l’équipe",
     ],
     local:
-      "Le studio est installé à Fondettes, près de Tours, et accompagne des cabinets de Tours, d’Orléans, du Mans et des villes voisines. La mise en place se fait surtout à distance, avec un premier rendez-vous sur place si vous le souhaitez.",
+      "Le studio est installé à Fondettes, près de Tours, et accompagne des cabinets de Tours, d’Orléans, du Mans et des villes voisines. La mise en place se fait surtout à distance, avec un premier rendez-vous chez vous si vous le souhaitez.",
     faq: [
       { q: "Nos données restent-elles confidentielles ?", a: "La confidentialité est un préalable : accès limités, données hébergées en Europe quand c’est possible, et aucune information transmise sans nécessité. Nous fixons ensemble ce que l’IA peut lire et ce qu’elle ne doit pas voir." },
       { q: "L’IA peut-elle envoyer des documents à nos clients ?", a: "Seulement si vous le décidez. Par défaut, elle prépare des brouillons que vous relisez et validez." },
