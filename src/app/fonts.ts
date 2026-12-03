@@ -2,14 +2,17 @@ import localFont from "next/font/local";
 
 /**
  * Polices de marque auto-hébergées (aucun appel externe, conforme RGPD) — Inter (OFL), IBM Plex Mono (OFL).
- * Chargées par next/font : le HTML annonce les fichiers dès le départ (preload), au lieu que le
- * navigateur les découvre dans la feuille de style (PageSpeed « Arborescence du réseau » :
- * HTML → CSS → police, 1,1 s). Le jeu latin étendu d'Inter reste en @font-face dans globals.css.
+ * Chargées par next/font pour la police de repli aux mêmes métriques (aucun saut à l'arrivée d'Inter).
+ * Pas de préchargement : essayé le 03/12/2026, les 80 Ko de polices disputaient la bande passante à la
+ * feuille de style sur la 4G lente simulée de PageSpeed (premier affichage mobile 1,1 → 1,9 s). Le texte
+ * s'affiche tout de suite dans la police de repli (display: swap). Le jeu latin étendu d'Inter reste en
+ * @font-face dans globals.css.
  */
 export const inter = localFont({
   src: [{ path: "../fonts/inter-latin-wght-normal.woff2", weight: "100 900", style: "normal" }],
   variable: "--font-inter",
   display: "swap",
+  preload: false,
   fallback: ["ui-sans-serif", "system-ui", "sans-serif"],
 });
 
@@ -20,5 +23,6 @@ export const plexMono = localFont({
   ],
   variable: "--font-plex",
   display: "swap",
+  preload: false,
   fallback: ["ui-monospace", "monospace"],
 });
