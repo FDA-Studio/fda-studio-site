@@ -362,7 +362,10 @@ export function mountScrollWorld(container, config) {
     // lançait ~1 200 requêtes d'office et PageSpeed (budget de 1 000 requêtes par analyse)
     // n'arrivait plus à lire robots.txt, llms.txt ni le manifeste ARD.
     const filmOf = jobs.map(([s]) => list.indexOf(s));
-    let limit = 1, running = 0, started = false;
+    // Téléphone : aucun film avant le premier geste (les scènes montrent leur image fixe jusqu'à
+    // l'arrivée de leur film). Décision d'Antoine (03/12/2026) pour le Speed Index mobile, que
+    // PageSpeed calcule en rejouant toutes les requêtes de la page sur une 4G lente simulée.
+    let limit = isMobile() ? 0 : 1, running = 0, started = false;
     const allowed = (k) => k < jobs.length && filmOf[k] < limit;
     const worker = () => {
       if (!alive || !allowed(next)) { running--; return Promise.resolve(); }
@@ -385,8 +388,8 @@ export function mountScrollWorld(container, config) {
     // Avant tout geste, jamais plus de PRE_GESTURE films (~390 requêtes) : sur une connexion
     // lente, les portes s'ouvrent quand même une fois ces films arrivés (les scènes suivantes
     // montrent leur affiche fixe le temps que leur film arrive).
-    // Téléphone : un seul film (réseau mobile souvent lent, et budget de PageSpeed mobile).
-    const PRE_GESTURE = isMobile() ? 1 : 2;
+    // Téléphone : aucun (voir plus haut).
+    const PRE_GESTURE = isMobile() ? 0 : 2;
     needMore = (req) => { const k = needAt.findIndex(n => n >= req); allowUpTo(Math.min(userReady ? list.length : PRE_GESTURE, k < 0 ? list.length : k + 1)); };
     capReached = () => !userReady && limit >= Math.min(PRE_GESTURE, list.length) && list.slice(0, limit).every(s => s.left === 0);
     // Les films ne démarrent qu'une fois la première affiche réellement peinte à l'écran

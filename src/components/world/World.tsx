@@ -153,7 +153,9 @@ export function World() {
       // l'arrivée. Le premier film (et, sur connexion lente, le suivant) se charge derrière l'écran
       // d'entrée ; tant qu'un film n'est pas arrivé, sa scène montre son image fixe. Le reste part au
       // clic « Entrer » (voir preloadFrames). Les sons courts se préchargent sans rien bloquer.
-      void getSound().prefetch();
+      // Téléphone : rien n'est préchargé avant le geste (sons compris) ; le son d'ouverture (17 Ko)
+      // arrive à l'instant du toucher sur « Entrer avec le son ».
+      if (!mobile) void getSound().prefetch();
       void world.preload();
     })();
 
