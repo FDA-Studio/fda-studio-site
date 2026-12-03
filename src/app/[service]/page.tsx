@@ -135,11 +135,11 @@ export default async function ServicePage({ params }: Props) {
       {visual.demo && (
         <section aria-labelledby="demo-title" className="section bg-graphite">
           <div className="wrap grid gap-10 lg:grid-cols-12 lg:items-center">
-            <div className="lg:col-span-5">
+            <div className="min-w-0 lg:col-span-5">
               <h2 id="demo-title" className="section-title">{visual.demo.title}</h2>
               <p className="mt-6 max-w-md text-lg text-soft">{visual.demo.text}</p>
             </div>
-            <div className="lg:col-span-7">
+            <div className="min-w-0 lg:col-span-7">
               <ServiceDemo kind={visual.demo.kind} />
             </div>
           </div>
@@ -217,10 +217,10 @@ export default async function ServicePage({ params }: Props) {
           <div className="md:col-span-6">
             <p className="text-lg leading-relaxed text-soft">{s.local}</p>
             {s.links && s.links.length > 0 && (
-              <ul className="mt-6 flex flex-wrap gap-x-6 gap-y-3 text-sm">
+              <ul className="mt-6 flex flex-wrap gap-x-6 gap-y-1 text-sm">
                 {s.links.map((l) => (
                   <li key={l.href}>
-                    <Link href={l.href} className="link-line text-paper">{l.label}</Link>
+                    <Link href={l.href} className="link-line inline-block py-2 text-paper">{l.label}</Link>
                   </li>
                 ))}
               </ul>

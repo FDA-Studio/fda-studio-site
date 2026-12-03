@@ -79,14 +79,16 @@ export function VoiceAgent() {
           {actions.map((a) => {
             const done = step >= a.at;
             return (
-              <li key={a.label} className={`flex items-center gap-2.5 transition-[opacity,transform] duration-500 ease-[var(--ease-out-expo)] ${done ? "translate-x-0 opacity-100" : "-translate-x-2 opacity-30"}`}>
+              <li key={a.label} className={`flex items-start gap-2.5 sm:items-center transition-[opacity,transform] duration-500 ease-[var(--ease-out-expo)] ${done ? "translate-x-0 opacity-100" : "-translate-x-2 opacity-30"}`}>
                 <span className={`grid h-4 w-4 shrink-0 place-items-center rounded-full transition-colors duration-300 ${done ? "bg-ok" : "border border-line-strong"}`}>
                   {done && (
                     <svg viewBox="0 0 24 24" className="crm-check h-2.5 w-2.5 fill-none stroke-ink" strokeWidth="3.4" aria-hidden><path d="M5 12.5l4.5 4.5L19 7.5" /></svg>
                   )}
                 </span>
-                <span className="text-[13px] text-paper">{a.label}</span>
-                <span className="ml-auto truncate pl-2 text-right text-[11px] tabular-nums text-muted">{a.detail}</span>
+                <span className="min-w-0 flex-1 sm:flex sm:items-center">
+                  <span className="block text-[13px] text-paper sm:whitespace-nowrap">{a.label}</span>
+                  <span className="block text-[11px] tabular-nums text-muted sm:ml-auto sm:truncate sm:pl-2 sm:text-right">{a.detail}</span>
+                </span>
               </li>
             );
           })}
