@@ -334,7 +334,7 @@ export function mountScrollWorld(container, config) {
       const req = required();
       // La barre ne recule jamais, même si le débit mesuré baisse en cours de route.
       shown = Math.max(shown, Math.min(1, got / Math.max(1, req)));
-      if (leadDone && got >= req - 1) { opened = true; onProgress && onProgress(1); resolveLead(); }
+      if (leadDone && (got >= req - 1 || capReached())) { opened = true; onProgress && onProgress(1); resolveLead(); }
       else {
         if (leadDone) {
           // Débit pas encore mesurable (premier film arrivé en moins de 0,8 s) : on réessaie dans
@@ -382,7 +382,12 @@ export function mountScrollWorld(container, config) {
     const allowUpTo = (n) => { if (n > limit) { limit = Math.min(n, list.length); pump(); } };
     unlockFrames = () => allowUpTo(list.length);
     // Connexion lente : l'ouverture demande plus d'un film en mémoire, on autorise ceux qu'il faut.
-    needMore = (req) => { const k = needAt.findIndex(n => n >= req); allowUpTo(k < 0 ? list.length : k + 1); };
+    // Avant tout geste, jamais plus de PRE_GESTURE films (~390 requêtes) : sur une connexion
+    // lente, les portes s'ouvrent quand même une fois ces films arrivés (les scènes suivantes
+    // montrent leur affiche fixe le temps que leur film arrive).
+    const PRE_GESTURE = 2;
+    needMore = (req) => { const k = needAt.findIndex(n => n >= req); allowUpTo(Math.min(userReady ? list.length : PRE_GESTURE, k < 0 ? list.length : k + 1)); };
+    capReached = () => !userReady && limit >= Math.min(PRE_GESTURE, list.length) && list.slice(0, limit).every(s => s.left === 0);
     // Les films ne démarrent qu'une fois la première affiche réellement peinte à l'écran
     // (chargée, puis une image d'affichage, plus une courte marge ; au plus 3 s) : sinon les
     // ~1 200 photogrammes lui disputent la bande passante et l'image principale arrive en dernier.
@@ -635,6 +640,7 @@ export function mountScrollWorld(container, config) {
   // (FDA) Préchargement par étapes (voir preloadFrames) : débloqué au premier geste du visiteur.
   let unlockFrames = () => {};
   let needMore = () => {};
+  let capReached = () => false;
 
   // Particles are a per-frame cost we can't afford alongside video scrubbing on a phone.
   seedParticles(particles, reduce || coarse);
