@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { World, WorldCopy } from "@/components/world/World";
 import { Creations } from "@/components/home/Creations";
+import { Offres } from "@/components/home/Offres";
 import { FinalCTA } from "@/components/home/FinalCTA";
 import { pageMeta } from "@/lib/seo";
 import { site } from "@/lib/site";
@@ -20,6 +21,7 @@ export default function HomePage() {
     <>
       <WorldCopy />
       <World />
+      <Offres />
       <Creations compact />
       <FinalCTA compact />
     </>
