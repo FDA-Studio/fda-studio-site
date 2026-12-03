@@ -27,11 +27,11 @@ export const aboutFaq: { q: string; a: string }[] = [
   },
   {
     q: "Où se trouve FDA Studio ?",
-    a: `Le studio est installé à ${c.address.replace(/, France$/, "")}, près de Tours. Le premier échange a lieu à Tours ou en visio, ce qui lui permet de travailler avec des entreprises de toute la France.`,
+    a: `Le studio est installé à ${c.address.replace(/, France$/, "")}, près de Tours. Le studio ne reçoit pas de public : Antoine vient chez vous dans tout le Centre-Val de Loire et la Sarthe, et travaille par téléphone ou en visio avec les entreprises du reste de la France.`,
   },
   {
     q: "Dans quelles villes FDA Studio intervient-il ?",
-    a: "À Tours et dans toute la Touraine, à Orléans et dans le Loiret, au Mans et dans la Sarthe, et partout en France à distance.",
+    a: "Chez vous dans tout le Centre-Val de Loire (Tours, Orléans, Blois…) et dans la Sarthe (Le Mans), et partout en France à distance.",
   },
   {
     q: "Qui a fondé FDA Studio ?",
