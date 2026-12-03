@@ -2,6 +2,7 @@ import Link from "next/link";
 import { Logo } from "./brand/Logo";
 import { localPages } from "@/lib/local-pages";
 import { site } from "@/lib/site";
+import { FabriqueDuNetBadge } from "./FabriqueDuNetBadge";
 import { PreferredSource } from "./PreferredSource";
 
 export function Footer() {
@@ -19,6 +20,7 @@ export function Footer() {
               Laisser un avis Google<span className="sr-only"> (nouvel onglet)</span>
             </a>
             <PreferredSource className="mt-8" />
+            <FabriqueDuNetBadge className="mt-4" />
           </div>
         </div>
 
