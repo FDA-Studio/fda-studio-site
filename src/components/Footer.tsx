@@ -22,7 +22,7 @@ export function Footer() {
           </div>
         </div>
 
-        <p lang="en" className="slogan mt-20 md:mt-28">
+        <p lang="en" className="slogan mt-14 md:mt-20">
           We build<br />what&rsquo;s next.
         </p>
 

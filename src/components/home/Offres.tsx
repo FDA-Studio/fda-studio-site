@@ -25,7 +25,7 @@ export function Offres() {
             Identité visuelle, site vitrine, e‑commerce : tout ce qu’il faut pour être trouvé et choisi, conçu sur mesure par le studio.
           </p>
         </div>
-        <ul className="mt-14 grid gap-px overflow-hidden rounded-[1.5rem] border border-line bg-line md:mt-20 md:grid-cols-2 lg:grid-cols-6">
+        <ul className="mt-8 grid gap-px overflow-hidden rounded-[1.5rem] border border-line bg-line md:mt-10 md:grid-cols-2 lg:grid-cols-6">
           {offres.map((o, i) => (
             <li key={o.title} className={`bg-ink ${i < 3 ? "lg:col-span-2" : "lg:col-span-3"} ${i === offres.length - 1 ? "md:col-span-2 lg:col-span-3" : ""}`}>
               <Link href={o.href} className="offer-card group flex h-full flex-col p-6 md:p-8">
