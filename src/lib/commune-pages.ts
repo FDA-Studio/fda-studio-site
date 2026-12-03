@@ -274,3 +274,302 @@ export const communePages: Service[] = [
     ],
   },
 ];
+
+/* ---------- Le Mans (vague 2, déc. 2026) ---------- */
+
+const LE_MANS_LINKS = [
+  { href: "/agence-web-le-mans/", label: "Agence web et IA au Mans" },
+  { href: "/agence-ia-le-mans/", label: "Agence IA au Mans" },
+  { href: "/identite-visuelle-logo-tours/", label: "Logo et identité visuelle" },
+  { href: "/agent-vocal-chatbot-ia-tours/", label: "Agent vocal et chatbot IA" },
+];
+
+type Commune = {
+  slug: string;
+  nom: string;
+  /** « à Allonnes », « au Mans » */
+  a: string;
+  /** « d’Allonnes », « de Changé » */
+  de: string;
+  description: string;
+  intro: string;
+  areaServed: string[];
+  site: string;
+  seo: string;
+  logo: string;
+  ia: string;
+  outils: string;
+  forWhom: Service["forWhom"];
+  local: string;
+  localHeading: string;
+  faq: Service["faq"];
+};
+
+const communeLeMans = (c: Commune): Service => ({
+  slug: c.slug,
+  name: `Agence web ${c.a}`,
+  title: `Agence web ${c.a} (Sarthe) : site, logo, IA — FDA Studio`,
+  description: c.description,
+  keywords: keywordsFor(c.nom),
+  h1: ["Agence web et IA", c.a],
+  headings: {
+    offers: `Ce que nous faisons pour les entreprises ${c.de}.`,
+    forWhom: `Pour qui, ${c.a}.`,
+    steps: "Comment nous travaillons ensemble.",
+    included: "Ce que comprend chaque projet.",
+    local: c.localHeading,
+    faq: `Questions fréquentes ${c.a}.`,
+  },
+  intro: c.intro,
+  serviceType: "Agence web, communication et intelligence artificielle",
+  areaServed: c.areaServed,
+  offers: [
+    { title: "Création de site internet", text: c.site },
+    { title: "Référencement naturel (SEO)", text: c.seo },
+    { title: "Logo et identité visuelle", text: c.logo },
+    { title: "Agent vocal et chatbot IA", text: c.ia },
+    { title: "Automatisation et outils sur mesure", text: c.outils },
+  ],
+  steps: SHARED_STEPS,
+  forWhom: c.forWhom,
+  included: INCLUDED,
+  local: c.local,
+  faq: c.faq,
+  demo: { href: "/#creations", label: "Voir les démos" },
+  links: LE_MANS_LINKS,
+});
+
+const LOGO_FAQ = (de: string) => ({
+  q: "Faites-vous aussi le logo et l’identité visuelle ?",
+  a: `Oui. Le logo, les couleurs et la charte graphique des entreprises ${de} sont créés par le même interlocuteur que le site, et livrés en fichiers prêts à imprimer. L’impression n’est pas assurée.`,
+});
+
+const TRAJET = "à environ une heure de Fondettes par l’A28";
+const SUIVI = "les points d’étape peuvent aussi se faire par téléphone ou en visio. Le studio ne reçoit pas de public.";
+
+communePages.push(
+  communeLeMans({
+    slug: "agence-web-allonnes",
+    nom: "Allonnes",
+    a: "à Allonnes",
+    de: "d’Allonnes",
+    description: "Site internet, logo, référencement et agent vocal IA pour les entreprises d’Allonnes, au sud-ouest du Mans. Rendez-vous chez vous, devis gratuit.",
+    intro: "Au sud-ouest du Mans, sur les bords de la Sarthe, Allonnes réunit commerces, artisans et entreprises installées dans ses zones d’activités, de l’Actiparc de la Ronde au Monné. FDA Studio crée leurs sites internet, leur logo et leur identité visuelle, travaille leur référencement local et met en place des assistants IA pour l’accueil téléphonique.",
+    areaServed: ["Allonnes", "Spay", "Le Mans", "Sarthe", "Pays de la Loire"],
+    site: "Site vitrine, boutique en ligne ou refonte, pour les entreprises de l’Actiparc de la Ronde, du Monné ou des Trémelières comme pour les commerces du centre.",
+    seo: "Être trouvé quand on cherche votre métier à Allonnes et dans le sud-ouest de l’agglomération mancelle : contenus, technique, fiche Google Business. Sans promesse de position.",
+    logo: "Un logo et une charte qui tiennent sur un camion, un bâtiment industriel ou une plaquette de recrutement, livrés en fichiers prêts à imprimer.",
+    ia: "L’accueil téléphonique d’une entreprise de production ou d’un atelier : commandes, horaires, messages, transfert vers la bonne personne.",
+    outils: "Bons de commande, relances clients et suivi des devis automatisés, pour une équipe administrative souvent réduite.",
+    forWhom: [
+      { title: "Entreprises industrielles et logistiques", text: "Un site clair pour vos clients professionnels et vos recrutements, qui présente vos capacités sans jargon." },
+      { title: "Artisans et entreprises du bâtiment", text: "Vos chantiers en avant, des demandes de devis complètes et plus d’appel manqué sur le terrain." },
+      { title: "Commerces de proximité", text: "Horaires, services et nouveautés à jour, et une fiche Google cohérente avec le site." },
+      { title: "Associations et structures locales", text: "Un site simple à tenir à jour soi-même, pour informer et recevoir les demandes." },
+    ],
+    localHeading: "Allonnes et le sud-ouest du Mans.",
+    local: `Allonnes est ${TRAJET}. Antoine vient vous rencontrer sur place, dans les zones d’activités comme au centre-ville ; ${SUIVI}`,
+    faq: [
+      { q: "Pouvez-vous aider à recruter grâce au site ?", a: "Oui : une page carrières claire, qui présente vos métiers, vos locaux et vos offres, avec une candidature simple depuis le téléphone. C’est souvent la page la plus consultée d’un site industriel." },
+      { q: "Une entreprise industrielle a-t-elle besoin d’un site soigné ?", a: "Oui : vos clients, vos fournisseurs et vos futurs salariés vous cherchent en ligne avant de vous appeler. Un site clair, rapide et à jour rassure et fait gagner du temps à tout le monde." },
+      LOGO_FAQ("d’Allonnes"),
+      { q: "Pouvez-vous reprendre notre site sans perdre notre référencement ?", a: "Oui. Les adresses des pages sont conservées ou redirigées, et les contenus qui fonctionnent sont repris." },
+    ],
+  }),
+  communeLeMans({
+    slug: "agence-web-coulaines",
+    nom: "Coulaines",
+    a: "à Coulaines",
+    de: "de Coulaines",
+    description: "Site internet, logo, référencement et agent vocal IA pour les commerces et entreprises de Coulaines, au nord du Mans. Devis gratuit.",
+    intro: "Au nord du Mans, Coulaines accueille une zone commerciale et des zones d’activités, des Croisettes à Champ Fleuri. FDA Studio crée les sites internet de leurs commerces et entreprises, dessine leur logo et leur identité visuelle, travaille leur référencement local et met en place des assistants IA qui répondent au téléphone.",
+    areaServed: ["Coulaines", "Saint-Pavace", "Sargé-lès-le-Mans", "Le Mans", "Sarthe"],
+    site: "Site vitrine, boutique en ligne avec retrait en magasin ou refonte, pour les commerces de la zone commerciale comme pour les entreprises des Croisettes ou de Champ Fleuri.",
+    seo: "Ressortir quand on cherche votre activité au nord du Mans : fiche Google Business soignée, contenus ciblés et site rapide. Sans promesse de position.",
+    logo: "Logo, enseigne et supports de magasin cohérents avec le site, pour être reconnu face aux grandes enseignes voisines.",
+    ia: "Les appels du magasin pris pendant l’affluence : stocks, horaires, réservations, résumé envoyé à l’équipe.",
+    outils: "Catalogue relié à vos outils, commandes et retraits en magasin suivis sans double saisie.",
+    forWhom: [
+      { title: "Commerces et enseignes indépendantes", text: "Exister en ligne à côté des grandes enseignes : informations à jour, produits mis en avant, fiche Google cohérente." },
+      { title: "Entreprises des zones d’activités", text: "Un site qui présente vos services aux professionnels et un accueil téléphonique qui ne laisse plus d’appel sans réponse." },
+      { title: "Restaurants", text: "Carte, horaires et réservation faciles à trouver sur téléphone." },
+      { title: "Artisans", text: "Vos réalisations en avant et des demandes de devis complètes." },
+    ],
+    localHeading: "Coulaines et le nord du Mans.",
+    local: `Coulaines est ${TRAJET}. Antoine vient vous rencontrer au magasin, à l’atelier ou au bureau ; ${SUIVI}`,
+    faq: [
+      { q: "Pouvez-vous venir au magasin, à Coulaines ?", a: "Oui. Antoine vient vous voir à l’heure qui gêne le moins votre activité. Le premier rendez-vous et le devis sont gratuits." },
+      { q: "Faut-il une boutique en ligne pour un commerce ?", a: "Pas toujours. Un site vitrine avec vos produits, vos horaires et la réservation ou le retrait en magasin suffit souvent. Le premier échange sert à choisir la bonne formule." },
+      LOGO_FAQ("de Coulaines"),
+      { q: "Le site m’aidera-t-il à apparaître sur Google Maps ?", a: "C’est la fiche Google Business Profile qui apparaît sur la carte. Le site la renforce : mêmes informations partout, contenus clairs, liens entre les deux." },
+    ],
+  }),
+  communeLeMans({
+    slug: "agence-web-change",
+    nom: "Changé",
+    a: "à Changé",
+    de: "de Changé",
+    description: "Site internet, logo, référencement et agent vocal IA pour les entreprises de Changé, au sud-est du Mans. Rendez-vous chez vous, devis gratuit.",
+    intro: "Au sud-est du Mans, près du circuit, Changé compte de nombreux artisans et entreprises installés dans ses zones d’activités, de la Chenardière aux Ravalières. FDA Studio crée leurs sites internet, leur logo et leur identité visuelle, travaille leur référencement local et met en place des assistants IA pour ne plus manquer d’appels.",
+    areaServed: ["Changé", "Ruaudin", "Parigné-l’Évêque", "Le Mans", "Sarthe"],
+    site: "Site vitrine ou refonte pour les artisans et entreprises de la Chenardière, des Ravalières ou du Perquoi, et pour les hébergements qui accueillent le public des courses.",
+    seo: "Être trouvé quand on cherche votre métier à Changé et au sud-est du Mans : contenus, technique et fiche Google Business. Sans promesse de position.",
+    logo: "Un logo d’artisan lisible sur le véhicule, les devis et les cartes de visite, ou l’identité d’un gîte pour ses annonces.",
+    ia: "Un assistant qui répond quand vous êtes sur un chantier ou que le gîte est complet, et qui prend les demandes en anglais pendant les courses.",
+    outils: "Demandes de devis et de réservation centralisées, confirmations et relances envoyées automatiquement.",
+    forWhom: [
+      { title: "Artisans et entreprises du bâtiment", text: "Montrer vos chantiers, recevoir des demandes de devis complètes et ne plus perdre les appels pris sur le terrain." },
+      { title: "Industrie et services aux entreprises", text: "Un site clair pour vos clients professionnels et vos recrutements." },
+      { title: "Gîtes et hébergements", text: "Un site avec vos disponibilités et une demande de réservation directe, notamment pendant les grandes courses du circuit." },
+      { title: "Commerces de proximité", text: "Horaires et services à jour, et une fiche Google cohérente avec le site." },
+    ],
+    localHeading: "Changé et le sud-est du Mans.",
+    local: `Changé est ${TRAJET}. Antoine vient vous rencontrer sur place, au bourg comme dans les zones d’activités ; ${SUIVI}`,
+    faq: [
+      { q: "Travaillez-vous avec des entreprises hors de Le Mans Métropole ?", a: "Oui. Changé, Parigné-l’Évêque ou Brette-les-Pins : Antoine se déplace dans toute la Sarthe, et le premier rendez-vous a lieu chez vous." },
+      { q: "Un gîte peut-il recevoir des réservations directes sur son site ?", a: "Oui : disponibilités, photos, tarifs et demande de réservation transmise directement, en complément des plateformes que vous utilisez déjà." },
+      LOGO_FAQ("de Changé"),
+      { q: "Un agent vocal peut-il garder notre numéro actuel ?", a: "Oui. Les appels sont renvoyés vers l’agent depuis votre numéro actuel ; vos clients composent le même numéro qu’avant." },
+    ],
+  }),
+  communeLeMans({
+    slug: "agence-web-arnage",
+    nom: "Arnage",
+    a: "à Arnage",
+    de: "d’Arnage",
+    description: "Site internet, logo, référencement et agent vocal IA pour les entreprises d’Arnage et de la zone industrielle sud du Mans. Devis gratuit.",
+    intro: "Au sud du Mans, au bord du circuit des 24 Heures, Arnage prolonge la zone industrielle sud de l’agglomération : industrie, automobile, logistique, commerce et services. FDA Studio crée les sites internet de ces entreprises, dessine leur logo et leur identité visuelle, travaille leur référencement et met en place des assistants IA pour l’accueil téléphonique.",
+    areaServed: ["Arnage", "Mulsanne", "Ruaudin", "Le Mans", "Sarthe"],
+    site: "Site vitrine ou refonte pour les entreprises du boulevard Pierre-Lefaucheux et de la zone d’activité du Chêne, et pour les commerces du centre.",
+    seo: "Apparaître sur les recherches de votre métier au sud du Mans : contenus ciblés, corrections techniques et fiche Google Business reliée au site. Sans promesse de position.",
+    logo: "Une identité visuelle pour un garage, une entreprise mécanique ou logistique : logo, couleurs, documents et marquage en fichiers prêts à imprimer.",
+    ia: "Un standard pour l’atelier ou le garage : prise de rendez-vous, suivi des demandes, transfert des appels urgents.",
+    outils: "Planification des interventions, devis et relances automatisés, reliés à vos outils de gestion.",
+    forWhom: [
+      { title: "Entreprises de l’automobile et de la mécanique", text: "Un site qui montre vos savoir-faire et vos services, et un accueil téléphonique qui prend les demandes pendant que vous êtes à l’atelier." },
+      { title: "Industrie et logistique", text: "Un site clair pour vos clients et vos recrutements, et des tâches administratives répétitives automatisées." },
+      { title: "Hébergements proches du circuit", text: "Disponibilités, photos et demande de réservation directe, notamment pendant la semaine des 24 Heures." },
+      { title: "Commerces et artisans", text: "Informations pratiques à jour et demandes de devis complètes." },
+    ],
+    localHeading: "Arnage et la zone industrielle sud.",
+    local: `Arnage est ${TRAJET}. Antoine vient vous rencontrer sur place, dans la zone industrielle sud comme au centre-bourg ; ${SUIVI}`,
+    faq: [
+      { q: "Venez-vous dans la zone industrielle sud ?", a: "Oui. Antoine vient vous rencontrer dans vos locaux, à Arnage comme ailleurs dans la Sarthe. Le premier rendez-vous et le devis sont gratuits." },
+      { q: "Un garage ou un atelier peut-il utiliser un agent vocal ?", a: "Oui. Il répond pendant que vous avez les mains dans le moteur : horaires, prise de rendez-vous, message. Les appels importants vous sont transférés selon vos règles." },
+      LOGO_FAQ("d’Arnage"),
+      { q: "Le site peut-il être en anglais pour la clientèle des courses ?", a: "Oui, un site peut proposer une version anglaise, utile pour les hébergements et services qui accueillent le public international du circuit." },
+    ],
+  }),
+  communeLeMans({
+    slug: "agence-web-mulsanne",
+    nom: "Mulsanne",
+    a: "à Mulsanne",
+    de: "de Mulsanne",
+    description: "Site internet, logo, référencement et agent vocal IA pour les entreprises de Mulsanne, au sud du Mans, près du circuit. Devis gratuit.",
+    intro: "Au sud du Mans, traversée par le circuit des 24 Heures, Mulsanne réunit commerces, artisans et entreprises installés dans ses zones de Bellevue, du Sablon et du Cormier. FDA Studio crée leurs sites internet, leur logo et leur identité visuelle, travaille leur référencement local et met en place des assistants IA qui répondent au téléphone.",
+    areaServed: ["Mulsanne", "Ruaudin", "Teloché", "Arnage", "Le Mans", "Sarthe"],
+    site: "Site vitrine, boutique en ligne ou refonte, pour les entreprises de Bellevue et du Sablon comme pour les commerces de la zone du Cormier.",
+    seo: "Être trouvé quand on cherche votre activité à Mulsanne et au sud du Mans : contenus, technique et fiche Google Business. Sans promesse de position.",
+    logo: "Logo, carte et supports aux couleurs de votre commerce, de votre restaurant ou de votre hébergement, en français comme en anglais.",
+    ia: "Un assistant qui tient la ligne pendant les grandes affluences, répond en français ou en anglais et prend les réservations.",
+    outils: "Réservations, confirmations et avis clients demandés automatiquement après le séjour ou le repas.",
+    forWhom: [
+      { title: "Commerces de la zone du Cormier", text: "Informations à jour, produits mis en avant et une fiche Google cohérente avec le site." },
+      { title: "Artisans et entreprises du bâtiment", text: "Vos réalisations en avant, des demandes de devis complètes et plus d’appel manqué." },
+      { title: "Hébergements et restauration", text: "Disponibilités, carte et réservation faciles à trouver, en français et en anglais pour le public des courses." },
+      { title: "Services aux particuliers", text: "Prise de rendez-vous en ligne et accueil téléphonique soigné." },
+    ],
+    localHeading: "Mulsanne et le sud du Mans.",
+    local: `Mulsanne est ${TRAJET}. Antoine vient vous rencontrer sur place ; ${SUIVI}`,
+    faq: [
+      { q: "Combien de temps faut-il pour être prêt avant la saison des courses ?", a: "En général quelques semaines pour un site vitrine. Le calendrier est fixé dans le devis : mieux vaut s’y prendre plusieurs mois avant les grandes dates du circuit." },
+      { q: "Pouvez-vous faire un site en français et en anglais ?", a: "Oui. Une version anglaise est utile pour les hébergements, restaurants et services qui accueillent le public international du circuit." },
+      LOGO_FAQ("de Mulsanne"),
+      { q: "Un assistant peut-il répondre pendant les périodes de forte affluence ?", a: "Oui. Il répond aux questions courantes, prend les messages et les réservations, et peut répondre à plusieurs appels en même temps." },
+    ],
+  }),
+  communeLeMans({
+    slug: "agence-web-ruaudin",
+    nom: "Ruaudin",
+    a: "à Ruaudin",
+    de: "de Ruaudin",
+    description: "Site internet, logo, référencement et agent vocal IA pour les entreprises de Ruaudin, au sud-est du Mans. Rendez-vous chez vous, devis gratuit.",
+    intro: "Au sud-est du Mans, entre Mulsanne et Changé, Ruaudin accueille des entreprises dans la zone des Hunaudières, en bordure du circuit, et de nombreux artisans. FDA Studio crée leurs sites internet, leur logo et leur identité visuelle, travaille leur référencement local et met en place des assistants IA pour l’accueil téléphonique.",
+    areaServed: ["Ruaudin", "Mulsanne", "Changé", "Le Mans", "Sarthe"],
+    site: "Site vitrine ou refonte pour les entreprises de la zone des Hunaudières et les artisans de la commune, rapide et pensé pour le téléphone.",
+    seo: "Être trouvé quand on cherche votre métier à Ruaudin et dans le sud-est de l’agglomération : contenus, technique et fiche Google Business. Sans promesse de position.",
+    logo: "Un logo simple et reconnaissable pour un artisan ou un indépendant, décliné sur le site, les devis et les cartes de visite.",
+    ia: "L’assistant qui décroche quand vous êtes seul sur un chantier et vous envoie un résumé clair de chaque demande.",
+    outils: "Devis préparés à partir des demandes du site, relances et rappels de rendez-vous envoyés sans y penser.",
+    forWhom: [
+      { title: "Artisans et entreprises du bâtiment", text: "Vos chantiers en avant, des demandes de devis complètes et un assistant qui répond quand vous êtes sur le terrain." },
+      { title: "Entreprises de la zone des Hunaudières", text: "Un site clair pour vos clients professionnels et vos recrutements." },
+      { title: "Indépendants et professions libérales", text: "Présenter votre activité et permettre la prise de rendez-vous en ligne." },
+      { title: "Hébergements proches du circuit", text: "Disponibilités et demande de réservation directe sur votre propre site." },
+    ],
+    localHeading: "Ruaudin et le sud-est du Mans.",
+    local: `Ruaudin est ${TRAJET}. Antoine vient vous rencontrer sur place ; ${SUIVI}`,
+    faq: [
+      { q: "Le premier rendez-vous engage-t-il à quelque chose ?", a: "Non. Antoine vient vous voir à Ruaudin, écoute votre besoin et vous envoie ensuite un devis détaillé et gratuit. Vous décidez après." },
+      { q: "Un artisan seul a-t-il intérêt à avoir un site ?", a: "Oui : la plupart des clients cherchent un artisan sur leur téléphone avant d’appeler. Un site simple avec vos réalisations et une demande de devis vous apporte des demandes plus complètes." },
+      LOGO_FAQ("de Ruaudin"),
+      { q: "Pourrai-je modifier mon site moi-même ?", a: "Si vous le souhaitez, oui : un espace d’édition simple permet de changer vos textes et vos photos. Sinon, les mises à jour peuvent être faites pour vous." },
+    ],
+  }),
+  communeLeMans({
+    slug: "agence-web-yvre-l-eveque",
+    nom: "Yvré-l’Évêque",
+    a: "à Yvré-l’Évêque",
+    de: "d’Yvré-l’Évêque",
+    description: "Site internet, logo, référencement et agent vocal IA pour les entreprises d’Yvré-l’Évêque, à l’est du Mans. Rendez-vous chez vous, devis gratuit.",
+    intro: "À l’est du Mans, Yvré-l’Évêque réunit des entreprises de services, des professions libérales, des artisans et des commerces, dans un cadre où nature et patrimoine se mêlent. FDA Studio crée leurs sites internet, leur logo et leur identité visuelle, travaille leur référencement local et met en place des assistants IA pour l’accueil téléphonique.",
+    areaServed: ["Yvré-l’Évêque", "Champagné", "Sargé-lès-le-Mans", "Le Mans", "Sarthe"],
+    site: "Site vitrine ou refonte pour les sociétés de services, cabinets, artisans et commerces d’Yvré-l’Évêque, clair et rapide sur téléphone.",
+    seo: "Apparaître sur les recherches de votre métier à l’est du Mans : contenus ciblés, technique et fiche Google Business. Sans promesse de position.",
+    logo: "Une identité sobre pour un cabinet ou une société de conseil, ou plus chaleureuse pour un lieu de réception : logo, charte, documents.",
+    ia: "Un premier accueil téléphonique soigné pour un cabinet : prise de rendez-vous, informations pratiques, messages filtrés.",
+    outils: "Rendez-vous, comptes rendus et relances préparés automatiquement, relus et validés par vous.",
+    forWhom: [
+      { title: "Sociétés de services et conseil", text: "Expliquer clairement ce que vous faites et pour qui, et transformer les visites en rendez-vous." },
+      { title: "Cabinets et professions libérales", text: "Un accueil soigné en ligne et au téléphone, sans interrompre vos rendez-vous." },
+      { title: "Artisans et entreprises du bâtiment", text: "Vos réalisations en avant et des demandes de devis complètes." },
+      { title: "Lieux de réception et hébergements", text: "Photos, disponibilités et demande de réservation directe sur votre site." },
+    ],
+    localHeading: "Yvré-l’Évêque et l’est du Mans.",
+    local: `Yvré-l’Évêque est ${TRAJET}. Antoine vient vous rencontrer sur place ; ${SUIVI}`,
+    faq: [
+      { q: "Un lieu de réception peut-il présenter ses espaces en ligne ?", a: "Oui : photos, capacités, formules et demande de devis ou de visite, avec un site rapide qui donne envie de se déplacer." },
+      { q: "Un cabinet peut-il proposer la prise de rendez-vous en ligne ?", a: "Oui, avec l’outil que vous utilisez déjà ou un module simple relié à votre agenda. Un assistant IA peut aussi prendre les rendez-vous par téléphone." },
+      LOGO_FAQ("d’Yvré-l’Évêque"),
+      { q: "Nos données restent-elles à notre nom ?", a: "Oui. Le nom de domaine, les accès et les données sont à votre nom, et vous restez libre de changer de prestataire." },
+    ],
+  }),
+  communeLeMans({
+    slug: "agence-web-sarge-les-le-mans",
+    nom: "Sargé-lès-le-Mans",
+    a: "à Sargé-lès-le-Mans",
+    de: "de Sargé-lès-le-Mans",
+    description: "Site internet, logo, référencement et agent vocal IA pour les entreprises de Sargé-lès-le-Mans et de la zone de la Pointe. Devis gratuit.",
+    intro: "Au nord-est du Mans, Sargé-lès-le-Mans accueille plus d’une centaine d’entreprises, notamment dans le parc d’activités de la Pointe, et un club d’entreprises local. FDA Studio crée leurs sites internet, leur logo et leur identité visuelle, travaille leur référencement et met en place des assistants IA pour l’accueil téléphonique et les demandes du site.",
+    areaServed: ["Sargé-lès-le-Mans", "Coulaines", "Yvré-l’Évêque", "Le Mans", "Sarthe"],
+    site: "Site vitrine ou refonte pour les entreprises du parc d’activités de la Pointe et les artisans de la commune, clair pour vos clients et utile pour recruter.",
+    seo: "Être trouvé sur les recherches de votre métier au nord-est du Mans : contenus, technique et fiche Google Business. Sans promesse de position.",
+    logo: "Logo, charte et plaquettes pour une PME du parc de la Pointe, pensés pour les clients comme pour les candidats.",
+    ia: "Un standard qui oriente les appels entre les services, prend les messages et transfère les urgences.",
+    outils: "Demandes du site dans votre CRM, devis préparés et relances envoyées : moins de ressaisie pour vos équipes.",
+    forWhom: [
+      { title: "Entreprises du parc de la Pointe", text: "Un site professionnel pour vos clients et vos recrutements, et un accueil téléphonique qui ne laisse plus d’appel sans réponse." },
+      { title: "Artisans et entreprises du bâtiment", text: "Vos chantiers en avant et des demandes de devis complètes." },
+      { title: "Sociétés de services", text: "Une offre expliquée simplement, et des demandes qui arrivent directement dans votre CRM." },
+      { title: "Commerces de proximité", text: "Horaires et services à jour, et une fiche Google cohérente avec le site." },
+    ],
+    localHeading: "Sargé-lès-le-Mans et le nord-est du Mans.",
+    local: `Sargé-lès-le-Mans est ${TRAJET}. Antoine vient vous rencontrer sur place, au parc de la Pointe comme au bourg ; ${SUIVI}`,
+    faq: [
+      { q: "Venez-vous au parc d’activités de la Pointe ?", a: "Oui. Antoine vient vous rencontrer dans vos locaux, à Sargé-lès-le-Mans comme ailleurs dans la Sarthe. Le premier rendez-vous et le devis sont gratuits." },
+      { q: "Pouvez-vous relier le site à notre CRM ?", a: "Oui, dès que votre logiciel le permet (export ou API) : les demandes du site arrivent directement dans les bonnes fiches. Un CRM sur mesure est aussi possible." },
+      LOGO_FAQ("de Sargé-lès-le-Mans"),
+      { q: "Un agent vocal peut-il transférer les appels importants ?", a: "Oui. Il qualifie la demande puis vous transfère l’appel pendant vos heures d’ouverture, ou propose un rendez-vous quand vous n’êtes pas disponible." },
+    ],
+  }),
+);
