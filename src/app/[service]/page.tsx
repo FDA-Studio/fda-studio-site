@@ -214,7 +214,18 @@ export default async function ServicePage({ params }: Props) {
       <section aria-labelledby="local-title" className="section">
         <div className="wrap grid gap-8 md:grid-cols-12 md:items-start">
           <h2 id="local-title" className="section-title md:col-span-6">{s.headings.local}</h2>
-          <p className="text-lg leading-relaxed text-soft md:col-span-6">{s.local}</p>
+          <div className="md:col-span-6">
+            <p className="text-lg leading-relaxed text-soft">{s.local}</p>
+            {s.links && s.links.length > 0 && (
+              <ul className="mt-6 flex flex-wrap gap-x-6 gap-y-3 text-sm">
+                {s.links.map((l) => (
+                  <li key={l.href}>
+                    <Link href={l.href} className="link-line text-paper">{l.label}</Link>
+                  </li>
+                ))}
+              </ul>
+            )}
+          </div>
         </div>
       </section>
 

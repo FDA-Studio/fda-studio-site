@@ -28,6 +28,8 @@ export type Service = {
   faq: { q: string; a: string }[];
   /** Lien vers une démonstration sur l'accueil */
   demo?: { href: string; label: string };
+  /** Liens internes affichés sous la zone d'intervention (pages ville ↔ communes) */
+  links?: { href: string; label: string }[];
   /** Villes et territoires desservis, pour les données structurées (Tours et sa région par défaut) */
   areaServed?: string[];
 };
@@ -93,6 +95,13 @@ export const services: Service[] = [
     local:
       "Le studio est installé à Fondettes, aux portes de Tours. Antoine vient rencontrer chez elles les entreprises de Tours, Joué-lès-Tours, Saint-Cyr-sur-Loire, Saint-Avertin, Chambray-lès-Tours, Saint-Pierre-des-Corps, La Riche, Amboise et du reste de l’Indre-et-Loire, comme partout dans le Centre-Val de Loire et la Sarthe. Ailleurs en France, le travail se fait par téléphone et en visio.",
     areaServed: ["Tours", "Joué-lès-Tours", "Saint-Cyr-sur-Loire", "Saint-Avertin", "Chambray-lès-Tours", "Saint-Pierre-des-Corps", "La Riche", "Fondettes", "Amboise", "Indre-et-Loire", "Centre-Val de Loire"],
+    links: [
+      { href: "/agence-web-joue-les-tours/", label: "Agence web à Joué-lès-Tours" },
+      { href: "/agence-web-saint-cyr-sur-loire/", label: "Agence web à Saint-Cyr-sur-Loire" },
+      { href: "/agence-web-saint-avertin/", label: "Agence web à Saint-Avertin" },
+      { href: "/agence-web-chambray-les-tours/", label: "Agence web à Chambray-lès-Tours" },
+      { href: "/agence-web-fondettes/", label: "Agence web à Fondettes" },
+    ],
     faq: [
       {
         q: "Combien coûte la création d’un site internet ?",
