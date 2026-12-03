@@ -100,6 +100,16 @@ export const localPages: Service[] = [
       "FDA Studio accompagne les entreprises du Mans et de la Sarthe : un site internet qui amène des demandes, une application quand il en faut une, et l’intelligence artificielle pour décharger l’équipe des appels et des tâches qui reviennent sans cesse.",
     serviceType: "Agence web et intelligence artificielle",
     areaServed: ["Le Mans", "Allonnes", "Coulaines", "Arnage", "Changé", "Sargé-lès-le-Mans", "Sarthe", "Pays de la Loire"],
+    links: [
+      { href: "/agence-web-allonnes/", label: "Allonnes" },
+      { href: "/agence-web-coulaines/", label: "Coulaines" },
+      { href: "/agence-web-change/", label: "Changé" },
+      { href: "/agence-web-arnage/", label: "Arnage" },
+      { href: "/agence-web-mulsanne/", label: "Mulsanne" },
+      { href: "/agence-web-ruaudin/", label: "Ruaudin" },
+      { href: "/agence-web-yvre-l-eveque/", label: "Yvré-l’Évêque" },
+      { href: "/agence-web-sarge-les-le-mans/", label: "Sargé-lès-le-Mans" },
+    ],
     offers: [
       { title: "Site internet", text: "Site vitrine, boutique en ligne ou refonte, rapide sur téléphone et préparé pour les recherches locales au Mans." },
       { title: "Agent vocal", text: "Les appels pris même quand l’équipe est occupée : demande comprise, rendez-vous posé, résumé envoyé." },
