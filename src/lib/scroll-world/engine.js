@@ -389,7 +389,9 @@ export function mountScrollWorld(container, config) {
     // lente, les portes s'ouvrent quand même une fois ces films arrivés (les scènes suivantes
     // montrent leur affiche fixe le temps que leur film arrive).
     // Téléphone : aucun (voir plus haut).
-    const PRE_GESTURE = isMobile() ? 0 : 2;
+    // Ordinateur : un seul film. Depuis que les portes ne l'attendent plus (03/12/2026), un second
+    // film avant le clic n'apportait rien et pesait ~5 Mo de plus (Speed Index bureau).
+    const PRE_GESTURE = isMobile() ? 0 : 1;
     needMore = (req) => { const k = needAt.findIndex(n => n >= req); allowUpTo(Math.min(userReady ? list.length : PRE_GESTURE, k < 0 ? list.length : k + 1)); };
     capReached = () => !userReady && limit >= Math.min(PRE_GESTURE, list.length) && list.slice(0, limit).every(s => s.left === 0);
     // Les films ne démarrent qu'une fois la première affiche réellement peinte à l'écran
