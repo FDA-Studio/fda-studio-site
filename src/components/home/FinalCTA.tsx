@@ -24,7 +24,6 @@ export function FinalCTA({ compact = false }: { compact?: boolean }) {
             Écrire à {site.email}
             <ArrowIcon />
           </a>
-          <p className="mt-8 text-sm text-muted">{site.region}. Projets en France et à distance.</p>
         </div>
         <div className="lg:col-span-6 lg:col-start-7">
           <OpenEmmaButton className="emma-cta group">
