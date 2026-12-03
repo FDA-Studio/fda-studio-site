@@ -1,4 +1,4 @@
-name: IndexNow (Bing, Yandex, Seznam…)
+name: IndexNow et API Bing (Bing, ChatGPT, Copilot, Yandex…)
 
 # À chaque mise en ligne d'un article ou d'une page, prévient les moteurs compatibles
 # IndexNow (Bing en tête) que les adresses du sitemap ont changé, pour une indexation
@@ -12,6 +12,9 @@ on:
       - "src/app/**"
       - "src/lib/services.ts"
       - "src/lib/local-pages.ts"
+      - "src/lib/commune-pages.ts"
+      - "src/lib/local-shared.ts"
+      - "src/components/**"
   workflow_dispatch:
 
 permissions:
@@ -27,6 +30,8 @@ jobs:
     env:
       SITE: https://fdastudio.fr
       KEY: d32e6bc8ec7acc3cc323e677e12defbb
+      # Clé de l'API Bing Webmaster Tools : secret GitHub, jamais écrite dans le dépôt
+      BING_KEY: ${{ secrets.BING_WEBMASTER_API_KEY }}
     steps:
       - name: Attendre la mise en ligne par Vercel
         run: |
@@ -46,3 +51,30 @@ jobs:
           echo "Réponse IndexNow : $code"; cat /tmp/r.txt || true
           # 200 = reçu, 202 = reçu (clé en cours de vérification)
           [ "$code" = 200 ] || [ "$code" = 202 ]
+      - name: Récupérer les fichiers modifiés (pour l'API Bing)
+        if: ${{ env.BING_KEY != '' }}
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 2
+      - name: API de soumission d'URL de Bing (Bing Webmaster Tools)
+        # Deuxième canal, direct vers Bing (dont se servent ChatGPT et Copilot). Ne tourne que si
+        # la clé API de Bing Webmaster Tools est enregistrée dans les secrets GitHub
+        # (BING_WEBMASTER_API_KEY, collée par Antoine). Envoie d'abord les articles modifiés par
+        # cette mise en ligne, puis les autres adresses du sitemap, dans la limite du quota du jour.
+        # Un refus de Bing (quota, clé) ne fait pas échouer l'envoi IndexNow déjà fait.
+        if: ${{ env.BING_KEY != '' }}
+        continue-on-error: true
+        run: |
+          api="https://ssl.bing.com/webmaster/api.svc/json"
+          quota=$(curl -fsS "$api/GetUrlSubmissionQuota?siteUrl=$SITE/&apikey=$BING_KEY" | jq -r '.d.DailyQuota // 0')
+          echo "Quota Bing du jour : $quota adresses"
+          if [ "${quota:-0}" -le 0 ]; then echo "Quota épuisé pour aujourd'hui : IndexNow a déjà prévenu Bing."; exit 0; fi
+          changed=$(git diff --name-only HEAD~1 HEAD -- content/ressources 2>/dev/null | sed -nE 's#^content/ressources/(.+)\.md$#'"$SITE"'/ressources/\1/#p')
+          all=$(curl -fsS "$SITE/sitemap.xml" | grep -o '<loc>[^<]*' | sed 's/<loc>//')
+          list=$(printf '%s\n%s\n' "$changed" "$all" | awk 'NF && !seen[$0]++' | head -n "$quota")
+          body=$(printf '%s\n' "$list" | jq -R . | jq -s --arg site "$SITE/" '{siteUrl: $site, urlList: .}')
+          echo "$body" | jq '.urlList'
+          code=$(curl -sS -o /tmp/b.txt -w '%{http_code}' -X POST "$api/SubmitUrlbatch?apikey=$BING_KEY" \
+            -H 'Content-Type: application/json; charset=utf-8' -d "$body")
+          echo "Réponse API Bing : $code"; cat /tmp/b.txt || true
+          [ "$code" = 200 ]
