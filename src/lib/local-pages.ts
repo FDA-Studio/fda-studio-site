@@ -173,6 +173,56 @@ export const localPages: Service[] = [
     demo: { href: "/#creations", label: "Voir les démos" },
   },
   {
+    slug: "agence-web-fondettes",
+    name: "Agence web à Fondettes",
+    title: "Agence web à Fondettes (37230) — FDA Studio",
+    description:
+      "Agence web et IA basée à Fondettes : site internet, logo, référencement et agent vocal pour les entreprises de Fondettes et du nord-ouest de Tours. Devis gratuit.",
+    keywords: ["agence web Fondettes", "création site internet Fondettes", "graphiste Fondettes", "agence SEO Fondettes", "site internet 37230", "agence web Saint-Cyr-sur-Loire"],
+    h1: ["Agence web à Fondettes", "site internet, graphisme et IA"],
+    headings: {
+      offers: "Ce que nous réalisons pour les entreprises de Fondettes.",
+      forWhom: "Pour qui, autour de Fondettes.",
+      steps: "Comment nous travaillons ensemble.",
+      included: "Ce que comprend chaque projet.",
+      local: "Fondettes et le nord-ouest de Tours.",
+      faq: "Questions fréquentes des entreprises de Fondettes.",
+    },
+    intro:
+      "FDA Studio est une agence web et IA immatriculée à Fondettes (37230). Le studio crée des sites internet, des logos et des identités visuelles, travaille le référencement local et met en place des outils d’intelligence artificielle pour les entreprises de Fondettes et des communes voisines. Tout se fait à distance, en visio et par téléphone : pas besoin de vous déplacer.",
+    serviceType: "Agence web, graphisme et intelligence artificielle",
+    areaServed: ["Fondettes", "Saint-Cyr-sur-Loire", "Luynes", "Saint-Étienne-de-Chigny", "La Membrolle-sur-Choisille", "Tours", "Indre-et-Loire"],
+    offers: [
+      { title: "Site internet", text: "Site vitrine, réservation ou boutique en ligne : rapide sur téléphone, facile à mettre à jour et construit pour être trouvé à Fondettes et à Tours." },
+      { title: "Graphiste : logo et identité visuelle", text: "Un logo, des couleurs et une charte graphique créés pour votre entreprise, puis déclinés sur le site, les réseaux et vos documents." },
+      { title: "Référencement naturel (SEO)", text: "Fiche Google Business, contenus et corrections techniques pour apparaître quand on cherche votre métier autour de Fondettes. Sans promesse de position." },
+      { title: "Agent vocal et chatbot IA", text: "Les appels et les questions des visiteurs pris à toute heure : demande comprise, rendez-vous ou rappel noté, résumé transmis." },
+      { title: "Automatisation", text: "Devis, relances, e-mails et saisie dans vos outils : les tâches qui reviennent chaque semaine, faites sans vous." },
+    ],
+    steps: SHARED_STEPS,
+    forWhom: [
+      { title: "Artisans et entreprises du bâtiment", text: "Ne plus perdre une demande de devis pendant un chantier, et montrer vos réalisations à ceux qui cherchent un artisan près de chez eux." },
+      { title: "Commerces et entreprises de services", text: "Une image soignée, un site qui inspire confiance et des demandes qui arrivent directement dans vos outils." },
+      { title: "Professions libérales et indépendants", text: "Un site clair, une prise de rendez-vous simple et un téléphone qui ne sonne plus pendant les consultations." },
+    ],
+    included: [
+      "Un interlocuteur unique pour le logo, le site et la suite",
+      "Un design sur mesure, sans modèle recyclé",
+      "Un affichage pensé d’abord pour le téléphone",
+      "Les bases du référencement local : balises, données structurées, fiche Google à relier",
+      "Vos données protégées et des accès qui restent à votre nom",
+    ],
+    local:
+      "Le studio est immatriculé à Fondettes, au nord-ouest de Tours, et travaille entièrement à distance : rendez-vous en visio ou par téléphone, échanges par e-mail, suivi du projet en ligne. Il accompagne les entreprises de Fondettes, de Saint-Cyr-sur-Loire, de Luynes, de Saint-Étienne-de-Chigny, de La Membrolle-sur-Choisille et de toute la métropole de Tours.",
+    faq: [
+      { q: "Faut-il venir au studio ?", a: "Non. FDA Studio travaille entièrement à distance : le premier échange, les points d’étape et la livraison se font en visio, par téléphone et par e-mail. Le studio ne reçoit pas de public." },
+      { q: "Combien coûte un projet ?", a: "Cela dépend de ce que vous voulez faire. Après un premier échange, vous recevez un devis détaillé et gratuit." },
+      { q: "Pouvez-vous créer seulement un logo ?", a: "Oui. Le logo et l’identité visuelle peuvent être un projet à part entière ; le site peut venir ensuite, dans la même charte." },
+      { q: "Mon site sera-t-il visible à Fondettes sur Google ?", a: "Le référencement local est prévu dès la conception : contenus ciblés sur votre activité et votre zone, données structurées, fiche Google Business Profile reliée au site. Personne ne peut garantir une position, mais toutes les bases sont posées." },
+    ],
+    demo: { href: "/#creations", label: "Voir les démos" },
+  },
+  {
     slug: "agence-ia-orleans",
     name: "Agence IA à Orléans",
     title: "Agence IA à Orléans — Agent vocal, chatbot, automatisation",
