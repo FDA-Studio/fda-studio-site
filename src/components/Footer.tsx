@@ -19,8 +19,6 @@ export function Footer() {
             <a href={site.google.review} target="_blank" rel="noopener noreferrer" className="link-line mt-3 block w-fit text-sm text-muted hover:text-paper">
               Laisser un avis Google<span className="sr-only"> (nouvel onglet)</span>
             </a>
-            <PreferredSource className="mt-8" />
-            <FabriqueDuNetBadge className="mt-4" />
           </div>
         </div>
 
@@ -62,6 +60,11 @@ export function Footer() {
           <p className="mt-4">
             © {new Date().getFullYear()} {site.company.name}. Aucun cookie.
           </p>
+          {/* Badges de confiance (Google, La Fabrique du Net) : tout en bas du pied de page */}
+          <div className="mt-6 flex flex-wrap items-center gap-4">
+            <PreferredSource />
+            <FabriqueDuNetBadge />
+          </div>
         </div>
       </div>
     </footer>
