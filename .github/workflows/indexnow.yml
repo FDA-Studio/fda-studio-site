@@ -33,6 +33,28 @@ jobs:
       # Clé de l'API Bing Webmaster Tools : secret GitHub, jamais écrite dans le dépôt
       BING_KEY: ${{ secrets.BING_WEBMASTER_API_KEY }}
     steps:
+      - name: Récupérer les fichiers modifiés
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 2
+      - name: Choisir les adresses à signaler
+        # Seules les pages touchées par cette mise en ligne sont signalées (Bing recommande de ne
+        # pas renvoyer des pages inchangées). Un article seul : l'article, la rubrique et l'accueil.
+        # Un changement de gabarit, de composant ou de données : tout le sitemap. Lancement manuel :
+        # tout le sitemap.
+        run: |
+          files=$(git diff --name-only HEAD~1 HEAD 2>/dev/null || true)
+          echo "$files"
+          if [ "${{ github.event_name }}" = workflow_dispatch ] || [ -z "$files" ] \
+            || echo "$files" | grep -qvE '^(content/ressources/|docs/|\.github/)'; then
+            echo "SCOPE=all" >> "$GITHUB_ENV"
+          else
+            echo "SCOPE=articles" >> "$GITHUB_ENV"
+            { echo "ARTICLES<<EOF"
+              echo "$files" | sed -nE 's#^content/ressources/(.+)\.md$#'"$SITE"'/ressources/\1/#p'
+              echo "$SITE/ressources/"; echo "$SITE/"
+              echo "EOF"; } >> "$GITHUB_ENV"
+          fi
       - name: Attendre la mise en ligne par Vercel
         run: |
           # Vercel publie main en 1 à 3 minutes : on attend que la clé et le sitemap répondent.
@@ -44,23 +66,22 @@ jobs:
       - name: Envoyer les adresses du sitemap
         run: |
           sleep 90  # laisser le déploiement se terminer pour toutes les pages
-          urls=$(curl -fsS "$SITE/sitemap.xml" | grep -o '<loc>[^<]*' | sed 's/<loc>//' | jq -R . | jq -s .)
+          if [ "$SCOPE" = all ]; then
+            urls=$(curl -fsS "$SITE/sitemap.xml" | grep -o '<loc>[^<]*' | sed 's/<loc>//' | jq -R . | jq -s .)
+          else
+            urls=$(printf '%s\n' "$ARTICLES" | awk 'NF' | jq -R . | jq -s .)
+          fi
           body=$(jq -n --arg host fdastudio.fr --arg key "$KEY" --arg loc "$SITE/$KEY.txt" --argjson urls "$urls"             '{host: $host, key: $key, keyLocation: $loc, urlList: $urls}')
           echo "$body" | jq '.urlList'
           code=$(curl -sS -o /tmp/r.txt -w '%{http_code}' -X POST https://api.indexnow.org/indexnow             -H 'Content-Type: application/json; charset=utf-8' -d "$body")
           echo "Réponse IndexNow : $code"; cat /tmp/r.txt || true
           # 200 = reçu, 202 = reçu (clé en cours de vérification)
           [ "$code" = 200 ] || [ "$code" = 202 ]
-      - name: Récupérer les fichiers modifiés (pour l'API Bing)
-        if: ${{ env.BING_KEY != '' }}
-        uses: actions/checkout@v4
-        with:
-          fetch-depth: 2
       - name: API de soumission d'URL de Bing (Bing Webmaster Tools)
         # Deuxième canal, direct vers Bing (dont se servent ChatGPT et Copilot). Ne tourne que si
         # la clé API de Bing Webmaster Tools est enregistrée dans les secrets GitHub
-        # (BING_WEBMASTER_API_KEY, collée par Antoine). Envoie d'abord les articles modifiés par
-        # cette mise en ligne, puis les autres adresses du sitemap, dans la limite du quota du jour.
+        # (BING_WEBMASTER_API_KEY, collée par Antoine). Envoie les mêmes adresses qu'IndexNow,
+        # dans la limite du quota du jour.
         # Un refus de Bing (quota, clé) ne fait pas échouer l'envoi IndexNow déjà fait.
         if: ${{ env.BING_KEY != '' }}
         continue-on-error: true
@@ -69,9 +90,11 @@ jobs:
           quota=$(curl -fsS "$api/GetUrlSubmissionQuota?siteUrl=$SITE/&apikey=$BING_KEY" | jq -r '.d.DailyQuota // 0')
           echo "Quota Bing du jour : $quota adresses"
           if [ "${quota:-0}" -le 0 ]; then echo "Quota épuisé pour aujourd'hui : IndexNow a déjà prévenu Bing."; exit 0; fi
-          changed=$(git diff --name-only HEAD~1 HEAD -- content/ressources 2>/dev/null | sed -nE 's#^content/ressources/(.+)\.md$#'"$SITE"'/ressources/\1/#p')
-          all=$(curl -fsS "$SITE/sitemap.xml" | grep -o '<loc>[^<]*' | sed 's/<loc>//')
-          list=$(printf '%s\n%s\n' "$changed" "$all" | awk 'NF && !seen[$0]++' | head -n "$quota")
+          if [ "$SCOPE" = all ]; then
+            list=$(curl -fsS "$SITE/sitemap.xml" | grep -o '<loc>[^<]*' | sed 's/<loc>//' | head -n "$quota")
+          else
+            list=$(printf '%s\n' "$ARTICLES" | awk 'NF' | head -n "$quota")
+          fi
           body=$(printf '%s\n' "$list" | jq -R . | jq -s --arg site "$SITE/" '{siteUrl: $site, urlList: .}')
           echo "$body" | jq '.urlList'
           code=$(curl -sS -o /tmp/b.txt -w '%{http_code}' -X POST "$api/SubmitUrlbatch?apikey=$BING_KEY" \
