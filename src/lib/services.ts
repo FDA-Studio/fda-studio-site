@@ -69,7 +69,7 @@ export const services: Service[] = [
       { title: "Expériences interactives", text: "Animations, 3D et son pour les marques qui veulent marquer les esprits, comme ce site." },
     ],
     steps: [
-      { title: "Échange", text: "Nous parlons de votre activité, de vos clients et de vos objectifs, à Tours ou en visio." },
+      { title: "Échange", text: "Nous parlons de votre activité, de vos clients et de vos objectifs, chez vous, par téléphone ou en visio." },
       { title: "Maquettes", text: "Vous validez la structure et le design avant la moindre ligne de code." },
       { title: "Développement", text: "Le site est construit, testé sur mobile, tablette et ordinateur, et optimisé pour la vitesse." },
       { title: "Mise en ligne", text: "Nom de domaine, hébergement, Google Search Console : tout est branché et vérifié." },
@@ -91,7 +91,7 @@ export const services: Service[] = [
       "Le branchement de Google Search Console pour suivre votre présence sur Google",
     ],
     local:
-      "Le studio est installé à Fondettes, aux portes de Tours. Nous rencontrons volontiers les entreprises de Tours, Joué-lès-Tours, Saint-Cyr-sur-Loire, Saint-Avertin, Chambray-lès-Tours, Saint-Pierre-des-Corps, La Riche, Amboise et du reste de l’Indre-et-Loire, et nous travaillons à distance avec des clients partout en France.",
+      "Le studio est installé à Fondettes, aux portes de Tours. Antoine vient rencontrer chez elles les entreprises de Tours, Joué-lès-Tours, Saint-Cyr-sur-Loire, Saint-Avertin, Chambray-lès-Tours, Saint-Pierre-des-Corps, La Riche, Amboise et du reste de l’Indre-et-Loire, comme partout dans le Centre-Val de Loire et la Sarthe. Ailleurs en France, le travail se fait par téléphone et en visio.",
     areaServed: ["Tours", "Joué-lès-Tours", "Saint-Cyr-sur-Loire", "Saint-Avertin", "Chambray-lès-Tours", "Saint-Pierre-des-Corps", "La Riche", "Fondettes", "Amboise", "Indre-et-Loire", "Centre-Val de Loire"],
     faq: [
       {
@@ -108,7 +108,7 @@ export const services: Service[] = [
       },
       {
         q: "Travaillez-vous avec des entreprises en dehors de Tours ?",
-        a: "Oui. Nous travaillons avec des entreprises partout en France, en visioconférence. Pour les entreprises de Touraine, nous pouvons aussi venir vous rencontrer.",
+        a: "Oui. Nous travaillons avec des entreprises partout en France, en visioconférence. Dans tout le Centre-Val de Loire et la Sarthe, Antoine vient aussi vous rencontrer chez vous.",
       },
       {
         q: "Pouvez-vous reprendre un site existant ?",
@@ -264,7 +264,7 @@ export const services: Service[] = [
       { q: "Imprimez-vous les affiches et les flyers ?", a: "Non. Nous concevons la maquette et livrons des fichiers prêts à imprimer, aux bons formats et avec les marges demandées par l’imprimeur. Vous choisissez librement votre imprimeur." },
       { q: "Pourquoi un seul interlocuteur pour toute la communication ?", a: "Parce que le logo, le site, les réseaux et les documents restent alors cohérents entre eux, et que vous n’avez qu’une personne à briefer." },
       { q: "Combien coûte un accompagnement en communication ?", a: "Cela dépend de ce que vous voulez faire : un logo seul, un site, ou une communication complète. Après un premier échange, vous recevez un devis détaillé et gratuit." },
-      { q: "Travaillez-vous en dehors de Tours ?", a: "Oui : à Orléans, au Mans, à Blois et partout en France, surtout en visio, avec des rendez-vous chez vous quand c’est utile." },
+      { q: "Travaillez-vous en dehors de Tours ?", a: "Oui : à Orléans, au Mans, à Blois et partout en France. Dans le Centre-Val de Loire et la Sarthe, Antoine vient chez vous ; ailleurs, le travail se fait par téléphone et en visio." },
     ],
   },
   {
@@ -434,6 +434,11 @@ export const services: Service[] = [
       { q: "Peut-on écouter l’agent vocal avant de se décider ?", a: "Oui. Une démonstration est disponible sur fdastudio.fr, et vous testez votre propre agent avant sa mise en service." },
       { q: "Combien coûte un agent vocal IA ou un chatbot IA ?", a: "Cela dépend du nombre d’appels, des outils à relier et de ce que l’agent doit faire. Après un premier échange, vous recevez un devis détaillé et gratuit." },
       { q: "Intervenez-vous à Orléans et au Mans ?", a: "Oui. Nous installons des agents vocaux IA et des chatbots IA pour des entreprises de Tours, d’Orléans, du Mans et de toute la France, chez vous ou à distance." },
+      { q: "Pour quels métiers un agent vocal IA est-il utile ?", a: "Pour toutes les entreprises qui manquent des appels : artisans sur leurs chantiers, agences immobilières pendant les visites, commerces et restaurants pendant le service, cabinets et professions libérales pendant les rendez-vous." },
+      { q: "Faut-il changer de numéro ou de logiciels ?", a: "Non. Vous gardez votre numéro : les appels sont renvoyés vers l’agent. Il peut proposer des créneaux de votre agenda, enregistrer les demandes dans votre CRM et vous envoyer le résumé de chaque appel. Les branchements possibles sont vérifiés avec vous avant le devis." },
+      { q: "L’agent peut-il prendre plusieurs appels en même temps ?", a: "Oui. Personne ne tombe sur une ligne occupée : le nombre d’appels simultanés est réglé selon votre volume d’appels." },
+      { q: "Peut-il me passer l’appel quand c’est important ?", a: "Oui. Selon vos règles, il qualifie la demande puis vous transfère l’appel pendant vos heures d’ouverture, ou propose un rendez-vous quand vous n’êtes pas disponible." },
+      { q: "En combien de temps l’agent est-il en service ?", a: "Une première version peut être écoutée rapidement, sur vos propres questions. Le délai complet dépend des outils à relier ; il est fixé dans le devis." },
     ],
   },
   {
@@ -493,7 +498,7 @@ export const services: Service[] = [
       "Un accompagnement pour les évolutions et les mises à jour des systèmes",
     ],
     local:
-      "Le studio est installé à Fondettes, près de Tours. Nous travaillons avec des entreprises et des porteurs de projet de Touraine en rendez-vous, et partout en France à distance.",
+      "Le studio est installé à Fondettes, près de Tours. Nous travaillons avec des entreprises et des porteurs de projet du Centre-Val de Loire et de la Sarthe en rendez-vous chez eux, et partout en France à distance.",
     faq: [
       {
         q: "Combien de temps faut-il pour développer une application ?",
@@ -586,7 +591,7 @@ export const services: Service[] = [
       "Un accompagnement pour la prise en main et les évolutions",
     ],
     local:
-      "Le studio est installé à Fondettes, aux portes de Tours. Nous rencontrons volontiers les équipes de Touraine pour observer leur façon de travailler, et nous accompagnons à distance des entreprises d’Orléans, du Mans et de toute la France.",
+      "Le studio est installé à Fondettes, aux portes de Tours. Antoine vient rencontrer les équipes dans tout le Centre-Val de Loire et la Sarthe, de Tours à Orléans et au Mans, pour observer leur façon de travailler. Ailleurs en France, l’accompagnement se fait à distance.",
     faq: [
       { q: "Pourquoi un CRM sur mesure plutôt qu’un logiciel du marché ?", a: "Un logiciel du marché convient quand votre façon de vendre ressemble à celle qu’il a prévue. Un CRM sur mesure se justifie quand vous adaptez votre travail à l’outil plutôt que l’inverse, ou quand le coût par utilisateur grimpe avec l’équipe. Nous vous disons franchement si un outil existant suffit." },
       { q: "Combien coûte un CRM sur mesure ?", a: "Cela dépend du nombre d’écrans, des automatismes et des branchements. Après un premier échange, vous recevez un devis détaillé et gratuit." },
@@ -655,7 +660,7 @@ export const services: Service[] = [
       "Un compte rendu qui distingue ce qui est mesuré de ce qui est estimé",
     ],
     local:
-      "Le studio est installé à Fondettes, près de Tours. Nous travaillons le référencement local d’entreprises de Tours, Joué-lès-Tours, Saint-Cyr-sur-Loire, Saint-Avertin, Chambray-lès-Tours et de toute la Touraine, et à distance pour Orléans, Le Mans, Blois et le reste de la France.",
+      "Le studio est installé à Fondettes, près de Tours. Nous travaillons le référencement local d’entreprises de Tours, Joué-lès-Tours, Saint-Cyr-sur-Loire, Saint-Avertin, Chambray-lès-Tours et de toute la Touraine, ainsi que d’Orléans, du Mans et de Blois, avec des rendez-vous chez vous, et à distance pour le reste de la France.",
     areaServed: ["Tours", "Joué-lès-Tours", "Saint-Cyr-sur-Loire", "Saint-Avertin", "Chambray-lès-Tours", "Indre-et-Loire", "Orléans", "Loiret", "Le Mans", "Sarthe", "Blois", "Loir-et-Cher"],
     faq: [
       { q: "Pouvez-vous garantir la première place sur Google ?", a: "Non, et personne ne le peut honnêtement : Google décide seul de son classement. Nous mettons en place tout ce qui dépend de vous et nous mesurons les progrès dans votre Search Console." },
@@ -722,7 +727,7 @@ export const services: Service[] = [
       "Une orientation vers un prestataire qualifié quand la situation l’exige",
     ],
     local:
-      "Le studio est installé à Fondettes, près de Tours. Nous intervenons pour des entreprises de Touraine, d’Orléans, du Mans et de toute la France, à distance la plupart du temps.",
+      "Le studio est installé à Fondettes, près de Tours. Nous intervenons pour des entreprises de Touraine, d’Orléans, du Mans et de toute la France : chez vous dans le Centre-Val de Loire et la Sarthe, à distance ailleurs.",
     faq: [
       { q: "Faites-vous des tests d’intrusion certifiés ?", a: "Non. Nous ne sommes pas un prestataire qualifié PASSI. Si votre assureur, un client ou une réglementation exige un test d’intrusion qualifié, nous vous le disons et vous orientons vers un prestataire adapté." },
       { q: "L’audit peut-il casser mon site ?", a: "Les vérifications sont choisies pour ne pas perturber le service. Toute intervention qui pourrait l’interrompre est annoncée et planifiée avec vous." },

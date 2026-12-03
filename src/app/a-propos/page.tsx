@@ -119,7 +119,7 @@ export default function AboutPage() {
           <h2 id="about-method" className="section-title lg:col-span-4">Notre façon de travailler.</h2>
           <ul className="lg:col-span-7 lg:col-start-6">
             {[
-              "Un premier échange à Tours ou en visio, pour comprendre votre activité avant de proposer quoi que ce soit.",
+              "Un premier échange chez vous, par téléphone ou en visio, pour comprendre votre activité avant de proposer quoi que ce soit.",
               "Des maquettes validées avant la moindre ligne de code.",
               "Des livraisons régulières que vous pouvez essayer, plutôt qu’un effet tunnel.",
               "Pour l’IA, un humain valide les décisions importantes et les erreurs sont suivies.",

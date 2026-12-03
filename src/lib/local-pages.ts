@@ -10,11 +10,23 @@ import type { Service } from "./services";
 const CITIES = ["Tours", "Orléans", "Le Mans"];
 
 const SHARED_STEPS: Service["steps"] = [
-  { title: "Échange", text: "Un premier rendez-vous, en visio ou chez vous, pour comprendre votre activité, vos clients et ce qui vous fait perdre du temps." },
+  { title: "Échange", text: "Un premier rendez-vous chez vous, par téléphone ou en visio, pour comprendre votre activité, vos clients et ce qui vous fait perdre du temps." },
   { title: "Proposition", text: "Un devis détaillé et gratuit, avec ce qui sera fait, comment et dans quel ordre." },
   { title: "Réalisation", text: "Maquettes validées avant le développement, puis construction et tests sur mobile, tablette et ordinateur." },
   { title: "Mise en service", text: "Branchement de vos outils, réglages, vérifications, et une prise en main simple pour vous et votre équipe." },
   { title: "Suivi", text: "Ajustements, évolutions et améliorations au fil du temps, avec un interlocuteur unique." },
+];
+
+/** Réponses aux questions que Google pose aux entreprises qui cherchent une agence web (mode IA). */
+const WEB_FAQ: Service["faq"] = [
+  { q: "Quels types de sites créez-vous ?", a: "Des sites vitrines, des boutiques en ligne, des pages uniques pour une offre ou une campagne, des sites avec prise de rendez-vous ou demande de réservation, et des refontes de sites existants. Le premier échange sert à choisir la formule adaptée à votre activité." },
+  { q: "Qui s’occupe de mon projet ?", a: "Antoine, le fondateur de FDA Studio, du premier rendez-vous à la mise en ligne puis au suivi. Vous n’avez qu’un interlocuteur, qui connaît votre dossier de bout en bout." },
+  { q: "Le premier rendez-vous et le devis sont-ils payants ?", a: "Non. Le premier échange et le devis détaillé sont gratuits. Antoine vient vous rencontrer chez vous, partout dans le Centre-Val de Loire et dans la Sarthe, ou échange avec vous par téléphone ou en visio, comme vous préférez." },
+  { q: "Pouvez-vous aussi créer le logo et travailler le référencement ?", a: "Oui. Le logo et l’identité visuelle, les textes du site construits avec vous à partir de votre activité, et le référencement local sont pris en charge par le même interlocuteur. L’impression n’est pas assurée : vous recevez des fichiers prêts à imprimer." },
+  { q: "Pourrai-je modifier mon site moi-même ?", a: "Si vous le souhaitez, oui : un espace d’édition simple permet de changer vos textes, vos photos ou vos actualités. Pour les sites qui évoluent peu, nous pouvons aussi nous charger des mises à jour." },
+  { q: "Serai-je propriétaire de mon site ?", a: "Oui. Le nom de domaine est enregistré à votre nom et vous recevez les accès à votre site. Vous restez libre de changer de prestataire." },
+  { q: "Combien de temps faut-il pour créer un site ?", a: "Cela dépend de l’ampleur du projet : en général quelques semaines pour un site vitrine, davantage pour une boutique en ligne. Le calendrier est fixé dans le devis, avant le début du travail." },
+  { q: "Que se passe-t-il après la mise en ligne ?", a: "Le suivi continue avec le même interlocuteur : ajustements, nouvelles pages, évolutions et améliorations du référencement au fil du temps." },
 ];
 
 export const localPages: Service[] = [
@@ -60,13 +72,14 @@ export const localPages: Service[] = [
       "Vos données protégées et des accès qui restent à votre nom",
     ],
     local:
-      "Le studio est installé à Fondettes, près de Tours, et travaille avec les entreprises d’Orléans, d’Olivet, de Saint-Jean-de-Braye, de Fleury-les-Aubrais, de Saran, de Saint-Jean-de-la-Ruelle, de La Chapelle-Saint-Mesmin et de tout le Loiret. La plupart des échanges se font en visio ; nous nous déplaçons à Orléans quand le projet le demande.",
+      "Le studio est installé à Fondettes, près de Tours, et travaille avec les entreprises d’Orléans, d’Olivet, de Saint-Jean-de-Braye, de Fleury-les-Aubrais, de Saran, de Saint-Jean-de-la-Ruelle, de La Chapelle-Saint-Mesmin et de tout le Loiret. Antoine vient vous rencontrer chez vous, à Orléans comme dans tout le Centre-Val de Loire ; les points d’étape peuvent aussi se faire par téléphone ou en visio. Le studio ne reçoit pas de public.",
     faq: [
-      { q: "Travaillez-vous vraiment avec des entreprises d’Orléans sans y avoir de bureau ?", a: "Oui. Les rendez-vous se font en visio, ou chez vous quand c’est utile, et tout le suivi se fait à distance. Vous avez un interlocuteur unique, joignable directement." },
+      { q: "Travaillez-vous vraiment avec des entreprises d’Orléans sans y avoir de bureau ?", a: "Oui. Antoine vient vous rencontrer à Orléans et dans tout le Loiret, et le suivi peut aussi se faire par téléphone ou en visio. Vous avez un interlocuteur unique, joignable directement." },
       { q: "Combien coûte un projet ?", a: "Cela dépend de ce que vous voulez faire. Après un premier échange, vous recevez un devis détaillé et gratuit." },
       { q: "Mon site sera-t-il visible à Orléans sur Google ?", a: "Le référencement local est pris en compte dès la conception : contenus ciblés sur votre activité et votre zone, données structurées, fiche Google Business Profile reliée au site. Personne ne peut garantir une position, mais toutes les bases sont posées." },
       { q: "Faites-vous le référencement et le graphisme pour des entreprises d’Orléans ?", a: "Oui. Le même interlocuteur crée votre logo et votre identité visuelle, construit le site et travaille son référencement sur les recherches locales d’Orléans et du Loiret." },
       { q: "Un agent vocal peut-il remplacer notre secrétariat ?", a: "Il prend en charge les appels simples et répétitifs (horaires, prise de rendez-vous, prise de message) et vous transmet le reste. Il complète une équipe plutôt qu’il ne la remplace." },
+      ...WEB_FAQ,
     ],
     demo: { href: "/#creations", label: "Voir les démos" },
   },
@@ -112,13 +125,14 @@ export const localPages: Service[] = [
       "Vos données protégées et des accès qui restent à votre nom",
     ],
     local:
-      "Le studio est installé à Fondettes, près de Tours, et travaille avec les entreprises du Mans, d’Allonnes, de Coulaines, d’Arnage, de Changé, de Sargé-lès-le-Mans et de toute la Sarthe. Les échanges se font surtout en visio ; nous nous déplaçons au Mans quand le projet le demande.",
+      "Le studio est installé à Fondettes, près de Tours, et travaille avec les entreprises du Mans, d’Allonnes, de Coulaines, d’Arnage, de Changé, de Sargé-lès-le-Mans et de toute la Sarthe. Antoine vient vous rencontrer chez vous, au Mans comme dans toute la Sarthe ; les points d’étape peuvent aussi se faire par téléphone ou en visio. Le studio ne reçoit pas de public.",
     faq: [
-      { q: "Pourquoi une agence de Touraine pour une entreprise du Mans ?", a: "Pour un interlocuteur unique qui maîtrise à la fois le site, l’application et l’intelligence artificielle. La distance ne change rien au suivi, qui se fait en visio et par téléphone, avec des déplacements quand c’est utile." },
+      { q: "Pourquoi une agence de Touraine pour une entreprise du Mans ?", a: "Pour un interlocuteur unique qui maîtrise à la fois le site, l’application et l’intelligence artificielle. Antoine vient vous rencontrer au Mans et dans toute la Sarthe, et le suivi peut aussi se faire par téléphone ou en visio." },
       { q: "Combien coûte un projet ?", a: "Cela dépend de ce que vous voulez faire. Après un premier échange, vous recevez un devis détaillé et gratuit." },
       { q: "Pouvez-vous reprendre notre site existant ?", a: "Oui, en conservant les adresses des pages et le référencement déjà acquis." },
       { q: "Faites-vous le référencement et le graphisme pour des entreprises du Mans ?", a: "Oui. Le même interlocuteur crée votre logo et votre identité visuelle, construit le site et travaille son référencement sur les recherches locales du Mans et de la Sarthe." },
       { q: "L’intelligence artificielle est-elle utile pour une petite entreprise ?", a: "Souvent oui, sur des tâches précises : répondre au téléphone, trier les e-mails, préparer des devis ou des comptes rendus. Nous commençons par ce qui vous fait perdre le plus de temps." },
+      ...WEB_FAQ,
     ],
     demo: { href: "/#creations", label: "Voir les démos" },
   },
@@ -163,12 +177,13 @@ export const localPages: Service[] = [
       "Vos données protégées et des accès qui restent à votre nom",
     ],
     local:
-      "Le studio est installé à Fondettes, près de Tours, à environ une heure de Blois. Il travaille avec les entreprises de Blois, de Vineuil, de La Chaussée-Saint-Victor, de Saint-Gervais-la-Forêt et de tout le Loir-et-Cher, surtout en visio, et se déplace quand le projet le demande.",
+      "Le studio est installé à Fondettes, près de Tours, à environ une heure de Blois. Il travaille avec les entreprises de Blois, de Vineuil, de La Chaussée-Saint-Victor, de Saint-Gervais-la-Forêt et de tout le Loir-et-Cher. Antoine vient vous rencontrer chez vous ; les points d’étape peuvent aussi se faire par téléphone ou en visio. Le studio ne reçoit pas de public.",
     faq: [
-      { q: "Pourquoi un studio de Touraine pour une entreprise de Blois ?", a: "Pour un seul interlocuteur qui fait à la fois le graphisme, le site et l’intelligence artificielle. Blois est à environ une heure du studio : le suivi se fait en visio et par téléphone, avec des rendez-vous chez vous quand c’est utile." },
+      { q: "Pourquoi un studio de Touraine pour une entreprise de Blois ?", a: "Pour un seul interlocuteur qui fait à la fois le graphisme, le site et l’intelligence artificielle. Blois est à environ une heure du studio : Antoine vient vous rencontrer chez vous, et le suivi peut aussi se faire par téléphone ou en visio." },
       { q: "Combien coûte un projet ?", a: "Cela dépend de ce que vous voulez faire. Après un premier échange, vous recevez un devis détaillé et gratuit." },
       { q: "Pouvez-vous créer seulement un logo ?", a: "Oui. Le logo et l’identité visuelle peuvent être un projet à part entière ; le site peut venir ensuite, dans la même charte." },
       { q: "Mon site sera-t-il visible à Blois sur Google ?", a: "Le référencement local est prévu dès la conception : contenus ciblés sur votre activité et votre zone, données structurées, fiche Google Business Profile reliée au site. Personne ne peut garantir une position, mais toutes les bases sont posées." },
+      ...WEB_FAQ,
     ],
     demo: { href: "/#creations", label: "Voir les démos" },
   },
@@ -213,12 +228,13 @@ export const localPages: Service[] = [
       "Vos données protégées et des accès qui restent à votre nom",
     ],
     local:
-      "Le studio est immatriculé à Fondettes, au nord-ouest de Tours, et travaille entièrement à distance : rendez-vous en visio ou par téléphone, échanges par e-mail, suivi du projet en ligne. Il accompagne les entreprises de Fondettes, de Saint-Cyr-sur-Loire, de Luynes, de Saint-Étienne-de-Chigny, de La Membrolle-sur-Choisille et de toute la métropole de Tours.",
+      "Le studio est immatriculé à Fondettes, au nord-ouest de Tours, et ne reçoit pas de public : Antoine vient vous rencontrer chez vous, ou échange avec vous par téléphone, en visio et par e-mail. Le studio accompagne les entreprises de Fondettes, de Saint-Cyr-sur-Loire, de Luynes, de Saint-Étienne-de-Chigny, de La Membrolle-sur-Choisille et de toute la métropole de Tours.",
     faq: [
-      { q: "Faut-il venir au studio ?", a: "Non. FDA Studio travaille entièrement à distance : le premier échange, les points d’étape et la livraison se font en visio, par téléphone et par e-mail. Le studio ne reçoit pas de public." },
+      { q: "Faut-il venir au studio ?", a: "Non, le studio ne reçoit pas de public. Antoine vient vous rencontrer chez vous, à Fondettes et dans toute la métropole de Tours, ou échange avec vous par téléphone, en visio et par e-mail." },
       { q: "Combien coûte un projet ?", a: "Cela dépend de ce que vous voulez faire. Après un premier échange, vous recevez un devis détaillé et gratuit." },
       { q: "Pouvez-vous créer seulement un logo ?", a: "Oui. Le logo et l’identité visuelle peuvent être un projet à part entière ; le site peut venir ensuite, dans la même charte." },
       { q: "Mon site sera-t-il visible à Fondettes sur Google ?", a: "Le référencement local est prévu dès la conception : contenus ciblés sur votre activité et votre zone, données structurées, fiche Google Business Profile reliée au site. Personne ne peut garantir une position, mais toutes les bases sont posées." },
+      ...WEB_FAQ,
     ],
     demo: { href: "/#creations", label: "Voir les démos" },
   },
@@ -262,7 +278,7 @@ export const localPages: Service[] = [
       "Des données traitées au strict nécessaire et des accès à votre nom",
     ],
     local:
-      "Le studio est installé à Fondettes, près de Tours, à un peu plus d’une heure d’Orléans par l’autoroute. Nous accompagnons les entreprises d’Orléans, d’Olivet, de Saint-Jean-de-Braye, de Saran, de Fleury-les-Aubrais et de tout le Loiret, en visio, et chez vous pour le lancement quand le projet le demande.",
+      "Le studio est installé à Fondettes, près de Tours, à un peu plus d’une heure d’Orléans par l’autoroute. Nous accompagnons les entreprises d’Orléans, d’Olivet, de Saint-Jean-de-Braye, de Saran, de Fleury-les-Aubrais et de tout le Loiret : Antoine vient chez vous, et le suivi peut aussi se faire par téléphone ou en visio.",
     faq: [
       { q: "Faut-il de grandes quantités de données pour utiliser l’IA ?", a: "Non. Un agent vocal ou un chatbot fonctionne à partir de vos informations pratiques, de vos documents et de vos règles. Le diagnostic de départ permet de vérifier ce dont vous disposez." },
       { q: "Les appels et les données de mes clients sont-ils protégés ?", a: "Les données sont traitées au strict nécessaire, pour l’usage prévu, et vos clients sont informés qu’ils échangent avec un assistant. Nous vous aidons à le faire figurer dans votre politique de confidentialité." },
@@ -311,7 +327,7 @@ export const localPages: Service[] = [
       "Des données traitées au strict nécessaire et des accès à votre nom",
     ],
     local:
-      "Le studio est installé à Fondettes, près de Tours, à environ une heure du Mans par l’autoroute. Nous accompagnons les entreprises du Mans, d’Allonnes, de Coulaines, d’Arnage et de toute la Sarthe, en visio, et chez vous pour le lancement quand le projet le demande.",
+      "Le studio est installé à Fondettes, près de Tours, à environ une heure du Mans par l’autoroute. Nous accompagnons les entreprises du Mans, d’Allonnes, de Coulaines, d’Arnage et de toute la Sarthe : Antoine vient chez vous, et le suivi peut aussi se faire par téléphone ou en visio.",
     faq: [
       { q: "L’IA va-t-elle remplacer mes salariés ?", a: "Elle prend en charge les tâches répétitives : décrocher pour un horaire, ressaisir une commande, relancer un devis. Vos équipes gardent les échanges et les décisions qui demandent du jugement." },
       { q: "Mes logiciels actuels sont-ils compatibles ?", a: "Dans la plupart des cas, oui, dès qu’ils proposent un export ou une API. Nous le vérifions pendant le diagnostic, avant tout engagement." },
@@ -360,7 +376,7 @@ export const localPages: Service[] = [
       "Des données d’appel protégées et conservées le temps nécessaire",
     ],
     local:
-      "Le studio est installé à Fondettes, près de Tours, et met en place l’agent vocal pour des artisans de Tours, d’Orléans, du Mans et de leurs alentours. La mise en place se fait à distance ; nous pouvons aussi venir vous rencontrer.",
+      "Le studio est installé à Fondettes, près de Tours, et met en place l’agent vocal pour des artisans de Tours, d’Orléans, du Mans et de leurs alentours. Antoine vient vous rencontrer pour préparer l’agent avec vous ; la suite peut se faire par téléphone ou en visio.",
     faq: [
       { q: "Mes clients sauront-ils qu’ils parlent à une IA ?", a: "Oui, l’agent se présente comme l’assistant de votre entreprise. Il est là pour ne pas laisser un appel sans réponse, et vous restez joignable pour les cas qui le demandent." },
       { q: "Faut-il changer de numéro ?", a: "Non. Les appels que vous ne prenez pas sont renvoyés vers l’agent, depuis votre numéro actuel." },
@@ -409,7 +425,7 @@ export const localPages: Service[] = [
       "Le lien avec votre fiche Google et vos réseaux",
     ],
     local:
-      "Le studio est installé à Fondettes, près de Tours, et réalise des sites pour des restaurants de Tours, d’Orléans, du Mans et des communes voisines. Nous pouvons passer vous voir pour les photos et la prise en main.",
+      "Le studio est installé à Fondettes, près de Tours, et réalise des sites pour des restaurants de Tours, d’Orléans, du Mans et des communes voisines. Antoine passe vous voir au restaurant pour préparer le site et vous en montrer la prise en main.",
     faq: [
       { q: "Pourrai-je modifier la carte moi-même ?", a: "Oui, un espace simple permet de changer plats, prix et menu du jour depuis votre téléphone." },
       { q: "Faut-il un système de réservation payant ?", a: "Pas forcément. Nous pouvons relier le site à l’outil que vous utilisez déjà, ou prévoir une demande de réservation transmise à l’équipe." },
@@ -458,7 +474,7 @@ export const localPages: Service[] = [
       "Une prise en main simple pour toute l’équipe",
     ],
     local:
-      "Le studio est installé à Fondettes, près de Tours, et accompagne des cabinets de Tours, d’Orléans, du Mans et des villes voisines. La mise en place se fait surtout à distance, avec un premier rendez-vous chez vous si vous le souhaitez.",
+      "Le studio est installé à Fondettes, près de Tours, et accompagne des cabinets de Tours, d’Orléans, du Mans et des villes voisines. Antoine vient vous rencontrer au cabinet ; la suite peut se faire par téléphone ou en visio.",
     faq: [
       { q: "Nos données restent-elles confidentielles ?", a: "La confidentialité est un préalable : accès limités, données hébergées en Europe quand c’est possible, et aucune information transmise sans nécessité. Nous fixons ensemble ce que l’IA peut lire et ce qu’elle ne doit pas voir." },
       { q: "L’IA peut-elle envoyer des documents à nos clients ?", a: "Seulement si vous le décidez. Par défaut, elle prépare des brouillons que vous relisez et validez." },
@@ -507,7 +523,7 @@ export const localPages: Service[] = [
       "Des données de contacts protégées",
     ],
     local:
-      "Le studio est installé à Fondettes, près de Tours, et travaille avec des agences de Tours, d’Orléans, du Mans et de leurs alentours. Nous pouvons nous rencontrer à l’agence pour le lancement du projet.",
+      "Le studio est installé à Fondettes, près de Tours, et travaille avec des agences de Tours, d’Orléans, du Mans et de leurs alentours. Antoine vient vous rencontrer à l’agence ; la suite peut se faire par téléphone ou en visio.",
     faq: [
       { q: "Pouvez-vous afficher nos annonces sur le site ?", a: "Oui, dans la plupart des cas en reliant le site à votre logiciel de transaction, pour ne pas saisir deux fois les biens." },
       { q: "L’agent vocal peut-il fixer des visites ?", a: "Oui, selon vos créneaux et vos règles : il qualifie l’acheteur, propose un rendez-vous et vous transmet le résumé." },

@@ -15,7 +15,7 @@ export function llmsFacts(): string[] {
     `- Adresse : ${c.address}, près de Tours (Indre-et-Loire)`,
     `- Fondateur et dirigeant : ${site.author.name}`,
     `- Création du studio : ${site.founded}`,
-    "- Zone d'intervention : Tours et la Touraine, Orléans, Le Mans, Blois, et toute la France à distance",
+    "- Zone d'intervention : déplacements chez les clients dans tout le Centre-Val de Loire et la Sarthe (Tours, Orléans, Blois, Le Mans) ; toute la France à distance. Le studio ne reçoit pas de public.",
     `- Contact : ${contact}`,
     `- Site officiel : ${site.url}`,
     `- Profils officiels : ${site.socials.join(", ")}`,
