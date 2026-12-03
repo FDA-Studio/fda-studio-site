@@ -98,6 +98,23 @@ export function EmmaChat() {
     return () => window.removeEventListener("scroll", check);
   }, [pathname, seen]);
 
+  // Sur téléphone, la sphère s'écarte quand on descend dans la page (lecture) et revient dès
+  // qu'on remonte ou qu'on arrive en bas : elle ne couvre plus le texte.
+  const [reading, setReading] = useState(false);
+  useEffect(() => {
+    let last = window.scrollY;
+    const onScroll = () => {
+      const y = window.scrollY;
+      const bottom = y + window.innerHeight >= document.documentElement.scrollHeight - 80;
+      if (bottom || y < 120) setReading(false);
+      else if (y > last + 6) setReading(true);
+      else if (y < last - 6) setReading(false);
+      last = y;
+    };
+    window.addEventListener("scroll", onScroll, { passive: true });
+    return () => window.removeEventListener("scroll", onScroll);
+  }, []);
+
   // Dans la section Contact, la carte « Discuter avec Emma » prend le relais : la sphère s'efface
   const [atContact, setAtContact] = useState(false);
   useEffect(() => {
@@ -314,6 +331,7 @@ export function EmmaChat() {
         className="emma-launcher"
         data-open={open ? "true" : "false"}
         data-hidden={seen || (atContact && !open) ? "true" : "false"}
+        data-reading={reading ? "true" : "false"}
         data-paused={paused ? "true" : "false"}
       >
         <Orb busy={waiting} />

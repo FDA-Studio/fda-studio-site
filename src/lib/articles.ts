@@ -156,7 +156,9 @@ function render(body: string) {
       },
       table(token: Tokens.Table) {
         const head = token.header.map((c) => `<th>${this.parser.parseInline(c.tokens)}</th>`).join("");
-        const rows = token.rows.map((r) => `<tr>${r.map((c) => `<td>${this.parser.parseInline(c.tokens)}</td>`).join("")}</tr>`).join("");
+        // data-label : nom de la colonne, affiché au-dessus de la valeur quand le tableau s'empile sur téléphone
+        const labels = token.header.map((c) => escapeHtml(c.text.replace(/[*_`]/g, "")));
+        const rows = token.rows.map((r) => `<tr>${r.map((c, i) => `<td data-label="${labels[i] ?? ""}">${this.parser.parseInline(c.tokens)}</td>`).join("")}</tr>`).join("");
         return `<div class="table-scroll"><table><thead><tr>${head}</tr></thead><tbody>${rows}</tbody></table></div>`;
       },
     },
