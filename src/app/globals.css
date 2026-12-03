@@ -528,12 +528,14 @@ html[data-sound-auto="waiting"] [data-sound-toggle] { animation: sound-breathe 2
 .world[data-past="true"] { pointer-events: none; }
 .world[data-past="true"] .sw-copylayer, .world[data-past="true"] .sw-route, .world[data-past="true"] .sw-stage, .world[data-past="true"] .sw-scrollbar { visibility: hidden; }
 /* La section suivante remonte par-dessus le dernier écran du film, avec un voile dégradé :
-   les démos émergent de l'obscurité au lieu d'apparaître d'un bloc. */
-#creations {
+   les offres émergent de l'obscurité au lieu d'apparaître d'un bloc. */
+#offres {
   z-index: 45;
+  border-top: 0;
   padding-top: calc(42vh + var(--section-y) * 0.6);
   background: linear-gradient(to bottom, rgba(15, 16, 18, 0) 0%, rgba(15, 16, 18, 0.6) 20vh, var(--color-graphite) 42vh);
 }
+#creations { z-index: 45; }
 @media (prefers-reduced-motion: reduce) {
   .world .sw-stage { transform: none; }
 }
@@ -941,3 +943,109 @@ footer ul a {
   padding-block: 0.25rem;
   background-origin: content-box; /* le soulignement animé reste collé au texte */
 }
+
+/* --------------------------------------------------------------------------
+   Accueil : scènes des cartes d'offres (OffreVisual.tsx)
+   -------------------------------------------------------------------------- */
+.ov {
+  position: relative;
+  aspect-ratio: 16 / 10;
+  overflow: hidden;
+  border-radius: 1rem;
+  border: 1px solid var(--color-line);
+  background:
+    radial-gradient(120% 90% at 80% 0%, rgba(47, 91, 255, 0.22), transparent 60%),
+    radial-gradient(90% 80% at 0% 100%, rgba(110, 75, 255, 0.16), transparent 60%),
+    var(--color-surface);
+  display: grid;
+  place-items: center;
+  padding: 7%;
+  font-family: var(--font-sans);
+  line-height: 1.2;
+}
+.ov * { transition: transform 420ms var(--ease-out), opacity 420ms var(--ease-out); }
+.ov small { font-size: 8px; color: var(--color-muted); }
+.ov img { display: block; width: 100%; height: auto; }
+
+/* Fenêtre de navigateur */
+.ov-browser { width: 100%; border-radius: 9px; background: var(--color-ink); border: 1px solid var(--color-line-strong); overflow: hidden; box-shadow: 0 20px 40px -18px rgba(0,0,0,0.85); }
+.ov-browser__bar { display: flex; align-items: center; gap: 4px; padding: 5px 7px; border-bottom: 1px solid var(--color-line); background: var(--color-raised); }
+.ov-browser__bar i { width: 6px; height: 6px; border-radius: 50%; background: var(--color-line-strong); }
+.ov-browser__bar i:nth-child(1) { background: #ff5f57; } .ov-browser__bar i:nth-child(2) { background: #febc2e; } .ov-browser__bar i:nth-child(3) { background: #28c840; }
+.ov-browser__bar span { margin-left: 8px; flex: 1; max-width: 62%; height: 12px; border-radius: 99px; background: var(--color-ink); font-size: 7px; line-height: 12px; padding-inline: 7px; color: var(--color-muted); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.ov-shot { aspect-ratio: 16 / 10; object-fit: cover; object-position: top; }
+
+/* Identité visuelle : la charte du studio */
+.ov-id { display: grid; grid-template-columns: 0.9fr 1.1fr; gap: 9%; width: 100%; align-items: center; }
+.ov-id__mark { aspect-ratio: 1; border-radius: 22%; display: grid; place-items: center; background: linear-gradient(140deg, var(--color-accent), var(--color-violet)); box-shadow: 0 20px 40px -18px rgba(47,91,255,0.7); }
+.ov-id__side { display: grid; gap: 9px; }
+.ov-id__swatches { display: flex; gap: 8px; }
+.ov-id__swatches span { display: grid; gap: 3px; justify-items: center; }
+.ov-id__swatches i { display: block; width: 20px; height: 20px; border-radius: 50%; border: 1px solid var(--color-line-strong); }
+.ov-id__swatches small { font-size: 6.5px; letter-spacing: 0.02em; }
+.ov-id__type { font-family: var(--font-display); font-weight: 600; font-size: 22px; letter-spacing: -0.04em; color: var(--color-paper); }
+.ov-id__type small { font-family: var(--font-sans); letter-spacing: 0; font-weight: 400; margin-left: 4px; }
+.ov-id__card { display: flex; align-items: center; gap: 7px; padding: 7px 9px; border-radius: 6px; background: var(--color-paper); width: fit-content; box-shadow: 0 10px 20px -10px rgba(0,0,0,0.8); }
+.ov-id__card span { display: grid; }
+.ov-id__card strong { font-size: 8px; color: var(--color-ink); font-weight: 600; }
+.ov-id__card small { font-size: 6.5px; color: #55585e; }
+
+/* E-commerce : une boutique d'exemple */
+.ov-shop__head { display: flex; justify-content: space-between; align-items: center; padding: 7px 9px 4px; }
+.ov-shop__head strong { font-size: 10px; color: var(--color-paper); font-weight: 600; }
+.ov-shop__cart { font-size: 8px; color: var(--color-soft); display: inline-flex; gap: 4px; align-items: center; }
+.ov-shop__cart b { min-width: 13px; height: 13px; border-radius: 99px; background: var(--color-accent); color: var(--color-paper); font-size: 7px; line-height: 13px; text-align: center; }
+.ov-shop__grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 7px; padding: 4px 9px 9px; }
+.ov-shop__item { display: grid; gap: 3px; }
+.ov-shop__img { display: block; aspect-ratio: 1; border-radius: 6px; }
+.ov-shop__img--a { background: radial-gradient(circle at 50% 70%, #f6d8a8 0 18%, transparent 19%), radial-gradient(circle at 50% 38%, #ffb347 0 5%, transparent 6%), linear-gradient(160deg, #3a2f45, #1e1a26); }
+.ov-shop__img--b { background: radial-gradient(ellipse 30% 26% at 46% 58%, #d9cbb8 0 98%, transparent 100%), linear-gradient(160deg, #2c3a4a, #1a2230); }
+.ov-shop__img--c { background: linear-gradient(90deg, transparent 30%, #c9b79a 30% 70%, transparent 70%) center / 100% 70% no-repeat, linear-gradient(160deg, #3b3a2f, #22211b); }
+.ov-shop__item small { font-size: 7px; color: var(--color-soft); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.ov-shop__item span { font-size: 8px; font-weight: 600; color: var(--color-paper); }
+.ov-shop__item em { font-style: normal; font-size: 7px; text-align: center; padding: 3px 0; border-radius: 99px; background: var(--color-accent); color: var(--color-paper); }
+
+/* Landing page et refonte : avant / après */
+.ov-landing { position: relative; width: 100%; height: 100%; }
+.ov-landing__old, .ov-landing__new { position: absolute; width: 70%; }
+.ov-landing__old { left: 0; top: 2%; opacity: 0.6; transform: rotate(-4deg); }
+.ov-landing__new { right: 0; bottom: 0; }
+.ov-browser--old { filter: grayscale(1); }
+.ov-old { display: grid; gap: 5px; padding: 8px; background: #d8d8d4; aspect-ratio: 16 / 10; align-content: start; }
+.ov-old b { display: block; height: 5px; background: #9a9a96; width: 80%; }
+.ov-old b:first-child { height: 9px; width: 50%; background: #6b6b67; }
+.ov-old div { display: flex; gap: 5px; margin-top: 4px; }
+.ov-old div i { display: block; flex: 1; height: 22px; background: #b5b5b0; }
+.ov-landing__new .ov-browser { border-color: rgba(111,139,255,0.55); box-shadow: 0 24px 50px -18px rgba(47,91,255,0.6); }
+.ov-tag { position: absolute; z-index: 1; top: -8px; left: 8px; font-size: 7px; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; padding: 3px 7px; border-radius: 99px; background: var(--color-raised); color: var(--color-muted); border: 1px solid var(--color-line-strong); }
+.ov-tag--new { background: var(--color-accent); color: var(--color-paper); border-color: transparent; }
+
+/* Applications : l'agenda du jour et un devis signé */
+.ov-apps { position: relative; height: 100%; width: 100%; display: grid; place-items: center; }
+.ov-phone { position: relative; height: 100%; aspect-ratio: 9 / 17; border-radius: 16px; border: 2px solid var(--color-line-strong); background: var(--color-ink); padding: 16px 8px 8px; display: grid; align-content: start; gap: 5px; box-shadow: 0 20px 40px -18px rgba(0,0,0,0.85); }
+.ov-phone__notch { position: absolute; top: 5px; left: 50%; width: 30%; height: 4px; transform: translateX(-50%); border-radius: 99px; background: var(--color-line-strong); }
+.ov-phone__title { font-size: 10px; font-weight: 600; color: var(--color-paper); margin-bottom: 2px; }
+.ov-phone__row { display: grid; gap: 1px; padding: 4px 5px; border-radius: 5px; background: var(--color-raised); border-left: 2px solid var(--color-accent); }
+.ov-phone__row:nth-of-type(3) { border-left-color: var(--color-violet-bright); }
+.ov-phone__row small { font-size: 6.5px; }
+.ov-phone__row span { font-size: 7.5px; color: var(--color-paper); }
+.ov-phone__fab { position: absolute; right: 7px; bottom: 7px; width: 16px; height: 16px; border-radius: 50%; background: var(--color-accent); color: var(--color-paper); font-size: 11px; line-height: 16px; text-align: center; }
+.ov-apps__notif { position: absolute; right: 3%; top: 14%; display: flex; gap: 6px; align-items: center; padding: 7px 9px; border-radius: 10px; background: rgba(26,27,31,0.95); border: 1px solid var(--color-line-strong); box-shadow: 0 14px 30px -12px rgba(0,0,0,0.9); }
+.ov-apps__notif i { font-style: normal; width: 16px; height: 16px; border-radius: 5px; background: var(--color-ok); color: var(--color-ink); font-size: 9px; line-height: 16px; text-align: center; font-weight: 700; }
+.ov-apps__notif span { display: grid; }
+.ov-apps__notif strong { font-size: 8px; color: var(--color-paper); font-weight: 600; }
+
+/* Survol de la carte : chaque scène bouge un peu */
+@media (hover: hover) and (prefers-reduced-motion: no-preference) {
+  .offer-card:hover .ov-id__mark { transform: rotate(-6deg) scale(1.04); }
+  .offer-card:hover .ov-id__card { transform: translateY(-3px) rotate(-2deg); }
+  .offer-card:hover .ov--vitrine .ov-browser { transform: scale(1.03); }
+  .offer-card:hover .ov-shop__item:nth-child(2) { transform: translateY(-4px); }
+  .offer-card:hover .ov-shop__cart b { transform: scale(1.25); }
+  .offer-card:hover .ov-landing__old { transform: rotate(-7deg) translateX(-6%); opacity: 0.35; }
+  .offer-card:hover .ov-landing__new { transform: translateY(-4%); }
+  .offer-card:hover .ov-apps__notif { transform: translateY(-6px); }
+  .offer-card:hover .ov-phone { transform: rotate(-3deg); }
+}
+.ov--vitrine .ov-browser { height: 100%; display: flex; flex-direction: column; }
+.ov--vitrine .ov-shot { flex: 1; min-height: 0; height: 100%; aspect-ratio: auto; }
