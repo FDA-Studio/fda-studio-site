@@ -17,7 +17,7 @@ export default function PrivacyPage() {
     <LegalPage title="Confidentialité" path="/confidentialite/">
       <div>
         <h2>En bref</h2>
-        <p>Ce site ne dépose aucun cookie de mesure d’audience ni de publicité, et n’utilise aucun traceur publicitaire. Nous traitons uniquement les données que vous nous transmettez (formulaire, e-mail, chat ou démo d’Emma), celles de nos clients pour gérer nos projets, et, pour la prospection, des informations professionnelles publiques sur les entreprises. Nous ne vendons ni ne cédons aucune donnée.</p>
+        <p>Ce site ne dépose aucun cookie de mesure d’audience ni de publicité, et n’utilise aucun traceur publicitaire. Nous traitons uniquement les données que vous nous transmettez (formulaire, e-mail, chat ou démo d’Emma), celles de nos clients pour gérer nos projets, et, pour la prospection, des informations professionnelles publiques sur les entreprises. Nous ne vendons ni ne cédons aucune donnée. Le badge La Fabrique du Net, en bas de page, est fourni par La Fabrique du Net : il lui indique, sans cookie ni identifiant, la page où il s’affiche, quand il est vu et quand il est cliqué.</p>
       </div>
       <div>
         <h2>Responsable du traitement</h2>
