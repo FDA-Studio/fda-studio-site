@@ -28,6 +28,16 @@ export function World() {
   const [progress, setProgress] = useState(0);
   const [ready, setReady] = useState(false);
   const [entered, setEntered] = useState(false);
+  // Arrivée par un lien vers une section de la page (ex. « /#contact » depuis une page ville) :
+  // pas d'écran d'entrée ni de vol, le visiteur va droit à la section demandée.
+  const [skipGate, setSkipGate] = useState(false);
+
+  useEffect(() => {
+    const id = decodeURIComponent(window.location.hash.slice(1));
+    if (!id || WORLD_ANCHORS[id] || !document.getElementById(id)) return;
+    setSkipGate(true);
+    setEntered(true);
+  }, []);
 
   useEffect(() => {
     const el = host.current;
@@ -126,6 +136,14 @@ export function World() {
         if (i >= 0) world?.jumpTo(i);
       };
       window.addEventListener(WORLD_GOTO, onGoTo);
+      // Lien direct vers une section de la page : on y va une fois le monde en place
+      // (sa hauteur n'est connue qu'après le montage du moteur).
+      const target = decodeURIComponent(window.location.hash.slice(1));
+      if (target && !WORLD_ANCHORS[target]) {
+        const go = () => document.getElementById(target)?.scrollIntoView({ behavior: "auto" });
+        requestAnimationFrame(go);
+        window.setTimeout(go, 400); // si la mise en page bouge encore (polices, images)
+      }
       // Le temps du film continue d'évoluer après le dernier événement de scroll (lissage) :
       // on relit l'état à chaque image tant que le vol est à l'écran.
       const tick = () => {
@@ -159,7 +177,7 @@ export function World() {
   return (
     <>
       {/* L’écran reste monté pendant sa sortie (explosion des particules), puis se retire de lui-même */}
-      <Gate
+      {!skipGate && <Gate
         progress={progress}
         ready={ready}
         onEnter={() => {
@@ -167,7 +185,7 @@ export function World() {
           const scene = WORLD_ANCHORS[window.location.hash.slice(1)];
           if (scene) window.setTimeout(() => window.dispatchEvent(new CustomEvent(WORLD_GOTO, { detail: scene })), 400);
         }}
-      />
+      />}
       <div ref={host} className="world" data-entered={entered ? "true" : "false"} aria-hidden />
     </>
   );
