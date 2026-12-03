@@ -25,8 +25,11 @@ intention d'achat ne compte pas.
 2. Vérifier les pull requests SEO encore ouvertes sur `FDA-Studio/fda-studio-site` (passages
    interrompus) : terminer chacune (contrôles, liste de contrôle, fusion) ou la fermer et passer
    son sujet en `écarté (<raison>)` dans le plan. Aucune PR d'article ne reste en attente.
-3. Choisir le prochain sujet `à faire` du plan, le plus prioritaire, qui n'a pas de PR ouverte,
-   puis **vérifier qu'il n'est pas déjà traité** (anti-doublon) :
+3. Choisir le sujet selon le jour (décision d'Antoine du 03/12/2026, voir « Rythme : un article
+   local, un article généraliste ») : le **mardi**, le prochain sujet `à faire` de la section
+   « Articles locaux » du plan, pour la ville suivante de la tournée ; le **vendredi**, le prochain
+   sujet `à faire` le plus prioritaire des autres sections. Le sujet ne doit pas avoir de PR ouverte.
+   Puis **vérifier qu'il n'est pas déjà traité** (anti-doublon) :
    - lire le titre et le mot-clé principal (premier de `keywords`) de chaque fichier de
      `content/ressources/` et de chaque PR « Article SEO » ouverte ;
    - écarter le sujet si un article existant vise le même mot-clé principal, une variante proche
@@ -60,6 +63,35 @@ intention d'achat ne compte pas.
    et pourquoi, points d'audit. Rappeler qu'il peut demander à retirer ou modifier un article.
    Le message informe, il ne demande jamais de relecture.
 
+## Rythme : un article local, un article généraliste (décision d'Antoine du 03/12/2026)
+
+- **Mardi : article local.** Tournée des villes dans cet ordre : Tours → Orléans → Le Mans →
+  Blois, puis on recommence. La ville du jour est celle qui suit la ville du dernier article local
+  noté dans `docs/seo/journal.md` (ligne « Article local — <ville> ») ; s'il n'y en a pas encore,
+  commencer par Tours. Si la section de cette ville n'a plus de sujet `à faire`, en ajouter un
+  (règles ci-dessous) avant d'écrire.
+- **Vendredi : article généraliste**, comme avant (prix, méthode, comparatif, IA, CRM…). Il cite
+  Orléans, Le Mans ou Blois là où c'est naturel et renvoie vers une page de ville.
+- Un article local traite un **vrai sujet du territoire**, utile à une entreprise de la ville :
+  événement ou saison locale (ex. 24 Heures du Mans, tourisme des châteaux), aides publiques au
+  numérique de la région ou du département, tissu d'entreprises (artisans, commerces, zones
+  d'activités), règles ou démarches locales. Chaque fait local vient d'une page officielle ou de
+  presse réellement ouverte et citée (mairie, intercommunalité, Région, CCI, CMA, presse locale).
+  Aucune aide, date, chiffre ou entreprise inventé ; une aide dont la page officielle n'est pas
+  trouvée ou qui semble terminée n'est pas citée.
+- **Mots-clés réservés aux pages** : un article ne prend jamais comme mot-clé principal ni comme
+  titre « agence web <ville> », « création site internet <ville> », « agence communication
+  <ville> », « agence IA <ville> », « agent vocal IA <ville> », « référencement <ville> » ou
+  « logo <ville> » : ces recherches sont visées par les pages de ville et de commune, et un article
+  leur ferait concurrence. Un article local vise une question (« comment », « quelles aides »,
+  « que prévoir pour ») propre au territoire.
+- Liens internes d'un article local : la page de la ville (`/agence-web-orleans/`,
+  `/agence-web-le-mans/`, `/agence-web-blois/` ; pour Tours, la page de service concernée et
+  `/agence-web-fondettes/` si c'est naturel), **2 ou 3 pages de communes** de la même agglomération
+  (liste dans `src/lib/commune-pages.ts`, adresses `/agence-web-<commune>/`), et la page de service
+  concernée.
+- Dans le journal, commencer la ligne d'un article local par « Article local — <ville> ».
+
 ## Liste de contrôle avant publication automatique
 
 - Le build et le contrôle GitHub sont verts.
@@ -67,7 +99,8 @@ intention d'achat ne compte pas.
 - Aucun client, témoignage, résultat ou chiffre propre à FDA Studio inventé ; aucun tarif FDA Studio.
 - Pas de promesse juridique, fiscale ou médicale ; pas de dénigrement nommé d'un concurrent.
 - Pas de texte copié ; ton FDA Studio ; 1 000 à 1 600 mots ; liens internes valides.
-- Un seul article publié par passage, deux par semaine au maximum.
+- Un seul article publié par passage, deux par semaine au maximum : un local le mardi, un
+  généraliste le vendredi.
 - Pas de doublon : mot-clé principal unique sur le site, sujet différent des articles publiés et
   des PR ouvertes (étape 3).
 
@@ -114,7 +147,7 @@ en attente de validation. Quand un point bloque :
 - 2 à 4 liens internes : la page de service concernée (`/creation-site-internet-tours/`,
   `/agence-ia-tours/`, `/developpement-application-tours/`, `/crm-sur-mesure-tours/`, `/referencement-naturel-tours/`, `/securite-site-internet-tours/`, `/identite-visuelle-logo-tours/`), un autre article si pertinent,
   et `/#contact` ou `/#creations` (démos) quand c'est naturel.
-- Ancrage local quand c'est pertinent, sans bourrage de mots-clés. Trois villes visées à égalité (décision d'Antoine du 26/11/2026) : Tours (Indre-et-Loire), Orléans (Loiret) et Le Mans (Sarthe), plus Blois (Loir-et-Cher) depuis le 01/12/2026, page `/agence-web-blois/`. Les communes voisines sont citées dans les pages de ville, sans page par commune (volumes non mesurables, risque de pages satellites). Seule exception : Fondettes, commune du siège, page `/agence-web-fondettes/` depuis le 03/12/2026 (décision d'Antoine). Le studio travaille entièrement à distance et ne reçoit pas de public : ne jamais écrire « venez au studio », « nos locaux » ni donner d'horaires d'accueil. Un article sur deux au moins cite Orléans et Le Mans là où c'est naturel, et renvoie vers les pages locales (`/agence-web-orleans/`, `/agence-web-le-mans/`, `/agence-ia-orleans/`, `/agence-ia-le-mans/`). Aucun fait local inventé : une donnée sur Orléans ou Le Mans vient d'une page ouverte et citée.
+- Ancrage local quand c'est pertinent, sans bourrage de mots-clés. Trois villes visées à égalité (décision d'Antoine du 26/11/2026) : Tours (Indre-et-Loire), Orléans (Loiret) et Le Mans (Sarthe), plus Blois (Loir-et-Cher) depuis le 01/12/2026, page `/agence-web-blois/`. Depuis le 03/12/2026 (décision d'Antoine), les principales communes de chaque agglomération ont leur page (`src/lib/commune-pages.ts`, adresses `/agence-web-<commune>/`) : les articles y renvoient, ils n'en créent pas de nouvelles. Le studio ne reçoit pas de public : Antoine se déplace chez les clients dans tout le Centre-Val de Loire et la Sarthe, et travaille par téléphone ou en visio ailleurs. Ne jamais écrire « venez au studio », « nos locaux » ni donner d'horaires d'accueil. Un article sur deux au moins cite Orléans et Le Mans là où c'est naturel, et renvoie vers les pages locales (`/agence-web-orleans/`, `/agence-web-le-mans/`, `/agence-ia-orleans/`, `/agence-ia-le-mans/`). Aucun fait local inventé : une donnée sur Orléans ou Le Mans vient d'une page ouverte et citée.
 - Mot-clé principal dans le titre, la description, le premier paragraphe et un H2, naturellement.
 
 ### Être repris et cité par les assistants IA
