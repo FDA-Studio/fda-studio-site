@@ -385,7 +385,8 @@ export function mountScrollWorld(container, config) {
     // Avant tout geste, jamais plus de PRE_GESTURE films (~390 requêtes) : sur une connexion
     // lente, les portes s'ouvrent quand même une fois ces films arrivés (les scènes suivantes
     // montrent leur affiche fixe le temps que leur film arrive).
-    const PRE_GESTURE = 2;
+    // Téléphone : un seul film (réseau mobile souvent lent, et budget de PageSpeed mobile).
+    const PRE_GESTURE = isMobile() ? 1 : 2;
     needMore = (req) => { const k = needAt.findIndex(n => n >= req); allowUpTo(Math.min(userReady ? list.length : PRE_GESTURE, k < 0 ? list.length : k + 1)); };
     capReached = () => !userReady && limit >= Math.min(PRE_GESTURE, list.length) && list.slice(0, limit).every(s => s.left === 0);
     // Les films ne démarrent qu'une fois la première affiche réellement peinte à l'écran
