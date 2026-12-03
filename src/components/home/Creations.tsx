@@ -109,7 +109,7 @@ export function Creations({ compact = false }: { compact?: boolean }) {
         </div>
 
         {/* Vue d'ensemble : les signaux de l'entreprise convergent vers le CRM */}
-        <div className={`frame mt-12 md:mt-16 ${compact ? "hidden lg:block" : ""}`}>
+        <div className={`frame mt-10 md:mt-12 ${compact ? "hidden lg:block" : ""}`}>
           <FrameBar title="Vue d’ensemble" />
           <Live className="relative px-4 pb-8 pt-7 md:px-10 md:pb-12 md:pt-10" threshold={0.25}>
             <SystemMap />
@@ -168,7 +168,7 @@ export function Creations({ compact = false }: { compact?: boolean }) {
           </div>
         )}
 
-        <div className={`mt-14 grid-cols-1 gap-10 md:mt-20 lg:grid-cols-12 lg:gap-12 ${compact ? "hidden lg:grid" : "grid"}`}>
+        <div className={`mt-10 grid-cols-1 gap-10 md:mt-12 lg:grid-cols-12 lg:gap-12 ${compact ? "hidden lg:grid" : "grid"}`}>
           <ol className="min-w-0 lg:col-span-5 lg:pb-[16svh]">
             {items.map(({ id, title, line, punch, short, Demo }, i) => (
               <li
