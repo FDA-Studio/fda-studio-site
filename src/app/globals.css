@@ -1049,4 +1049,3 @@ footer ul a {
 }
 .ov--vitrine .ov-browser { height: 100%; display: flex; flex-direction: column; }
 .ov--vitrine .ov-shot { flex: 1; min-height: 0; height: 100%; aspect-ratio: auto; }
-.ov--ecommerce .ov-browser { max-height: 100%; }
