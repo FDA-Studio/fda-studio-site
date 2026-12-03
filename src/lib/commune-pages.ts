@@ -303,12 +303,15 @@ type Commune = {
   local: string;
   localHeading: string;
   faq: Service["faq"];
+  /** Département affiché dans le titre (Sarthe par défaut) */
+  dept?: string;
+  links?: Service["links"];
 };
 
 const communeLeMans = (c: Commune): Service => ({
   slug: c.slug,
   name: `Agence web ${c.a}`,
-  title: `Agence web ${c.a} (Sarthe) : site, logo, IA — FDA Studio`,
+  title: `Agence web ${c.a} (${c.dept ?? "Sarthe"}) : site, logo, IA — FDA Studio`,
   description: c.description,
   keywords: keywordsFor(c.nom),
   h1: ["Agence web et IA", c.a],
@@ -336,7 +339,7 @@ const communeLeMans = (c: Commune): Service => ({
   local: c.local,
   faq: c.faq,
   demo: { href: "/#creations", label: "Voir les démos" },
-  links: LE_MANS_LINKS,
+  links: c.links ?? LE_MANS_LINKS,
 });
 
 const LOGO_FAQ = (de: string) => ({
@@ -570,6 +573,170 @@ communePages.push(
       { q: "Pouvez-vous relier le site à notre CRM ?", a: "Oui, dès que votre logiciel le permet (export ou API) : les demandes du site arrivent directement dans les bonnes fiches. Un CRM sur mesure est aussi possible." },
       LOGO_FAQ("de Sargé-lès-le-Mans"),
       { q: "Un agent vocal peut-il transférer les appels importants ?", a: "Oui. Il qualifie la demande puis vous transfère l’appel pendant vos heures d’ouverture, ou propose un rendez-vous quand vous n’êtes pas disponible." },
+    ],
+  }),
+);
+
+/* ---------- Blois (vague 3, déc. 2026) ---------- */
+
+const BLOIS_LINKS = [
+  { href: "/agence-web-blois/", label: "Agence web à Blois" },
+  { href: "/identite-visuelle-logo-tours/", label: "Logo et identité visuelle" },
+  { href: "/referencement-naturel-tours/", label: "Référencement naturel" },
+  { href: "/agent-vocal-chatbot-ia-tours/", label: "Agent vocal et chatbot IA" },
+];
+
+const BLOIS_SUIVI = "les points d’étape peuvent aussi se faire par téléphone ou en visio. Le studio ne reçoit pas de public.";
+
+communePages.push(
+  communeLeMans({
+    slug: "agence-web-vineuil",
+    nom: "Vineuil",
+    a: "à Vineuil",
+    de: "de Vineuil",
+    dept: "Loir-et-Cher",
+    links: BLOIS_LINKS,
+    description: "Site internet, logo, référencement et agent vocal IA pour les entreprises de Vineuil, au sud de Blois. Rendez-vous chez vous, devis gratuit.",
+    intro: "Voisine de Blois, de l’autre côté de la Loire, Vineuil réunit artisans, commerces et entreprises installées dans sa zone industrielle et ses zones d’activités, à deux pas de la rocade. FDA Studio crée leurs sites internet, leur logo et leur identité visuelle, travaille leur référencement local et met en place des assistants IA pour l’accueil téléphonique.",
+    areaServed: ["Vineuil", "Saint-Claude-de-Diray", "Saint-Gervais-la-Forêt", "Blois", "Loir-et-Cher"],
+    site: "Site vitrine ou refonte pour les entreprises de la zone industrielle de Vineuil et de la zone des Sorbiers, comme pour les artisans et commerces du bourg.",
+    seo: "Être trouvé quand on cherche votre métier à Vineuil et au sud de Blois : contenus, technique et fiche Google Business. Sans promesse de position.",
+    logo: "Un logo et une charte qui vont sur le véhicule, le bâtiment et les devis, pour une entreprise familiale comme pour une PME, en fichiers prêts à imprimer.",
+    ia: "Un assistant qui décroche quand vous êtes en intervention, prend les demandes de devis et vous envoie un résumé clair.",
+    outils: "Devis, factures de relance et suivi des chantiers automatisés, reliés à vos outils de gestion.",
+    forWhom: [
+      { title: "Artisans et entreprises du bâtiment", text: "Vos chantiers en avant, des demandes de devis complètes et plus d’appel manqué sur le terrain." },
+      { title: "PME de la zone industrielle", text: "Un site clair pour vos clients professionnels, vos fournisseurs et vos recrutements." },
+      { title: "Commerces de proximité", text: "Horaires et services à jour, et une fiche Google cohérente avec le site." },
+      { title: "Indépendants", text: "Une présentation simple de votre activité et une prise de contact rapide." },
+    ],
+    localHeading: "Vineuil et le sud de Blois.",
+    local: `Vineuil est à environ une heure de Fondettes par l’A10. Antoine vient vous rencontrer sur place, dans les zones d’activités comme au bourg ; ${BLOIS_SUIVI}`,
+    faq: [
+      { q: "Venez-vous jusqu’à Vineuil ?", a: "Oui. Antoine se déplace chez ses clients dans tout le Loir-et-Cher et le Centre-Val de Loire. Le premier rendez-vous et le devis sont gratuits." },
+      { q: "Une entreprise familiale a-t-elle besoin d’un nouveau site ?", a: "Souvent, oui : un site ancien, lent ou difficile à lire sur téléphone fait perdre des demandes. Une refonte garde ce qui fonctionne et modernise le reste, sans perdre le référencement acquis." },
+      LOGO_FAQ("de Vineuil"),
+      { q: "Pourrai-je modifier mon site moi-même ?", a: "Si vous le souhaitez, oui : un espace d’édition simple permet de changer vos textes, vos photos et vos réalisations. Sinon, les mises à jour peuvent être faites pour vous." },
+    ],
+  }),
+  communeLeMans({
+    slug: "agence-web-la-chaussee-saint-victor",
+    nom: "La Chaussée-Saint-Victor",
+    a: "à La Chaussée-Saint-Victor",
+    de: "de La Chaussée-Saint-Victor",
+    dept: "Loir-et-Cher",
+    links: BLOIS_LINKS,
+    description: "Site internet, logo, référencement et agent vocal IA pour les commerces et entreprises de La Chaussée-Saint-Victor, au nord de Blois. Devis gratuit.",
+    intro: "Au nord de Blois, près de l’échangeur de l’A10, La Chaussée-Saint-Victor est l’une des communes de l’agglomération qui comptent le plus d’entreprises : parcs d’activités le long de l’autoroute, commerces et zone commerciale. FDA Studio crée leurs sites internet, leur logo et leur identité visuelle, travaille leur référencement et met en place des assistants IA qui répondent au téléphone.",
+    areaServed: ["La Chaussée-Saint-Victor", "Saint-Denis-sur-Loire", "Villebarou", "Blois", "Loir-et-Cher"],
+    site: "Site vitrine, boutique en ligne ou refonte, pour les entreprises des parcs d’activités de l’A10 et des Châteaux comme pour les commerces de la commune.",
+    seo: "Ressortir quand on cherche votre activité au nord de Blois : fiche Google Business soignée, contenus ciblés et site rapide. Sans promesse de position.",
+    logo: "Logo, enseigne et supports de magasin ou de flotte, cohérents avec le site, pour être reconnu depuis la route comme en ligne.",
+    ia: "Les appels du magasin ou du dépôt pris en charge pendant l’affluence : disponibilités, horaires, rendez-vous, résumé à l’équipe.",
+    outils: "Commandes, retraits et relances suivis sans double saisie, catalogue relié à vos outils.",
+    forWhom: [
+      { title: "Commerces et enseignes indépendantes", text: "Informations à jour, produits mis en avant et une fiche Google cohérente avec le site." },
+      { title: "Entreprises des parcs d’activités", text: "Un site professionnel pour vos clients et vos recrutements, et un accueil téléphonique qui ne laisse plus d’appel sans réponse." },
+      { title: "Transport et logistique", text: "Présenter vos services et vos capacités clairement, et automatiser les demandes de devis." },
+      { title: "Artisans", text: "Vos réalisations en avant et des demandes de devis complètes." },
+    ],
+    localHeading: "La Chaussée-Saint-Victor et le nord de Blois.",
+    local: `La Chaussée-Saint-Victor est à environ une heure de Fondettes par l’A10. Antoine vient vous rencontrer au magasin, au dépôt ou au bureau ; ${BLOIS_SUIVI}`,
+    faq: [
+      { q: "Pouvez-vous venir dans nos locaux, près de l’A10 ?", a: "Oui. Antoine vient vous rencontrer sur place, à l’heure qui gêne le moins votre activité. Le premier rendez-vous et le devis sont gratuits." },
+      { q: "Faut-il une boutique en ligne pour un commerce ?", a: "Pas toujours. Un site vitrine avec vos produits, vos horaires et la réservation ou le retrait en magasin suffit souvent. Le premier échange sert à choisir la bonne formule." },
+      LOGO_FAQ("de La Chaussée-Saint-Victor"),
+      { q: "Pouvez-vous automatiser nos demandes de devis ?", a: "Oui : un formulaire qui pose les bonnes questions, une demande enregistrée dans vos outils et un devis préparé que vous relisez avant envoi." },
+    ],
+  }),
+  communeLeMans({
+    slug: "agence-web-saint-gervais-la-foret",
+    nom: "Saint-Gervais-la-Forêt",
+    a: "à Saint-Gervais-la-Forêt",
+    de: "de Saint-Gervais-la-Forêt",
+    dept: "Loir-et-Cher",
+    links: BLOIS_LINKS,
+    description: "Site internet, logo, référencement et agent vocal IA pour les entreprises de Saint-Gervais-la-Forêt, au sud de Blois. Devis gratuit.",
+    intro: "Au sud de Blois, à la croisée des routes de Sologne, Saint-Gervais-la-Forêt accueille une zone commerciale reliée à la rocade et des zones d’activités, de l’Aubépin aux Clouzeaux. FDA Studio crée les sites internet de leurs commerces et entreprises, dessine leur logo et leur identité visuelle, travaille leur référencement local et met en place des assistants IA pour l’accueil téléphonique.",
+    areaServed: ["Saint-Gervais-la-Forêt", "Vineuil", "Cellettes", "Blois", "Loir-et-Cher"],
+    site: "Site vitrine, boutique en ligne ou refonte pour les commerces de la zone commerciale et les entreprises de l’Aubépin, des Clouzeaux ou des Perrières.",
+    seo: "Être trouvé quand on cherche votre activité au sud de Blois et vers la Sologne : contenus, technique et fiche Google Business. Sans promesse de position.",
+    logo: "Une identité visuelle pour un commerce, une salle de sport ou un service : logo, couleurs, enseigne et supports en fichiers prêts à imprimer.",
+    ia: "Un assistant qui répond aux questions courantes, prend les inscriptions ou les rendez-vous et transfère les appels importants.",
+    outils: "Inscriptions, rendez-vous et rappels automatisés, avec un suivi clair des demandes reçues.",
+    forWhom: [
+      { title: "Commerces de la zone commerciale", text: "Exister en ligne à côté des grandes enseignes : informations à jour et fiche Google cohérente." },
+      { title: "Salles de sport et services aux particuliers", text: "Planning, tarifs et inscription ou réservation en ligne, sur téléphone." },
+      { title: "Entreprises des zones d’activités", text: "Un site clair pour vos clients professionnels et vos recrutements." },
+      { title: "Artisans", text: "Vos réalisations en avant et des demandes de devis complètes." },
+    ],
+    localHeading: "Saint-Gervais-la-Forêt et la porte de la Sologne.",
+    local: `Saint-Gervais-la-Forêt est à environ une heure de Fondettes. Antoine vient vous rencontrer sur place ; ${BLOIS_SUIVI}`,
+    faq: [
+      { q: "Venez-vous jusqu’à Saint-Gervais-la-Forêt ?", a: "Oui. Antoine se déplace chez ses clients dans tout le Loir-et-Cher. Le premier rendez-vous et le devis sont gratuits." },
+      { q: "Une salle de sport peut-elle proposer l’inscription en ligne ?", a: "Oui : planning, tarifs et inscription ou réservation depuis le téléphone, reliés à l’outil que vous utilisez déjà quand c’est possible." },
+      LOGO_FAQ("de Saint-Gervais-la-Forêt"),
+      { q: "Le site m’aidera-t-il à apparaître sur Google Maps ?", a: "C’est la fiche Google Business Profile qui apparaît sur la carte. Le site la renforce : mêmes informations partout, contenus clairs, liens entre les deux." },
+    ],
+  }),
+  communeLeMans({
+    slug: "agence-web-villebarou",
+    nom: "Villebarou",
+    a: "à Villebarou",
+    de: "de Villebarou",
+    dept: "Loir-et-Cher",
+    links: BLOIS_LINKS,
+    description: "Site internet, logo, référencement et agent vocal IA pour les entreprises de Villebarou et du parc d’activités Blois Nord. Devis gratuit.",
+    intro: "Au nord-ouest de Blois, Villebarou accueille une partie du parc d’activités Blois Nord et un nouveau parc d’activités commerciales, celui de la vallée Pasquier. FDA Studio crée les sites internet de leurs entreprises et commerces, dessine leur logo et leur identité visuelle, travaille leur référencement et met en place des assistants IA pour l’accueil téléphonique.",
+    areaServed: ["Villebarou", "La Chaussée-Saint-Victor", "Saint-Sulpice-de-Pommeray", "Blois", "Loir-et-Cher"],
+    site: "Site vitrine ou refonte pour les entreprises du parc d’activités Blois Nord et les commerces de la vallée Pasquier, rapide et pensé pour le téléphone.",
+    seo: "Apparaître sur les recherches de votre métier au nord de Blois : contenus ciblés, technique et fiche Google Business. Sans promesse de position.",
+    logo: "Logo, charte et documents pour une PME industrielle ou un commerce qui s’installe : une image nette dès l’ouverture, en fichiers prêts à imprimer.",
+    ia: "Un standard qui oriente les appels, prend les messages et transfère les demandes urgentes à la bonne personne.",
+    outils: "Demandes du site dans votre CRM, devis préparés, relances envoyées : moins de ressaisie pour l’équipe.",
+    forWhom: [
+      { title: "Entreprises du parc d’activités Blois Nord", text: "Un site professionnel pour vos clients et vos recrutements." },
+      { title: "Commerces qui s’installent", text: "Une identité, un site et une fiche Google prêts pour l’ouverture." },
+      { title: "Industrie et services aux entreprises", text: "Une offre expliquée simplement et des demandes qualifiées." },
+      { title: "Artisans", text: "Vos réalisations en avant et des demandes de devis complètes." },
+    ],
+    localHeading: "Villebarou et le nord-ouest de Blois.",
+    local: `Villebarou est à environ une heure de Fondettes par l’A10. Antoine vient vous rencontrer sur place, au parc d’activités comme au bourg ; ${BLOIS_SUIVI}`,
+    faq: [
+      { q: "Venez-vous au parc d’activités Blois Nord ?", a: "Oui. Antoine vient vous rencontrer dans vos locaux. Le premier rendez-vous et le devis sont gratuits." },
+      { q: "Nous ouvrons un commerce : par quoi commencer ?", a: "Par le logo et l’identité visuelle, puis la fiche Google et un site simple, prêts pour l’ouverture. Le premier échange permet de fixer l’ordre et le calendrier." },
+      LOGO_FAQ("de Villebarou"),
+      { q: "Un agent vocal peut-il garder notre numéro actuel ?", a: "Oui. Les appels sont renvoyés vers l’agent depuis votre numéro actuel ; vos clients composent le même numéro qu’avant." },
+    ],
+  }),
+  communeLeMans({
+    slug: "agence-web-mer",
+    nom: "Mer",
+    a: "à Mer",
+    de: "de Mer",
+    dept: "Loir-et-Cher",
+    links: BLOIS_LINKS,
+    description: "Site internet, logo, référencement et agent vocal IA pour les entreprises de Mer et du parc des Portes de Chambord. Devis gratuit.",
+    intro: "Entre Blois et Orléans, au bord de l’A10, Mer accueille le parc industriel et logistique des Portes de Chambord, où se sont installées de grandes plateformes logistiques, ainsi que des commerces et artisans. FDA Studio crée leurs sites internet, leur logo et leur identité visuelle, travaille leur référencement et met en place des assistants IA pour l’accueil téléphonique.",
+    areaServed: ["Mer", "Muides-sur-Loire", "Suèvres", "Blois", "Loir-et-Cher"],
+    site: "Site vitrine ou refonte pour les entreprises du parc des Portes de Chambord et pour les commerces, artisans et hébergements de Mer.",
+    seo: "Être trouvé quand on cherche votre activité entre Blois et Beaugency : contenus, technique et fiche Google Business. Sans promesse de position.",
+    logo: "Une identité visuelle pour une entreprise logistique ou un commerce du centre : logo, couleurs, documents et signalétique en fichiers prêts à imprimer.",
+    ia: "Un accueil téléphonique qui ne laisse plus d’appel sans réponse : renseignements, rendez-vous, transfert des appels importants.",
+    outils: "Suivi des demandes, plannings et relances automatisés, reliés à vos outils de gestion.",
+    forWhom: [
+      { title: "Logistique et industrie", text: "Un site clair pour vos clients et surtout pour vos recrutements, avec une candidature simple depuis le téléphone." },
+      { title: "Commerces et artisans du centre", text: "Informations à jour, réalisations en avant et fiche Google cohérente." },
+      { title: "Hébergements proches de Chambord", text: "Photos, disponibilités et demande de réservation directe sur votre site." },
+      { title: "Services aux entreprises", text: "Une offre expliquée simplement et des demandes qui arrivent au bon endroit." },
+    ],
+    localHeading: "Mer et les Portes de Chambord.",
+    local: `Mer est à un peu plus d’une heure de Fondettes par l’A10. Antoine vient vous rencontrer sur place ; ${BLOIS_SUIVI}`,
+    faq: [
+      { q: "Venez-vous jusqu’à Mer ?", a: "Oui. Antoine se déplace chez ses clients dans tout le Loir-et-Cher et le Centre-Val de Loire. Le premier rendez-vous et le devis sont gratuits." },
+      { q: "Un site peut-il nous aider à recruter ?", a: "Oui : une page carrières claire, qui présente vos métiers et vos offres, avec une candidature simple depuis le téléphone. Pour la logistique et l’industrie, c’est souvent la page la plus utile." },
+      LOGO_FAQ("de Mer"),
+      { q: "Un hébergement peut-il recevoir des réservations directes ?", a: "Oui : disponibilités, photos, tarifs et demande de réservation transmise directement, en complément des plateformes que vous utilisez déjà." },
     ],
   }),
 );

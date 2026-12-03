@@ -163,6 +163,13 @@ export const localPages: Service[] = [
       "Blois est sur la Loire, entre Tours et Orléans, deux villes où le studio travaille déjà. FDA Studio accompagne les entreprises de Blois et du Loir-et-Cher de la première image jusqu’aux outils du quotidien : logo et identité visuelle, site internet pensé pour être trouvé sur Google, et intelligence artificielle pour ne plus manquer un appel.",
     serviceType: "Agence web, graphisme et intelligence artificielle",
     areaServed: ["Blois", "Vineuil", "La Chaussée-Saint-Victor", "Saint-Gervais-la-Forêt", "Loir-et-Cher", "Centre-Val de Loire"],
+    links: [
+      { href: "/agence-web-vineuil/", label: "Vineuil" },
+      { href: "/agence-web-la-chaussee-saint-victor/", label: "La Chaussée-Saint-Victor" },
+      { href: "/agence-web-saint-gervais-la-foret/", label: "Saint-Gervais-la-Forêt" },
+      { href: "/agence-web-villebarou/", label: "Villebarou" },
+      { href: "/agence-web-mer/", label: "Mer" },
+    ],
     offers: [
       { title: "Site internet", text: "Site vitrine, réservation ou boutique en ligne : rapide sur téléphone, à jour, et construit pour les recherches locales à Blois." },
       { title: "Graphiste : logo et identité visuelle", text: "Un logo, des couleurs et une charte graphique créés pour votre entreprise, puis déclinés sur le site, les réseaux et vos documents." },
