@@ -56,7 +56,7 @@
 :root {
   color-scheme: dark;
   --gutter: clamp(1.25rem, 4vw, 3.5rem);
-  --section-y: clamp(3.75rem, 6.5vw, 6rem);  /* resserré le 03/12/2026 (avant : 5,5 → 10 rem) */
+  --section-y: clamp(3rem, 5vw, 4.5rem);  /* resserré le 03/12/2026 (avant : 5,5 → 10 rem) */
   --t-press: 120ms;
   --t-hover: 160ms;
 }
