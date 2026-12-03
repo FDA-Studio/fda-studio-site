@@ -108,7 +108,7 @@ export const services: Service[] = [
       },
       {
         q: "Travaillez-vous avec des entreprises en dehors de Tours ?",
-        a: "Oui. Nous travaillons avec des entreprises partout en France, en visioconférence. Pour les entreprises de Touraine, nous pouvons aussi nous rencontrer sur place.",
+        a: "Oui. Nous travaillons avec des entreprises partout en France, en visioconférence. Pour les entreprises de Touraine, nous pouvons aussi venir vous rencontrer.",
       },
       {
         q: "Pouvez-vous reprendre un site existant ?",
@@ -191,7 +191,7 @@ export const services: Service[] = [
       "Les droits d’utilisation précisés dans le devis",
     ],
     local:
-      "Le studio est installé à Fondettes, aux portes de Tours. Nous créons des identités visuelles pour les entreprises de Tours et de Touraine, d’Orléans et du Loiret, du Mans et de la Sarthe, en rendez-vous sur place ou en visio, et pour des clients partout en France.",
+      "Le studio est installé à Fondettes, aux portes de Tours. Nous créons des identités visuelles pour les entreprises de Tours et de Touraine, d’Orléans et du Loiret, du Mans et de la Sarthe, en rendez-vous chez vous ou en visio, et pour des clients partout en France.",
     areaServed: ["Tours", "Indre-et-Loire", "Orléans", "Loiret", "Le Mans", "Sarthe", "Centre-Val de Loire", "Pays de la Loire"],
     faq: [
       { q: "Combien coûte la création d’un logo ?", a: "Cela dépend de ce que vous attendez : un logo seul, ou une identité complète avec charte et supports. Après un premier échange, vous recevez un devis détaillé et gratuit." },
@@ -199,7 +199,7 @@ export const services: Service[] = [
       { q: "Pouvez-vous moderniser mon logo actuel ?", a: "Oui. Une refonte peut garder ce que vos clients reconnaissent déjà, tout en rendant votre image plus actuelle et plus lisible." },
       { q: "Faites-vous aussi le site internet ?", a: "Oui. C’est même l’intérêt de travailler avec un seul studio : l’identité visuelle et le site sont pensés ensemble, pour une image cohérente partout." },
       { q: "Faut-il un graphiste ou une agence pour son logo ?", a: "Chez FDA Studio, c’est le même interlocuteur : le travail de graphiste (logo, couleurs, typographies, charte) et la suite, site internet et réseaux sociaux, sont pensés ensemble." },
-      { q: "Travaillez-vous avec des entreprises d’Orléans et du Mans ?", a: "Oui. Nous créons des identités visuelles pour des entreprises de Tours, d’Orléans, du Mans et de toute la France, en visioconférence ou sur place." },
+      { q: "Travaillez-vous avec des entreprises d’Orléans et du Mans ?", a: "Oui. Nous créons des identités visuelles pour des entreprises de Tours, d’Orléans, du Mans et de toute la France, en visioconférence ou chez vous." },
     ],
   },
   {
@@ -258,13 +258,13 @@ export const services: Service[] = [
       "Les droits d’utilisation précisés dans le devis",
     ],
     local:
-      "Le studio est installé à Fondettes, aux portes de Tours. Il accompagne la communication des entreprises de Tours, Joué-lès-Tours, Saint-Cyr-sur-Loire, Saint-Avertin, Chambray-lès-Tours et de toute la Touraine, ainsi que d’Orléans, du Mans et de Blois, en rendez-vous sur place ou en visio.",
+      "Le studio est installé à Fondettes, aux portes de Tours. Il accompagne la communication des entreprises de Tours, Joué-lès-Tours, Saint-Cyr-sur-Loire, Saint-Avertin, Chambray-lès-Tours et de toute la Touraine, ainsi que d’Orléans, du Mans et de Blois, en rendez-vous chez vous ou en visio.",
     areaServed: ["Tours", "Joué-lès-Tours", "Saint-Cyr-sur-Loire", "Saint-Avertin", "Chambray-lès-Tours", "Indre-et-Loire", "Orléans", "Loiret", "Le Mans", "Sarthe", "Blois", "Loir-et-Cher"],
     faq: [
       { q: "Imprimez-vous les affiches et les flyers ?", a: "Non. Nous concevons la maquette et livrons des fichiers prêts à imprimer, aux bons formats et avec les marges demandées par l’imprimeur. Vous choisissez librement votre imprimeur." },
       { q: "Pourquoi un seul interlocuteur pour toute la communication ?", a: "Parce que le logo, le site, les réseaux et les documents restent alors cohérents entre eux, et que vous n’avez qu’une personne à briefer." },
       { q: "Combien coûte un accompagnement en communication ?", a: "Cela dépend de ce que vous voulez faire : un logo seul, un site, ou une communication complète. Après un premier échange, vous recevez un devis détaillé et gratuit." },
-      { q: "Travaillez-vous en dehors de Tours ?", a: "Oui : à Orléans, au Mans, à Blois et partout en France, surtout en visio, avec des rendez-vous sur place quand c’est utile." },
+      { q: "Travaillez-vous en dehors de Tours ?", a: "Oui : à Orléans, au Mans, à Blois et partout en France, surtout en visio, avec des rendez-vous chez vous quand c’est utile." },
     ],
   },
   {
@@ -425,7 +425,7 @@ export const services: Service[] = [
       "Une installation pensée dans le respect du RGPD",
     ],
     local:
-      "Le studio est installé à Fondettes, aux portes de Tours. Nous installons des agents vocaux IA et des chatbots IA pour les entreprises de Tours et de Touraine, d’Orléans et du Loiret, du Mans et de la Sarthe, en rendez-vous sur place ou en visio, et partout en France à distance.",
+      "Le studio est installé à Fondettes, aux portes de Tours. Nous installons des agents vocaux IA et des chatbots IA pour les entreprises de Tours et de Touraine, d’Orléans et du Loiret, du Mans et de la Sarthe, en rendez-vous chez vous ou en visio, et partout en France à distance.",
     areaServed: ["Tours", "Indre-et-Loire", "Orléans", "Loiret", "Le Mans", "Sarthe", "Centre-Val de Loire", "Pays de la Loire", "France"],
     faq: [
       { q: "Quelle différence entre un agent vocal IA et un chatbot IA ?", a: "L’agent vocal répond au téléphone, à la voix. Le chatbot répond par écrit aux visiteurs de votre site. Les deux s’appuient sur les mêmes informations et transmettent les demandes à votre équipe." },
@@ -433,7 +433,7 @@ export const services: Service[] = [
       { q: "L’agent peut-il dire n’importe quoi à mes clients ?", a: "Il répond à partir des informations que vous lui donnez et suit les règles fixées avec vous. Il ne donne pas de prix et ne s’engage pas à votre place : en cas de doute, il prend le message et vous le transmet." },
       { q: "Peut-on écouter l’agent vocal avant de se décider ?", a: "Oui. Une démonstration est disponible sur fdastudio.fr, et vous testez votre propre agent avant sa mise en service." },
       { q: "Combien coûte un agent vocal IA ou un chatbot IA ?", a: "Cela dépend du nombre d’appels, des outils à relier et de ce que l’agent doit faire. Après un premier échange, vous recevez un devis détaillé et gratuit." },
-      { q: "Intervenez-vous à Orléans et au Mans ?", a: "Oui. Nous installons des agents vocaux IA et des chatbots IA pour des entreprises de Tours, d’Orléans, du Mans et de toute la France, sur place ou à distance." },
+      { q: "Intervenez-vous à Orléans et au Mans ?", a: "Oui. Nous installons des agents vocaux IA et des chatbots IA pour des entreprises de Tours, d’Orléans, du Mans et de toute la France, chez vous ou à distance." },
     ],
   },
   {
