@@ -943,3 +943,109 @@ footer ul a {
   padding-block: 0.25rem;
   background-origin: content-box; /* le soulignement animé reste collé au texte */
 }
+
+/* --------------------------------------------------------------------------
+   Accueil : scènes des cartes d'offres (OffreVisual.tsx)
+   -------------------------------------------------------------------------- */
+.ov {
+  position: relative;
+  aspect-ratio: 16 / 10;
+  overflow: hidden;
+  border-radius: 1rem;
+  border: 1px solid var(--color-line);
+  background:
+    radial-gradient(120% 90% at 80% 0%, rgba(47, 91, 255, 0.22), transparent 60%),
+    radial-gradient(90% 80% at 0% 100%, rgba(110, 75, 255, 0.16), transparent 60%),
+    var(--color-surface);
+  display: grid;
+  place-items: center;
+  padding: 8%;
+}
+.ov b, .ov em { display: block; height: 6px; border-radius: 99px; background: var(--color-line-strong); }
+.ov i { display: block; }
+.ov-lines { display: grid; gap: 7px; width: 100%; }
+.ov * { transition: transform 420ms var(--ease-out), opacity 420ms var(--ease-out), background-color 420ms var(--ease-out); }
+
+/* Fenêtre de navigateur */
+.ov-browser { width: 100%; border-radius: 10px; background: var(--color-ink); border: 1px solid var(--color-line-strong); overflow: hidden; box-shadow: 0 20px 40px -20px rgba(0,0,0,0.8); }
+.ov-browser__bar { display: flex; align-items: center; gap: 4px; padding: 6px 8px; border-bottom: 1px solid var(--color-line); }
+.ov-browser__bar i { width: 6px; height: 6px; border-radius: 50%; background: var(--color-line-strong); }
+.ov-browser__bar span { margin-left: 8px; height: 6px; flex: 1; max-width: 45%; border-radius: 99px; background: var(--color-raised); }
+.ov-browser__body { padding: 10px; display: grid; gap: 10px; }
+
+.ov-hero { display: grid; gap: 6px; justify-items: start; }
+.ov-hero--center { justify-items: center; padding-block: 8px; }
+.ov-hero__title { width: 70% !important; height: 10px !important; background: var(--color-paper) !important; }
+.ov-hero__sub { width: 50% !important; }
+.ov-btn { display: block; width: 46px; height: 14px; border-radius: 99px; background: var(--color-accent); margin-top: 2px; }
+.ov-grid3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 6px; }
+.ov-grid3 i { height: 30px; border-radius: 6px; background: var(--color-raised); }
+.ov-grid3 i:nth-child(2) { background: linear-gradient(135deg, rgba(47,91,255,0.45), rgba(110,75,255,0.35)); }
+
+/* Identité visuelle */
+.ov-id { display: grid; grid-template-columns: 1fr 1.1fr; gap: 10%; width: 100%; align-items: center; }
+.ov-id__mark { aspect-ratio: 1; border-radius: 22%; display: grid; place-items: center; background: linear-gradient(140deg, var(--color-accent), var(--color-violet)); box-shadow: 0 20px 40px -18px rgba(47,91,255,0.7); }
+.ov-id__mark span { font-family: var(--font-display); font-weight: 600; font-size: clamp(1.6rem, 4vw, 2.6rem); letter-spacing: -0.05em; color: var(--color-paper); }
+.ov-id__side { display: grid; gap: 12px; }
+.ov-id__swatches { display: flex; gap: 6px; }
+.ov-id__swatches i { width: 22px; height: 22px; border-radius: 50%; border: 1px solid var(--color-line-strong); }
+.ov-id__card { display: flex; align-items: center; gap: 8px; padding: 8px; border-radius: 8px; background: var(--color-paper); }
+.ov-id__card i { width: 14px; height: 14px; border-radius: 4px; background: var(--color-accent); }
+.ov-id__card b { background: #c9cbd0; }
+
+/* E-commerce */
+.ov-shop { display: grid; grid-template-columns: repeat(3, 1fr); gap: 7px; }
+.ov-shop__item { display: grid; gap: 5px; }
+.ov-shop__item i { aspect-ratio: 1; border-radius: 6px; background: var(--color-raised); }
+.ov-shop__item:nth-child(1) i { background: linear-gradient(160deg, rgba(47,91,255,0.5), var(--color-raised)); }
+.ov-shop__item:nth-child(3) i { background: linear-gradient(160deg, rgba(110,75,255,0.45), var(--color-raised)); }
+.ov-shop__item em { width: 40%; background: var(--color-accent-bright); }
+.ov-cart { position: absolute; top: 8px; right: 10px; }
+.ov--ecommerce .ov-browser { position: relative; }
+.ov-cart__icon { display: block; width: 14px; height: 11px; border: 2px solid var(--color-soft); border-top: 0; border-radius: 0 0 4px 4px; }
+.ov-cart__badge { position: absolute; top: -7px; right: -9px; min-width: 13px; height: 13px; border-radius: 99px; background: var(--color-accent); color: var(--color-paper); font-size: 8px; line-height: 13px; text-align: center; font-weight: 600; }
+
+/* Landing page et refonte : l'ancien site s'efface derrière le nouveau */
+.ov-landing { position: relative; width: 100%; height: 100%; }
+.ov-landing__old, .ov-landing__new { position: absolute; width: 74%; }
+.ov-landing__old { left: 0; top: 4%; opacity: 0.45; transform: rotate(-4deg); filter: grayscale(1); }
+.ov-landing__new { right: 0; bottom: 4%; }
+.ov-landing__new .ov-browser { border-color: rgba(111,139,255,0.5); box-shadow: 0 24px 50px -20px rgba(47,91,255,0.55); }
+
+/* Communication : une grille de publications */
+.ov-social { position: relative; display: grid; grid-template-columns: repeat(3, 1fr); gap: 6px; width: 72%; }
+.ov-social__post { aspect-ratio: 1; border-radius: 6px; background: var(--color-raised); }
+.ov-social__post--0, .ov-social__post--4 { background: linear-gradient(140deg, var(--color-accent), var(--color-violet)); }
+.ov-social__post--2 { background: var(--color-paper); }
+.ov-social__post--3 { background: linear-gradient(200deg, rgba(110,75,255,0.6), var(--color-raised)); }
+.ov-social__like { position: absolute; right: -8%; top: -10%; width: 28px; height: 28px; border-radius: 50%; display: grid; place-items: center; font-size: 13px; color: var(--color-paper); background: var(--color-accent); box-shadow: 0 10px 24px -8px rgba(47,91,255,0.8); }
+
+/* Applications : un téléphone et une notification */
+.ov-apps { position: relative; height: 100%; width: 100%; display: grid; place-items: center; }
+.ov-phone { position: relative; height: 100%; aspect-ratio: 9 / 18; border-radius: 16px; border: 2px solid var(--color-line-strong); background: var(--color-ink); padding: 14px 8px 8px; display: grid; align-content: start; gap: 7px; }
+.ov-phone__notch { position: absolute; top: 5px; left: 50%; width: 30%; height: 4px; transform: translateX(-50%); border-radius: 99px; background: var(--color-line-strong); }
+.ov-phone__head { height: 18px; border-radius: 6px; background: linear-gradient(140deg, var(--color-accent), var(--color-violet)); }
+.ov-phone__row { display: flex; align-items: center; gap: 5px; }
+.ov-phone__row i { width: 10px; height: 10px; border-radius: 50%; background: var(--color-raised); flex: none; }
+.ov-phone__row b { flex: 1; height: 5px; }
+.ov-phone__fab { position: absolute; right: 8px; bottom: 8px; width: 14px; height: 14px; border-radius: 50%; background: var(--color-accent); }
+.ov-apps__notif { position: absolute; right: 4%; top: 16%; display: flex; gap: 6px; align-items: center; width: 44%; padding: 7px; border-radius: 9px; background: rgba(26,27,31,0.92); border: 1px solid var(--color-line-strong); box-shadow: 0 14px 30px -12px rgba(0,0,0,0.9); }
+.ov-apps__notif i { width: 14px; height: 14px; border-radius: 4px; background: var(--color-accent); flex: none; }
+.ov-apps__notif span { display: grid; gap: 4px; flex: 1; }
+.ov-apps__notif b { height: 4px; }
+
+/* Survol de la carte : chaque scène bouge un peu */
+@media (hover: hover) and (prefers-reduced-motion: no-preference) {
+  .offer-card:hover .ov-id__mark { transform: rotate(-6deg) scale(1.04); }
+  .offer-card:hover .ov-id__swatches i:nth-child(odd) { transform: translateY(-3px); }
+  .offer-card:hover .ov--vitrine .ov-btn, .offer-card:hover .ov--landing .ov-btn { transform: scale(1.12); background: var(--color-accent-bright); }
+  .offer-card:hover .ov-grid3 i:nth-child(2) { transform: translateY(-3px); }
+  .offer-card:hover .ov-shop__item:nth-child(2) { transform: translateY(-4px); }
+  .offer-card:hover .ov-cart__badge { transform: scale(1.25); }
+  .offer-card:hover .ov-landing__old { transform: rotate(-7deg) translateX(-6%); opacity: 0.25; }
+  .offer-card:hover .ov-landing__new { transform: translateY(-4%); }
+  .offer-card:hover .ov-social__like { transform: scale(1.2) rotate(-8deg); }
+  .offer-card:hover .ov-social__post--2 { transform: scale(0.94); }
+  .offer-card:hover .ov-apps__notif { transform: translateY(-6px); }
+  .offer-card:hover .ov-phone { transform: rotate(-3deg); }
+}
