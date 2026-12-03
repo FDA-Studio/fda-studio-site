@@ -25,8 +25,6 @@ export const WORLD_ANCHORS: Record<string, string> = { expertises: "sites" };
 
 export function World() {
   const host = useRef<HTMLDivElement>(null);
-  const [progress, setProgress] = useState(0);
-  const [ready, setReady] = useState(false);
   const [entered, setEntered] = useState(false);
   // Arrivée par un lien vers une section de la page (ex. « /#contact » depuis une page ville) :
   // pas d'écran d'entrée ni de vol, le visiteur va droit à la section demandée.
@@ -45,7 +43,6 @@ export function World() {
     let world: { end: () => number; jumpTo: (i: number) => void; progress: (i: number) => number; time: (i: number) => number; preload: (cb?: (p: number) => void) => Promise<void>; destroy: () => void } | null = null;
     let disposed = false;
     let onScroll = () => {};
-    let lastPct = -1;
     let goTo = (_id: string) => {};
     const onGoTo = (e: Event) => goTo((e as CustomEvent<string>).detail);
 
@@ -152,18 +149,12 @@ export function World() {
         requestAnimationFrame(tick);
       };
       requestAnimationFrame(tick);
-      // Avant d’ouvrir les portes : tous les sons, le premier film, et assez des suivants pour que,
-      // au débit mesuré, chaque film soit arrivé avant sa scène (tampon, voir preloadFrames). Le
-      // reste continue de charger pendant le vol :
-      // la musique démarre à l'instant du clic « Entrer avec le son ».
-      Promise.all([
-        world.preload((p) => {
-          // ~1 200 fichiers : on ne redessine l'écran d'arrivée qu'à chaque pour cent gagné
-          const pct = Math.floor(p * 100) / 100;
-          if (!disposed && pct !== lastPct) { lastPct = pct; setProgress(pct); }
-        }),
-        getSound().prefetch(),
-      ]).then(() => { if (!disposed) { setProgress(1); setReady(true); } });
+      // Décision d'Antoine (03/12/2026, Speed Index mobile) : les boutons « Entrer » sont actifs dès
+      // l'arrivée. Le premier film (et, sur connexion lente, le suivant) se charge derrière l'écran
+      // d'entrée ; tant qu'un film n'est pas arrivé, sa scène montre son image fixe. Le reste part au
+      // clic « Entrer » (voir preloadFrames). Les sons courts se préchargent sans rien bloquer.
+      void getSound().prefetch();
+      void world.preload();
     })();
 
     return () => {
@@ -178,8 +169,8 @@ export function World() {
     <>
       {/* L’écran reste monté pendant sa sortie (explosion des particules), puis se retire de lui-même */}
       {!skipGate && <Gate
-        progress={progress}
-        ready={ready}
+        progress={1}
+        ready
         onEnter={() => {
           setEntered(true);
           const scene = WORLD_ANCHORS[window.location.hash.slice(1)];

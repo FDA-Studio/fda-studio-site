@@ -125,7 +125,9 @@ export function GateField({
     resize();
     window.addEventListener("resize", resize);
 
-    let shown = 0; // progression affichée, lissée vers la vraie
+    // progression affichée, lissée vers la vraie ; si le studio est prêt dès l'arrivée (cas de
+    // l'accueil), les particules sont déjà en place : l'écran est complet dès le premier affichage
+    let shown = state.current.ready ? 1 : 0;
     let raf = 0;
     const t0 = performance.now();
 
