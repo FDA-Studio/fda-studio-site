@@ -27,14 +27,13 @@ export function PreferredSource({ className = "" }: { className?: string }) {
       target="_blank"
       rel="noopener"
       className={`preferred-source group ${className}`}
-      aria-label="Ajouter FDA Studio à vos sources préférées sur Google (nouvel onglet)"
     >
       <span className="preferred-source__icon">
         <StarIcon />
       </span>
       <span className="flex flex-col leading-tight">
         <span className="text-[0.7rem] uppercase tracking-[0.14em] text-muted">Sur Google</span>
-        <span className="text-sm text-paper">Ajouter FDA Studio à mes sources préférées</span>
+        <span className="text-sm text-paper">Ajouter FDA Studio à mes sources préférées<span className="sr-only"> (nouvel onglet)</span></span>
       </span>
     </a>
   );

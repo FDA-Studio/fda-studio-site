@@ -335,7 +335,15 @@ export function mountScrollWorld(container, config) {
       // La barre ne recule jamais, même si le débit mesuré baisse en cours de route.
       shown = Math.max(shown, Math.min(1, got / Math.max(1, req)));
       if (leadDone && got >= req - 1) { opened = true; onProgress && onProgress(1); resolveLead(); }
-      else if (onProgress) onProgress(Math.min(0.99, shown));
+      else {
+        if (leadDone) {
+          // Débit pas encore mesurable (premier film arrivé en moins de 0,8 s) : on réessaie dans
+          // un instant plutôt que de tout demander d'office.
+          const measurable = t0 && (performance.now() - t0) >= 800 && got > 0;
+          if (measurable) needMore(req); else setTimeout(checkBuffer, 250);
+        }
+        if (onProgress) onProgress(Math.min(0.99, shown));
+      }
     };
     const finish = (s) => {
       if (!alive) return;
@@ -348,9 +356,17 @@ export function mountScrollWorld(container, config) {
       decodeFrame(s, 1); decodeFrame(s, 2); decodeFrame(s, frameSpec(s).count - 1);
       if (s === lead) { leadDone = true; checkBuffer(); }
     };
+    // (FDA) Budget de requêtes : tant que le visiteur n'a pas interagi, on ne télécharge que les
+    // films nécessaires à l'ouverture des portes (le premier sur une bonne connexion). Les suivants
+    // partent au premier geste (clic sur « Entrer », toucher, molette, clavier). Sans ça, la page
+    // lançait ~1 200 requêtes d'office et PageSpeed (budget de 1 000 requêtes par analyse)
+    // n'arrivait plus à lire robots.txt, llms.txt ni le manifeste ARD.
+    const filmOf = jobs.map(([s]) => list.indexOf(s));
+    let limit = 1, running = 0, started = false;
+    const allowed = (k) => k < jobs.length && filmOf[k] < limit;
     const worker = () => {
-      if (!alive) return Promise.resolve();
-      const k = next++; if (k >= jobs.length) return Promise.resolve();
+      if (!alive || !allowed(next)) { running--; return Promise.resolve(); }
+      const k = next++;
       const [s, i] = jobs[k];
       return fetch(frameUrl(frameSpec(s), i)).then(r => r.ok ? r.blob() : null).catch(() => null)
         .then(b => {
@@ -361,6 +377,12 @@ export function mountScrollWorld(container, config) {
           checkBuffer();
         }).then(worker);
     };
+    // 10 téléchargements en parallèle : le temps de chargement suit le débit, pas la latence
+    const pump = () => { if (!started) return; while (running < 10 && allowed(next)) { running++; worker(); } };
+    const allowUpTo = (n) => { if (n > limit) { limit = Math.min(n, list.length); pump(); } };
+    unlockFrames = () => allowUpTo(list.length);
+    // Connexion lente : l'ouverture demande plus d'un film en mémoire, on autorise ceux qu'il faut.
+    needMore = (req) => { const k = needAt.findIndex(n => n >= req); allowUpTo(k < 0 ? list.length : k + 1); };
     // Les films ne démarrent qu'une fois la première affiche réellement peinte à l'écran
     // (chargée, puis une image d'affichage, plus une courte marge ; au plus 3 s) : sinon les
     // ~1 200 photogrammes lui disputent la bande passante et l'image principale arrive en dernier.
@@ -372,7 +394,7 @@ export function mountScrollWorld(container, config) {
     const painted = loaded.then(() => new Promise(res => requestAnimationFrame(() => requestAnimationFrame(() => setTimeout(res, 400)))));
     const firstShown = Promise.race([painted, new Promise(res => setTimeout(res, 3000))]);
     // 10 téléchargements en parallèle : le temps de chargement suit le débit, pas la latence
-    firstShown.then(() => { t0 = performance.now(); return Promise.all(Array.from({ length: 10 }, worker)); });
+    firstShown.then(() => { t0 = performance.now(); started = true; if (userReady) unlockFrames(); pump(); });
     return leadReady;
   }
   function sizeCanvas(s) {
@@ -603,10 +625,16 @@ export function mountScrollWorld(container, config) {
     if (userReady) return;
     userReady = true;
     SEGMENTS.forEach(s => primeVideo(s.video));
+    unlockFrames();
   }
   window.addEventListener('pointerdown', onFirstGesture, { once: true, passive: true });
   window.addEventListener('touchstart', onFirstGesture, { once: true, passive: true });
+  window.addEventListener('wheel', onFirstGesture, { once: true, passive: true });
+  window.addEventListener('keydown', onFirstGesture, { once: true });
   let alive = true;
+  // (FDA) Préchargement par étapes (voir preloadFrames) : débloqué au premier geste du visiteur.
+  let unlockFrames = () => {};
+  let needMore = () => {};
 
   // Particles are a per-frame cost we can't afford alongside video scrubbing on a phone.
   seedParticles(particles, reduce || coarse);
@@ -646,6 +674,8 @@ export function mountScrollWorld(container, config) {
       window.removeEventListener('load', layout);
       window.removeEventListener('pointerdown', onFirstGesture);
       window.removeEventListener('touchstart', onFirstGesture);
+      window.removeEventListener('wheel', onFirstGesture);
+      window.removeEventListener('keydown', onFirstGesture);
       SEGMENTS.forEach(s => { if (s.video) { try { URL.revokeObjectURL(s.video.src); } catch (e) {} } if (s.cache) { s.cache.forEach(bm => { try { bm.close(); } catch (e) {} }); s.cache.clear(); } s.blobs = null; });
       container.replaceChildren();
       container.classList.remove('sw-root');

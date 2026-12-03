@@ -503,6 +503,8 @@ input:focus-visible + .chip { outline: 2px solid var(--color-accent-bright); out
    fond du site, et `clip` plutôt que `hidden` — `hidden` sur <html>/<body> casse position: sticky
    (fenêtre épinglée des démos IA). */
 html, body { background: var(--color-ink); overflow-x: clip; }
+/* La place de la barre de défilement reste réservée : l'écran d'entrée la masque sans faire bouger la page */
+html { scrollbar-gutter: stable; }
 /* Tant que la musique n'a pas démarré (ordinateur : il faut un clic ou une touche), le bouton son respire */
 html[data-sound-auto="waiting"] [data-sound-toggle] { animation: sound-breathe 2.4s ease-in-out infinite; }
 @keyframes sound-breathe { 0%, 100% { box-shadow: 0 0 0 0 rgba(47, 91, 255, 0); } 50% { box-shadow: 0 0 0 6px rgba(47, 91, 255, 0.25); border-color: var(--color-accent); } }
@@ -581,11 +583,13 @@ html[data-sound-auto="waiting"] [data-sound-toggle] { animation: sound-breathe 2
 /* Halo bleu qui s'allume quand le studio est prêt */
 .gate__glow {
   position: absolute;
-  left: 50%;
-  top: 38%;
-  width: min(90vw, 46rem);
+  /* Centré par marges négatives plutôt que par translate : pas de décalage compté
+     par Lighthouse quand la barre de défilement disparaît sous l'écran d'entrée. */
+  --glow: min(90vw, 46rem);
+  left: calc(50% - var(--glow) / 2);
+  top: calc(38% - var(--glow) / 2);
+  width: var(--glow);
   aspect-ratio: 1;
-  translate: -50% -50%;
   border-radius: 50%;
   background: radial-gradient(circle, rgba(47, 91, 255, 0.28) 0%, rgba(47, 91, 255, 0) 62%);
   opacity: 0.25;
@@ -1049,3 +1053,6 @@ footer ul a {
 }
 .ov--vitrine .ov-browser { height: 100%; display: flex; flex-direction: column; }
 .ov--vitrine .ov-shot { flex: 1; min-height: 0; height: 100%; aspect-ratio: auto; }
+
+/* Badge La Fabrique du Net (balisage du script officiel) : zones tactiles d'au moins 24 px */
+a[data-lfdn-badge] { display: inline-flex !important; align-items: center; min-height: 24px !important; min-width: 24px; }
