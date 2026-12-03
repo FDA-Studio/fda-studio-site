@@ -1,5 +1,6 @@
 import type { Metadata, Viewport } from "next";
 import "./globals.css";
+import { inter, plexMono } from "./fonts";
 import { Header } from "@/components/Header";
 import { EmmaChat } from "@/components/chat/EmmaChat";
 import { Footer } from "@/components/Footer";
@@ -46,7 +47,7 @@ const pauseScript = `try{if(sessionStorage.getItem("fda-pause")==="1")document.d
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
-    <html lang="fr" suppressHydrationWarning>
+    <html lang="fr" className={`${inter.variable} ${plexMono.variable}`} suppressHydrationWarning>
       <head>
         <meta httpEquiv="Content-Security-Policy" content={csp} />
         <meta name="referrer" content="strict-origin-when-cross-origin" />
