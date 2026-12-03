@@ -165,6 +165,7 @@ export const communePages: Service[] = [
     local:
       "Saint-Avertin est à une vingtaine de minutes de Fondettes par le périphérique. Antoine vient vous rencontrer dans vos locaux, aux Granges-Galand, aux Aubuis–Jean-Perrin ou au bord du Cher ; les points d’étape peuvent aussi se faire par téléphone ou en visio. Le studio ne reçoit pas de public.",
     faq: [
+      { q: "Faites-vous aussi le logo et l’identité visuelle ?", a: "Oui. Le logo, la charte graphique et les documents commerciaux sont créés par le même interlocuteur que le site, et livrés en fichiers prêts à imprimer." },
       { q: "Venez-vous aux Granges-Galand ?", a: "Oui. Antoine vient vous rencontrer dans vos bureaux, aux Granges-Galand comme ailleurs à Saint-Avertin. Le premier rendez-vous et le devis sont gratuits." },
       { q: "Notre standard est saturé : un agent vocal peut-il aider ?", a: "Oui. Il répond aux questions simples, prend les messages et les rendez-vous, et transfère les appels importants selon vos règles. Votre équipe garde les échanges qui demandent du jugement." },
       { q: "Pouvez-vous relier le site à notre CRM ?", a: "Oui, dès que votre logiciel le permet (export ou API) : les demandes du site arrivent directement dans les bonnes fiches. Si vos outils ne suivent plus, un CRM sur mesure est possible." },
@@ -211,6 +212,7 @@ export const communePages: Service[] = [
     local:
       "Chambray-lès-Tours est à une vingtaine de minutes de Fondettes par le périphérique. Antoine vient vous rencontrer sur place, à la Vrillonnerie, aux Aubuis–Jean-Perrin ou au centre-ville ; les points d’étape peuvent aussi se faire par téléphone ou en visio. Le studio ne reçoit pas de public.",
     faq: [
+      { q: "Pouvez-vous créer le logo et l’identité visuelle du magasin ?", a: "Oui : logo, couleurs, typographies et supports de magasin, livrés en fichiers prêts à imprimer et repris sur le site. L’impression n’est pas assurée." },
       { q: "Pouvez-vous venir au magasin, à la Vrillonnerie ?", a: "Oui. Antoine vient vous rencontrer au magasin ou à l’atelier, à l’heure qui gêne le moins votre activité. Le premier rendez-vous et le devis sont gratuits." },
       { q: "Faut-il une boutique en ligne pour un commerce de Chambray ?", a: "Pas toujours. Un site vitrine avec vos produits, vos horaires et la réservation ou le retrait en magasin suffit souvent. Le premier échange sert à choisir la bonne formule." },
       { q: "Un assistant peut-il répondre au téléphone pendant le rush ?", a: "Oui. Il répond aux questions courantes, prend les messages et les rendez-vous, et vous transfère les appels importants selon vos règles." },
@@ -257,6 +259,7 @@ export const communePages: Service[] = [
     local:
       "Olivet est à un peu plus d’une heure de Fondettes par l’autoroute. Antoine vient vous rencontrer sur place, comme partout dans le Loiret et le Centre-Val de Loire ; les points d’étape peuvent aussi se faire par téléphone ou en visio, pour ne pas vous faire perdre de temps. Le studio ne reçoit pas de public.",
     faq: [
+      { q: "Faites-vous aussi le logo et l’identité visuelle ?", a: "Oui. Le même interlocuteur crée votre logo et votre charte graphique, puis le site et les supports, livrés en fichiers prêts à imprimer." },
       { q: "Venez-vous vraiment jusqu’à Olivet ?", a: "Oui. Antoine se déplace chez ses clients dans tout le Centre-Val de Loire, Loiret compris. Le premier rendez-vous a lieu chez vous ; la suite peut se faire par téléphone ou en visio quand c’est plus pratique." },
       { q: "Pourquoi un studio de Touraine pour une entreprise d’Olivet ?", a: "Pour un seul interlocuteur qui fait à la fois le graphisme, le site, le référencement et l’intelligence artificielle, et qui suit votre projet de bout en bout." },
       { q: "Pouvez-vous reprendre notre site sans perdre notre référencement ?", a: "Oui. Les adresses des pages sont conservées ou redirigées, et les contenus qui fonctionnent sont repris." },

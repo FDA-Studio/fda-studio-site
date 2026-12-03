@@ -69,6 +69,7 @@ export const services: Service[] = [
       { title: "Refonte de site", text: "Moderniser un site existant sans perdre son référencement : redirections, contenus et structure conservés." },
       { title: "Référencement naturel", text: "Structure, balises, données structurées, vitesse et contenus travaillés pour Google dès la conception." },
       { title: "Expériences interactives", text: "Animations, 3D et son pour les marques qui veulent marquer les esprits, comme ce site." },
+      { title: "Logo et identité visuelle", text: "Votre logo, vos couleurs et vos typographies créés ou modernisés en même temps que le site, pour une image cohérente partout." },
     ],
     steps: [
       { title: "Échange", text: "Nous parlons de votre activité, de vos clients et de vos objectifs, chez vous, par téléphone ou en visio." },
@@ -103,6 +104,7 @@ export const services: Service[] = [
       { href: "/agence-web-fondettes/", label: "Agence web à Fondettes" },
     ],
     faq: [
+      { q: "Pouvez-vous aussi créer mon logo et mon identité visuelle ?", a: "Oui. Le logo, les couleurs, les typographies et la charte graphique peuvent être créés ou modernisés avant le site, par le même interlocuteur. Vous recevez aussi les fichiers prêts à imprimer ; l’impression n’est pas assurée." },
       {
         q: "Combien coûte la création d’un site internet ?",
         a: "Le prix dépend du nombre de pages, des fonctionnalités et du niveau de design. Après un premier échange, vous recevez un devis détaillé et gratuit. Le formulaire de contact propose des fourchettes de budget pour orienter la discussion.",
@@ -310,6 +312,7 @@ export const services: Service[] = [
       { title: "Lecture de documents", text: "Factures, bons de commande, contrats : les informations sont extraites et classées sans ressaisie." },
       { title: "IA dans vos logiciels", text: "Ajout de fonctions d’IA dans un outil existant, un site ou une application métier." },
       { title: "Audit et conseil", text: "Repérer les tâches où l’IA fait réellement gagner du temps, et celles où elle n’a pas sa place." },
+      { title: "Logo et identité visuelle", text: "Le même studio crée aussi votre logo et votre identité visuelle, appliqués à vos outils IA, à votre site et à vos documents." },
     ],
     steps: [
       { title: "Audit", text: "Nous observons vos processus et repérons les tâches répétitives qui coûtent le plus de temps." },
@@ -337,6 +340,7 @@ export const services: Service[] = [
       "Basé à Fondettes, près de Tours, le studio accompagne les PME, artisans, commerces et professions libérales de Tours, Joué-lès-Tours, Saint-Cyr-sur-Loire, Saint-Avertin, Chambray-lès-Tours et de toute la Touraine, ainsi que des entreprises partout en France à distance. Les données sont traitées dans le respect du RGPD et les choix de fournisseurs d’IA vous sont expliqués.",
     areaServed: ["Tours", "Joué-lès-Tours", "Saint-Cyr-sur-Loire", "Saint-Avertin", "Chambray-lès-Tours", "Saint-Pierre-des-Corps", "La Riche", "Fondettes", "Amboise", "Indre-et-Loire", "Centre-Val de Loire"],
     faq: [
+      { q: "Faites-vous aussi le logo et l’identité visuelle ?", a: "Oui. FDA Studio crée aussi les logos, les chartes graphiques et les sites internet : votre image reste cohérente sur tous vos outils." },
       {
         q: "L’IA est-elle adaptée à une petite entreprise ?",
         a: "Souvent, oui : répondre au téléphone, trier les e-mails ou ressaisir des documents prend beaucoup de temps dans une petite structure. L’audit sert justement à vérifier où le gain est réel avant d’investir.",
@@ -411,6 +415,7 @@ export const services: Service[] = [
       { title: "Lien avec votre CRM", text: "Chaque appel et chaque conversation arrivent dans votre outil, avec un résumé, prêts pour le rappel." },
       { title: "Réglé pour votre métier", text: "Horaires, prestations, zone d’intervention, questions fréquentes : l’agent apprend votre activité avant de répondre à vos clients." },
       { title: "Limites claires", text: "L’agent ne donne pas de prix et ne s’engage pas à votre place : il transmet, vous décidez." },
+      { title: "Logo et identité visuelle", text: "Logo, couleurs et ton de voix définis ensemble : le chatbot et le site parlent avec la même image que votre entreprise." },
     ],
     steps: [
       { title: "Échange", text: "Nous regardons ensemble vos appels, vos demandes en ligne et ce qui vous fait perdre du temps." },
@@ -437,6 +442,7 @@ export const services: Service[] = [
       "Le studio est installé à Fondettes, aux portes de Tours. Nous installons des agents vocaux IA et des chatbots IA pour les entreprises de Tours et de Touraine, d’Orléans et du Loiret, du Mans et de la Sarthe, en rendez-vous chez vous ou en visio, et partout en France à distance.",
     areaServed: ["Tours", "Indre-et-Loire", "Orléans", "Loiret", "Le Mans", "Sarthe", "Centre-Val de Loire", "Pays de la Loire", "France"],
     faq: [
+      { q: "Pouvez-vous aussi créer notre logo et notre identité visuelle ?", a: "Oui. Le même studio crée le logo, la charte graphique et le site, pour que votre chatbot, votre site et vos documents partagent la même image." },
       { q: "Quelle différence entre un agent vocal IA et un chatbot IA ?", a: "L’agent vocal répond au téléphone, à la voix. Le chatbot répond par écrit aux visiteurs de votre site. Les deux s’appuient sur les mêmes informations et transmettent les demandes à votre équipe." },
       { q: "Un agent vocal IA peut-il servir de standard téléphonique ?", a: "Oui, c’est son usage le plus courant : il décroche, se présente au nom de votre entreprise, renseigne, prend le message ou le rendez-vous et transmet la demande. Quand un appel demande une personne, il note les coordonnées et votre équipe rappelle." },
       { q: "L’agent peut-il dire n’importe quoi à mes clients ?", a: "Il répond à partir des informations que vous lui donnez et suit les règles fixées avec vous. Il ne donne pas de prix et ne s’engage pas à votre place : en cas de doute, il prend le message et vous le transmet." },
@@ -483,6 +489,7 @@ export const services: Service[] = [
       { title: "Outil métier", text: "Planning, devis, suivi d’interventions : un outil pensé pour la façon dont votre équipe travaille." },
       { title: "Tableau de bord", text: "Vos chiffres réunis au même endroit, mis à jour automatiquement depuis vos logiciels." },
       { title: "Jeu et expérience 3D", text: "Le studio développe aussi ses propres jeux mobiles, comme Door Knight." },
+      { title: "Logo et identité visuelle", text: "Logo, icône d’application, couleurs et typographies : une identité visuelle pensée pour l’écran du téléphone et les stores." },
     ],
     steps: [
       { title: "Cadrage", text: "Qui utilisera l’application, pour faire quoi : nous définissons ensemble la première version utile." },
@@ -509,6 +516,7 @@ export const services: Service[] = [
     local:
       "Le studio est installé à Fondettes, près de Tours. Nous travaillons avec des entreprises et des porteurs de projet du Centre-Val de Loire et de la Sarthe en rendez-vous chez eux, et partout en France à distance.",
     faq: [
+      { q: "Pouvez-vous créer le logo et l’icône de l’application ?", a: "Oui. Le logo, l’icône, les couleurs et les typographies de l’application sont créés avec l’interface, aux formats demandés par l’App Store et Google Play." },
       {
         q: "Combien de temps faut-il pour développer une application ?",
         a: "Cela dépend du nombre d’écrans et de fonctions. Nous commençons par une première version utile, livrée par étapes, puis l’application s’enrichit. Le planning est précisé dans le devis.",
@@ -576,6 +584,7 @@ export const services: Service[] = [
       { title: "Agenda et rendez-vous", text: "Rendez-vous reliés aux fiches clients, rappels envoyés, synchronisation avec votre agenda habituel." },
       { title: "Application mobile", text: "Le CRM dans la poche, pour consulter une fiche ou noter un échange juste après un rendez-vous." },
       { title: "IA et agent vocal branchés", text: "Les appels pris par l’agent vocal et les demandes du site arrivent directement dans le CRM, résumées et classées." },
+      { title: "Logo et identité visuelle", text: "Votre logo et vos couleurs repris dans le CRM, les devis et les documents qu’il produit, et créés s’ils n’existent pas encore." },
     ],
     steps: [
       { title: "Observation", text: "Nous regardons comment vous vendez aujourd’hui : tableurs, carnets, e-mails, logiciels déjà en place." },
@@ -602,6 +611,7 @@ export const services: Service[] = [
     local:
       "Le studio est installé à Fondettes, aux portes de Tours. Antoine vient rencontrer les équipes dans tout le Centre-Val de Loire et la Sarthe, de Tours à Orléans et au Mans, pour observer leur façon de travailler. Ailleurs en France, l’accompagnement se fait à distance.",
     faq: [
+      { q: "Le CRM peut-il reprendre notre logo et nos couleurs ?", a: "Oui, ainsi que les devis et documents qu’il produit. Si votre logo ou votre identité visuelle n’existent pas encore ou doivent être modernisés, le studio peut les créer." },
       { q: "Pourquoi un CRM sur mesure plutôt qu’un logiciel du marché ?", a: "Un logiciel du marché convient quand votre façon de vendre ressemble à celle qu’il a prévue. Un CRM sur mesure se justifie quand vous adaptez votre travail à l’outil plutôt que l’inverse, ou quand le coût par utilisateur grimpe avec l’équipe. Nous vous disons franchement si un outil existant suffit." },
       { q: "Combien coûte un CRM sur mesure ?", a: "Cela dépend du nombre d’écrans, des automatismes et des branchements. Après un premier échange, vous recevez un devis détaillé et gratuit." },
       { q: "Pouvez-vous reprendre nos données actuelles ?", a: "Oui : contacts, historique et documents sont importés depuis vos tableurs ou votre ancien logiciel, dès qu’un export est possible." },
@@ -646,6 +656,7 @@ export const services: Service[] = [
       { title: "Référencement local", text: "Fiche Google Business Profile, cohérence de vos coordonnées sur les annuaires, pages par ville utiles et non dupliquées." },
       { title: "Visibilité dans les IA", text: "Informations claires et vérifiables sur votre entreprise, pour être compris et cité par les assistants comme ChatGPT, Perplexity ou Gemini." },
       { title: "Suivi mesuré", text: "Impressions, clics et positions lus dans votre Search Console, et un point régulier sur ce qui a été fait et ce qui a changé." },
+      { title: "Logo et identité visuelle", text: "Un logo et une identité visuelle soignés rendent votre site et votre fiche Google plus reconnaissables et plus rassurants." },
     ],
     steps: [
       { title: "Accès et mesure", text: "Search Console et outils de mesure branchés : on part des données réelles, pas d’impressions." },
@@ -672,6 +683,7 @@ export const services: Service[] = [
       "Le studio est installé à Fondettes, près de Tours. Nous travaillons le référencement local d’entreprises de Tours, Joué-lès-Tours, Saint-Cyr-sur-Loire, Saint-Avertin, Chambray-lès-Tours et de toute la Touraine, ainsi que d’Orléans, du Mans et de Blois, avec des rendez-vous chez vous, et à distance pour le reste de la France.",
     areaServed: ["Tours", "Joué-lès-Tours", "Saint-Cyr-sur-Loire", "Saint-Avertin", "Chambray-lès-Tours", "Indre-et-Loire", "Orléans", "Loiret", "Le Mans", "Sarthe", "Blois", "Loir-et-Cher"],
     faq: [
+      { q: "Faites-vous aussi le logo et l’identité visuelle ?", a: "Oui. Un logo et une identité visuelle soignés n’améliorent pas directement la position sur Google, mais ils rendent votre site et votre fiche plus reconnaissables et donnent davantage envie de cliquer." },
       { q: "Pouvez-vous garantir la première place sur Google ?", a: "Non, et personne ne le peut honnêtement : Google décide seul de son classement. Nous mettons en place tout ce qui dépend de vous et nous mesurons les progrès dans votre Search Console." },
       { q: "Combien de temps avant de voir des résultats ?", a: "Les corrections techniques peuvent jouer en quelques semaines ; les contenus et la notoriété demandent généralement plusieurs mois. Un site neuf part de zéro et doit d’abord gagner la confiance de Google." },
       { q: "Combien coûte un accompagnement SEO ?", a: "Cela dépend de l’état du site, du nombre de pages et de la concurrence locale. Après un premier échange, vous recevez un devis détaillé et gratuit." },
@@ -713,6 +725,7 @@ export const services: Service[] = [
       { title: "Formulaires et données", text: "Protection contre le spam et les envois abusifs, données personnelles collectées au strict nécessaire." },
       { title: "Messagerie du domaine", text: "Vérification des réglages qui empêchent d’usurper vos adresses e-mail, et recommandations si un réglage manque." },
       { title: "Sauvegardes et reprise", text: "Des sauvegardes qui existent vraiment, testées, et un plan simple si le site tombe." },
+      { title: "Logo et identité visuelle", text: "Le studio crée aussi votre logo et votre identité visuelle, si votre site ou votre application en a besoin." },
     ],
     steps: [
       { title: "Autorisation", text: "Le périmètre est fixé par écrit : quels sites, quelles applications, quels comptes. Rien n’est testé en dehors." },
@@ -738,6 +751,7 @@ export const services: Service[] = [
     local:
       "Le studio est installé à Fondettes, près de Tours. Nous intervenons pour des entreprises de Touraine, d’Orléans, du Mans et de toute la France : chez vous dans le Centre-Val de Loire et la Sarthe, à distance ailleurs.",
     faq: [
+      { q: "Créez-vous aussi des logos et des identités visuelles ?", a: "Oui. FDA Studio crée aussi les logos, les chartes graphiques et les sites internet, par le même interlocuteur." },
       { q: "Faites-vous des tests d’intrusion certifiés ?", a: "Non. Nous ne sommes pas un prestataire qualifié PASSI. Si votre assureur, un client ou une réglementation exige un test d’intrusion qualifié, nous vous le disons et vous orientons vers un prestataire adapté." },
       { q: "L’audit peut-il casser mon site ?", a: "Les vérifications sont choisies pour ne pas perturber le service. Toute intervention qui pourrait l’interrompre est annoncée et planifiée avec vous." },
       { q: "Combien coûte un audit de sécurité ?", a: "Cela dépend du nombre de sites, d’applications et de services à vérifier. Après un premier échange, vous recevez un devis détaillé et gratuit." },

@@ -260,6 +260,7 @@ export const localPages: Service[] = [
       { title: "Chatbot sur votre site", text: "Un assistant qui répond à partir de vos documents et transmet à la bonne personne quand il ne sait pas." },
       { title: "Tri des e-mails et des demandes", text: "Les messages entrants sont lus, classés, résumés et rangés dans votre CRM, prêts à être traités." },
       { title: "Automatisation des tâches répétitives", text: "Devis, relances, comptes rendus, saisie entre logiciels : ce qui revient chaque semaine se fait sans vous." },
+      { title: "Logo et identité visuelle", text: "Logo, charte graphique et supports aux couleurs de votre entreprise d’Orléans, pensés avec votre site et vos outils." },
     ],
     steps: SHARED_STEPS,
     forWhom: [
@@ -277,6 +278,7 @@ export const localPages: Service[] = [
     local:
       "Le studio est installé à Fondettes, près de Tours, à un peu plus d’une heure d’Orléans par l’autoroute. Nous accompagnons les entreprises d’Orléans, d’Olivet, de Saint-Jean-de-Braye, de Saran, de Fleury-les-Aubrais et de tout le Loiret : Antoine vient chez vous, et le suivi peut aussi se faire par téléphone ou en visio.",
     faq: [
+      { q: "Faites-vous aussi le logo et l’identité visuelle à Orléans ?", a: "Oui. Le même interlocuteur crée votre logo et votre charte graphique, construit votre site et met en place vos outils d’IA." },
       { q: "Faut-il de grandes quantités de données pour utiliser l’IA ?", a: "Non. Un agent vocal ou un chatbot fonctionne à partir de vos informations pratiques, de vos documents et de vos règles. Le diagnostic de départ permet de vérifier ce dont vous disposez." },
       { q: "Les appels et les données de mes clients sont-ils protégés ?", a: "Les données sont traitées au strict nécessaire, pour l’usage prévu, et vos clients sont informés qu’ils échangent avec un assistant. Nous vous aidons à le faire figurer dans votre politique de confidentialité." },
       { q: "Combien coûte un projet d’IA ?", a: "Cela dépend de l’outil et des branchements. Après un premier échange, vous recevez un devis détaillé et gratuit." },
@@ -309,6 +311,7 @@ export const localPages: Service[] = [
       { title: "Préparation des devis", text: "Les informations d’une demande sont réunies et un brouillon de devis est préparé pour validation." },
       { title: "Assistant pour vos clients", text: "Un chatbot qui répond aux questions fréquentes sur votre site, à partir de vos propres documents." },
       { title: "Automatisation entre logiciels", text: "E-mails, CRM, facturation, agenda : les informations circulent sans ressaisie." },
+      { title: "Logo et identité visuelle", text: "Logo, charte graphique et supports aux couleurs de votre entreprise du Mans, pensés avec votre site et vos outils." },
     ],
     steps: SHARED_STEPS,
     forWhom: [
@@ -326,6 +329,7 @@ export const localPages: Service[] = [
     local:
       "Le studio est installé à Fondettes, près de Tours, à environ une heure du Mans par l’autoroute. Nous accompagnons les entreprises du Mans, d’Allonnes, de Coulaines, d’Arnage et de toute la Sarthe : Antoine vient chez vous, et le suivi peut aussi se faire par téléphone ou en visio.",
     faq: [
+      { q: "Faites-vous aussi le logo et l’identité visuelle au Mans ?", a: "Oui. Le même interlocuteur crée votre logo et votre charte graphique, construit votre site et met en place vos outils d’IA." },
       { q: "L’IA va-t-elle remplacer mes salariés ?", a: "Elle prend en charge les tâches répétitives : décrocher pour un horaire, ressaisir une commande, relancer un devis. Vos équipes gardent les échanges et les décisions qui demandent du jugement." },
       { q: "Mes logiciels actuels sont-ils compatibles ?", a: "Dans la plupart des cas, oui, dès qu’ils proposent un export ou une API. Nous le vérifions pendant le diagnostic, avant tout engagement." },
       { q: "Combien coûte un projet d’IA ?", a: "Cela dépend de l’outil et des branchements. Après un premier échange, vous recevez un devis détaillé et gratuit." },
@@ -358,6 +362,7 @@ export const localPages: Service[] = [
       { title: "Comprendre la demande", text: "Type de travaux, adresse, urgence, disponibilités : l’agent pose les bonnes questions selon votre métier." },
       { title: "Prendre le rendez-vous", text: "Visite ou devis, posé directement dans votre agenda selon vos créneaux." },
       { title: "Vous résumer l’appel", text: "Un message clair par SMS ou e-mail, et la demande rangée dans votre outil de suivi." },
+      { title: "Logo et identité visuelle", text: "Un logo d’artisan clair, lisible sur le camion, les devis et le site, livré en fichiers prêts à imprimer." },
     ],
     steps: SHARED_STEPS,
     forWhom: [
@@ -375,6 +380,7 @@ export const localPages: Service[] = [
     local:
       "Le studio est installé à Fondettes, près de Tours, et met en place l’agent vocal pour des artisans de Tours, d’Orléans, du Mans et de leurs alentours. Antoine vient vous rencontrer pour préparer l’agent avec vous ; la suite peut se faire par téléphone ou en visio.",
     faq: [
+      { q: "Pouvez-vous aussi créer le logo de mon entreprise ?", a: "Oui : un logo lisible sur le camion, les devis, les cartes de visite et le site, livré en fichiers prêts à imprimer. L’impression et le marquage ne sont pas assurés." },
       { q: "Mes clients sauront-ils qu’ils parlent à une IA ?", a: "Oui, l’agent se présente comme l’assistant de votre entreprise. Il est là pour ne pas laisser un appel sans réponse, et vous restez joignable pour les cas qui le demandent." },
       { q: "Faut-il changer de numéro ?", a: "Non. Les appels que vous ne prenez pas sont renvoyés vers l’agent, depuis votre numéro actuel." },
       { q: "Que se passe-t-il en cas d’urgence ?", a: "Les règles sont fixées avec vous : l’agent peut vous transmettre immédiatement un appel urgent ou vous prévenir par message." },
@@ -407,6 +413,7 @@ export const localPages: Service[] = [
       { title: "La réservation", text: "Réservation en ligne reliée à votre outil, ou demande transmise directement à l’équipe." },
       { title: "Les appels pendant le service", text: "Un agent vocal répond aux questions courantes et prend les réservations quand personne ne peut décrocher." },
       { title: "La visibilité sur Google", text: "Site relié à votre fiche Google, horaires cohérents partout, informations structurées pour la recherche locale." },
+      { title: "Logo et identité visuelle", text: "Logo, couleurs et carte au même style que le restaurant, sur le site, la fiche Google et les fichiers prêts à imprimer." },
     ],
     steps: SHARED_STEPS,
     forWhom: [
@@ -424,6 +431,7 @@ export const localPages: Service[] = [
     local:
       "Le studio est installé à Fondettes, près de Tours, et réalise des sites pour des restaurants de Tours, d’Orléans, du Mans et des communes voisines. Antoine passe vous voir au restaurant pour préparer le site et vous en montrer la prise en main.",
     faq: [
+      { q: "Pouvez-vous créer le logo et l’identité du restaurant ?", a: "Oui : logo, couleurs, typographies et mise en page de la carte, livrés en fichiers prêts à imprimer et repris sur le site. L’impression n’est pas assurée." },
       { q: "Pourrai-je modifier la carte moi-même ?", a: "Oui, un espace simple permet de changer plats, prix et menu du jour depuis votre téléphone." },
       { q: "Faut-il un système de réservation payant ?", a: "Pas forcément. Nous pouvons relier le site à l’outil que vous utilisez déjà, ou prévoir une demande de réservation transmise à l’équipe." },
       { q: "Le site aide-t-il à apparaître sur Google Maps ?", a: "C’est la fiche Google Business Profile qui apparaît sur la carte. Le site la renforce : mêmes informations partout, contenus clairs, liens entre les deux." },
@@ -456,6 +464,7 @@ export const localPages: Service[] = [
       { title: "Prise de rendez-vous", text: "Créneaux proposés en ligne ou au téléphone, rappels envoyés, moins de rendez-vous oubliés." },
       { title: "Tri des e-mails et des pièces", text: "Les messages classés, les pièces manquantes repérées et relancées, les demandes urgentes mises en avant." },
       { title: "Préparation de documents", text: "Brouillons de courriers, comptes rendus et synthèses préparés pour relecture, jamais envoyés sans vous." },
+      { title: "Logo et identité visuelle", text: "Un logo et une identité visuelle sobres pour le cabinet : plaque, documents, site et signature d’e-mail cohérents." },
     ],
     steps: SHARED_STEPS,
     forWhom: [
@@ -473,6 +482,7 @@ export const localPages: Service[] = [
     local:
       "Le studio est installé à Fondettes, près de Tours, et accompagne des cabinets de Tours, d’Orléans, du Mans et des villes voisines. Antoine vient vous rencontrer au cabinet ; la suite peut se faire par téléphone ou en visio.",
     faq: [
+      { q: "Pouvez-vous créer le logo et l’identité visuelle du cabinet ?", a: "Oui : un logo et une charte sobres, déclinés sur le site, les documents, la plaque et la signature d’e-mail, livrés en fichiers prêts à imprimer." },
       { q: "Nos données restent-elles confidentielles ?", a: "La confidentialité est un préalable : accès limités, données hébergées en Europe quand c’est possible, et aucune information transmise sans nécessité. Nous fixons ensemble ce que l’IA peut lire et ce qu’elle ne doit pas voir." },
       { q: "L’IA peut-elle envoyer des documents à nos clients ?", a: "Seulement si vous le décidez. Par défaut, elle prépare des brouillons que vous relisez et validez." },
       { q: "Faut-il changer nos logiciels ?", a: "Non. Nous partons de vos outils actuels et branchons l’IA dessus quand c’est possible." },
@@ -505,6 +515,7 @@ export const localPages: Service[] = [
       { title: "Demandes d’estimation", text: "Un formulaire qui recueille les bonnes informations sur le bien et arrive directement à l’agent concerné." },
       { title: "Appels et visites", text: "Un agent vocal répond sur les annonces, qualifie l’acheteur et propose des créneaux de visite." },
       { title: "Suivi des contacts", text: "Les demandes rangées et relancées automatiquement, pour ne laisser filer aucun mandat." },
+      { title: "Logo et identité visuelle", text: "Logo, charte et modèles d’annonces et de vitrine pour une agence reconnaissable, en ligne comme sur la vitrine." },
     ],
     steps: SHARED_STEPS,
     forWhom: [
@@ -522,6 +533,7 @@ export const localPages: Service[] = [
     local:
       "Le studio est installé à Fondettes, près de Tours, et travaille avec des agences de Tours, d’Orléans, du Mans et de leurs alentours. Antoine vient vous rencontrer à l’agence ; la suite peut se faire par téléphone ou en visio.",
     faq: [
+      { q: "Pouvez-vous créer le logo et l’identité de l’agence ?", a: "Oui : logo, charte graphique, modèles d’annonces et de vitrine, livrés en fichiers prêts à imprimer et repris sur le site. L’impression n’est pas assurée." },
       { q: "Pouvez-vous afficher nos annonces sur le site ?", a: "Oui, dans la plupart des cas en reliant le site à votre logiciel de transaction, pour ne pas saisir deux fois les biens." },
       { q: "L’agent vocal peut-il fixer des visites ?", a: "Oui, selon vos créneaux et vos règles : il qualifie l’acheteur, propose un rendez-vous et vous transmet le résumé." },
       { q: "Le site aide-t-il à obtenir des mandats ?", a: "C’est son rôle : rassurer les vendeurs, montrer votre connaissance du secteur et faciliter la demande d’estimation." },
