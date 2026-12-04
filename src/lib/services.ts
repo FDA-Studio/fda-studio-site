@@ -216,15 +216,12 @@ export const services: Service[] = [
   {
     slug: "agence-communication-tours",
     name: "Agence de communication",
-    title: "Agence de communication à Tours, Orléans, Le Mans et Blois | FDA Studio",
+    title: "Agence de communication à Tours | FDA Studio",
     description:
       "Agence de communication à Tours, Orléans, Le Mans et Blois : identité visuelle, site internet, maquettes prêtes à imprimer et référencement local.",
     keywords: [
       "agence communication Tours",
       "agence de communication Tours",
-      "agence communication Orléans",
-      "agence communication Le Mans",
-      "agence communication Blois",
       "communication entreprise Tours",
       "maquette impression Tours",
       "communication digitale Tours",
@@ -271,6 +268,11 @@ export const services: Service[] = [
     local:
       "Le studio est installé à Fondettes, aux portes de Tours. Il accompagne la communication des entreprises de Tours, Joué-lès-Tours, Saint-Cyr-sur-Loire, Saint-Avertin, Chambray-lès-Tours et de toute la Touraine, ainsi que d’Orléans, du Mans et de Blois, en rendez-vous chez vous ou en visio.",
     areaServed: ["Tours", "Joué-lès-Tours", "Saint-Cyr-sur-Loire", "Saint-Avertin", "Chambray-lès-Tours", "Indre-et-Loire", "Orléans", "Loiret", "Le Mans", "Sarthe", "Blois", "Loir-et-Cher"],
+    links: [
+      { href: "/agence-communication-orleans/", label: "Agence de communication à Orléans" },
+      { href: "/agence-communication-le-mans/", label: "Agence de communication au Mans" },
+      { href: "/agence-communication-blois/", label: "Agence de communication à Blois" },
+    ],
     faq: [
       { q: "Imprimez-vous les affiches et les flyers ?", a: "Non. Nous concevons la maquette et livrons des fichiers prêts à imprimer, aux bons formats et avec les marges demandées par l’imprimeur. Vous choisissez librement votre imprimeur." },
       { q: "Pourquoi un seul interlocuteur pour toute la communication ?", a: "Parce que le logo, le site, les réseaux et les documents restent alors cohérents entre eux, et que vous n’avez qu’une personne à briefer." },

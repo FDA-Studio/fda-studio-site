@@ -1,5 +1,6 @@
 import type { Service } from "./services";
 import { communePages } from "./commune-pages";
+import { communicationPages } from "./communication-pages";
 import { SHARED_STEPS } from "./local-shared";
 
 /**
@@ -48,7 +49,7 @@ export const localPages: Service[] = [
     areaServed: ["Orléans", "Olivet", "Saint-Jean-de-Braye", "Fleury-les-Aubrais", "Saran", "Saint-Jean-de-la-Ruelle", "La Chapelle-Saint-Mesmin", "Loiret", "Centre-Val de Loire"],
     links: [
       { href: "/agence-web-olivet/", label: "Agence web à Olivet" },
-      { href: "/agence-communication-tours/", label: "Agence de communication" },
+      { href: "/agence-communication-orleans/", label: "Agence de communication" },
     ],
     offers: [
       { title: "Site internet", text: "Site vitrine, boutique en ligne ou refonte : rapide, pensé pour le téléphone et construit pour être trouvé sur Google à Orléans." },
@@ -112,7 +113,7 @@ export const localPages: Service[] = [
       { href: "/agence-web-ruaudin/", label: "Ruaudin" },
       { href: "/agence-web-yvre-l-eveque/", label: "Yvré-l’Évêque" },
       { href: "/agence-web-sarge-les-le-mans/", label: "Sargé-lès-le-Mans" },
-      { href: "/agence-communication-tours/", label: "Agence de communication" },
+      { href: "/agence-communication-le-mans/", label: "Agence de communication" },
     ],
     offers: [
       { title: "Site internet", text: "Site vitrine, boutique en ligne ou refonte, rapide sur téléphone et préparé pour les recherches locales au Mans." },
@@ -173,7 +174,7 @@ export const localPages: Service[] = [
       { href: "/agence-web-saint-gervais-la-foret/", label: "Saint-Gervais-la-Forêt" },
       { href: "/agence-web-villebarou/", label: "Villebarou" },
       { href: "/agence-web-mer/", label: "Mer" },
-      { href: "/agence-communication-tours/", label: "Agence de communication" },
+      { href: "/agence-communication-blois/", label: "Agence de communication" },
     ],
     offers: [
       { title: "Site internet", text: "Site vitrine, réservation ou boutique en ligne : rapide sur téléphone, à jour, et construit pour les recherches locales à Blois." },
@@ -563,6 +564,7 @@ export const localPages: Service[] = [
     ],
     demo: { href: "/#creations", label: "Voir les démos" },
   },
+  ...communicationPages,
   ...communePages,
 ];
 

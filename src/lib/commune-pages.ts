@@ -271,7 +271,7 @@ export const communePages: Service[] = [
       { href: "/agence-ia-orleans/", label: "Agence IA à Orléans" },
       { href: "/referencement-naturel-tours/", label: "Référencement naturel" },
       { href: "/agent-vocal-chatbot-ia-tours/", label: "Agent vocal et chatbot IA" },
-      { href: "/agence-communication-tours/", label: "Agence de communication" },
+      { href: "/agence-communication-orleans/", label: "Agence de communication" },
     ],
   },
 ];
@@ -283,7 +283,7 @@ const LE_MANS_LINKS = [
   { href: "/agence-ia-le-mans/", label: "Agence IA au Mans" },
   { href: "/identite-visuelle-logo-tours/", label: "Logo et identité visuelle" },
   { href: "/agent-vocal-chatbot-ia-tours/", label: "Agent vocal et chatbot IA" },
-  { href: "/agence-communication-tours/", label: "Agence de communication" },
+  { href: "/agence-communication-le-mans/", label: "Agence de communication" },
 ];
 
 type Commune = {
@@ -586,7 +586,7 @@ const BLOIS_LINKS = [
   { href: "/identite-visuelle-logo-tours/", label: "Logo et identité visuelle" },
   { href: "/referencement-naturel-tours/", label: "Référencement naturel" },
   { href: "/agent-vocal-chatbot-ia-tours/", label: "Agent vocal et chatbot IA" },
-  { href: "/agence-communication-tours/", label: "Agence de communication" },
+  { href: "/agence-communication-blois/", label: "Agence de communication" },
 ];
 
 const BLOIS_SUIVI = "les points d’étape peuvent aussi se faire par téléphone ou en visio. Le studio ne reçoit pas de public.";
