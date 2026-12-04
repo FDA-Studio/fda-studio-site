@@ -19,7 +19,7 @@ quand le sujet est déjà couvert par un article (voir AGENT.md, étape 3).
 | P2 | Chatbot IA ou FAQ : que mettre sur votre site ? | chatbot site internet | à faire |
 | P2 | Agent IA autonome : définition, exemples concrets et limites | agent IA entreprise | à faire |
 | P3 | Comment préparer ses données avant d'intégrer l'IA | intégrer l'IA en entreprise | à faire |
-| P1 | Base de connaissances d'entreprise avec IA : prix, méthode et limites (ajout du 04/12/2026 : Google classe déjà le site 4e sur « combien coûte généralement une plateforme de base de connaissances d'entreprise dotée d'IA ? » ; chiffres à sourcer, renvoyer vers prix-chatbot-ia-site-entreprise sans la concurrencer) | base de connaissances IA entreprise (« plateforme IA interne prix » en secondaire) | proposé (2026-12-04, PR #137) |
+| P1 | Base de connaissances d'entreprise avec IA : prix, méthode et limites (ajout du 04/12/2026 : Google classe déjà le site 4e sur « combien coûte généralement une plateforme de base de connaissances d'entreprise dotée d'IA ? » ; chiffres à sourcer, renvoyer vers prix-chatbot-ia-site-entreprise sans la concurrencer) | base de connaissances IA entreprise (« plateforme IA interne prix » en secondaire) | publié (2026-12-04, PR #137) |
 
 ## Automatisation — service : agence-ia-tours
 

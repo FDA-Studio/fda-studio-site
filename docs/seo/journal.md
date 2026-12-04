@@ -36,7 +36,8 @@ Le plus récent en haut. Une ligne par passage de l'agent, un bloc par rapport m
   cadrage 3 000–12 000 € ; maintenance 15–20 %/an), grille 2026 d’une agence IA (non nommée dans le texte : agent
   documentaire 10 000–50 000 € + 1 000–3 000 €/mois), grilles Microsoft 365 (Copilot Business 15,60 € HT en offre,
   18,20 € HT ; 20,36 € HT avec Business Standard) et Notion (Business 20 $), page CNIL des fiches France Num/CPME/CNIL
-  sur l’IA générative en TPE-PME. Pas d’audit (vendredi).
+  sur l’IA générative en TPE-PME. Pas d’audit (vendredi). Fusion d’abord refusée par les permissions de la session, puis
+  faite avec l’accord d’Antoine : PR #137 fusionnée, article en ligne (200, vérifié via un service de lecture de pages).
 - 2026-12-01 (mardi, passage planifié, tâche du Bureau) — Article « Combien coûte un site e-commerce en 2026 ? Prix,
   abonnements et frais » (slug prix-site-e-commerce ; mot-clé principal : prix site e-commerce ; ~1 350 mots ;
   PR #107 fusionnée, en ligne vers 08:54 UTC). Anti-doublon : 11 articles existants, aucune PR ouverte ; voisin prix-site-vitrine (autre question),
