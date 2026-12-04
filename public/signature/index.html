@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Signature e-mail</title>
+<style>
+  body{margin:0;padding:28px 20px;background:#ffffff;color:#0a0a0b;font-family:-apple-system,Helvetica,Arial,sans-serif}
+  h1{font-size:20px;margin:0 0 6px}
+  p{font-size:15px;line-height:22px;color:#5b5e64;margin:0 0 18px}
+  #zone{padding:16px;border:1px dashed #c9cbd0;border-radius:12px;margin-bottom:20px;-webkit-user-select:all;user-select:all}
+  button{width:100%;padding:16px;border:0;border-radius:12px;background:#2f5bff;color:#fff;font-size:17px;font-weight:600}
+  #etat{margin-top:14px;font-size:15px;font-weight:600;color:#1f7a3a;min-height:22px}
+  ol{font-size:15px;line-height:24px;color:#5b5e64;padding-left:20px;margin-top:22px}
+</style>
+</head>
+<body>
+<h1>Signature e-mail</h1>
+<p>Touchez le bouton, puis collez dans Réglages, Apps, Mail, Signature.</p>
+<div id="zone"><div id="sig" style="font-family:Helvetica,Arial,sans-serif;font-size:13px;line-height:20px;color:#5b5e64;"><a href="https://fdastudio.fr" style="text-decoration:none;"><img src="https://fdastudio.fr/signature/fda-studio.png" width="320" height="92" alt="Antoine Donabella, FDA Studio" style="border:0;"></a><br>Antoine Donabella · <a href="tel:+33667165329" style="color:#0a0a0b;text-decoration:none;">06 67 16 53 29</a> · <a href="https://fdastudio.fr" style="color:#2f5bff;text-decoration:none;font-weight:bold;">fdastudio.fr</a></div></div>
+<button id="copier" type="button">Copier la signature</button>
+<div id="etat" role="status"></div>
+<ol>
+  <li>Touchez « Copier la signature ».</li>
+  <li>Ouvrez Réglages, Apps, Mail, Signature.</li>
+  <li>Effacez l'ancienne signature, appui long, « Coller ».</li>
+  <li>Si la mise en forme saute, secouez l'iPhone et touchez « Annuler ».</li>
+</ol>
+<script>
+(function () {
+  var sig = document.getElementById('sig');
+  var etat = document.getElementById('etat');
+  function selectionner() {
+    var plage = document.createRange();
+    plage.selectNodeContents(sig);
+    var sel = window.getSelection();
+    sel.removeAllRanges();
+    sel.addRange(plage);
+  }
+  document.getElementById('copier').addEventListener('click', function () {
+    var ok = false;
+    try { selectionner(); ok = document.execCommand('copy'); } catch (e) { ok = false; }
+    if (ok) { etat.textContent = 'Copié. Collez-la dans Réglages, Mail, Signature.'; return; }
+    if (navigator.clipboard && window.ClipboardItem) {
+      var html = new Blob([sig.outerHTML], { type: 'text/html' });
+      var texte = new Blob([sig.innerText], { type: 'text/plain' });
+      navigator.clipboard.write([new ClipboardItem({ 'text/html': html, 'text/plain': texte })]).then(function () {
+        etat.textContent = 'Copié. Collez-la dans Réglages, Mail, Signature.';
+      }, function () {
+        selectionner();
+        etat.textContent = 'La signature est sélectionnée : touchez « Copier » dans le menu.';
+      });
+    } else {
+      selectionner();
+      etat.textContent = 'La signature est sélectionnée : touchez « Copier » dans le menu.';
+    }
+  });
+})();
+</script>
+</body>
+</html>
