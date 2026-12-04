@@ -216,9 +216,9 @@ export const services: Service[] = [
   {
     slug: "agence-communication-tours",
     name: "Agence de communication",
-    title: "Agence de communication à Tours | FDA Studio",
+    title: "Agence de communication à Tours, Orléans, Le Mans et Blois | FDA Studio",
     description:
-      "Agence de communication à Tours : identité visuelle, site internet, visuels pour les réseaux sociaux, maquettes prêtes à imprimer et référencement local.",
+      "Agence de communication à Tours, Orléans, Le Mans et Blois : identité visuelle, site internet, maquettes prêtes à imprimer et référencement local.",
     keywords: [
       "agence communication Tours",
       "agence de communication Tours",

@@ -46,7 +46,10 @@ export const localPages: Service[] = [
       "FDA Studio accompagne les entreprises d’Orléans et du Loiret dans leurs projets numériques : site internet, application mobile ou web, et intelligence artificielle intégrée au quotidien, comme un agent vocal qui répond au téléphone ou l’automatisation des tâches répétitives.",
     serviceType: "Agence web et intelligence artificielle",
     areaServed: ["Orléans", "Olivet", "Saint-Jean-de-Braye", "Fleury-les-Aubrais", "Saran", "Saint-Jean-de-la-Ruelle", "La Chapelle-Saint-Mesmin", "Loiret", "Centre-Val de Loire"],
-    links: [{ href: "/agence-web-olivet/", label: "Agence web à Olivet" }],
+    links: [
+      { href: "/agence-web-olivet/", label: "Agence web à Olivet" },
+      { href: "/agence-communication-tours/", label: "Agence de communication" },
+    ],
     offers: [
       { title: "Site internet", text: "Site vitrine, boutique en ligne ou refonte : rapide, pensé pour le téléphone et construit pour être trouvé sur Google à Orléans." },
       { title: "Agent vocal", text: "Un assistant qui décroche quand vous ne pouvez pas, comprend la demande, prend le rendez-vous et vous transmet le résumé." },
@@ -109,6 +112,7 @@ export const localPages: Service[] = [
       { href: "/agence-web-ruaudin/", label: "Ruaudin" },
       { href: "/agence-web-yvre-l-eveque/", label: "Yvré-l’Évêque" },
       { href: "/agence-web-sarge-les-le-mans/", label: "Sargé-lès-le-Mans" },
+      { href: "/agence-communication-tours/", label: "Agence de communication" },
     ],
     offers: [
       { title: "Site internet", text: "Site vitrine, boutique en ligne ou refonte, rapide sur téléphone et préparé pour les recherches locales au Mans." },
@@ -169,6 +173,7 @@ export const localPages: Service[] = [
       { href: "/agence-web-saint-gervais-la-foret/", label: "Saint-Gervais-la-Forêt" },
       { href: "/agence-web-villebarou/", label: "Villebarou" },
       { href: "/agence-web-mer/", label: "Mer" },
+      { href: "/agence-communication-tours/", label: "Agence de communication" },
     ],
     offers: [
       { title: "Site internet", text: "Site vitrine, réservation ou boutique en ligne : rapide sur téléphone, à jour, et construit pour les recherches locales à Blois." },
