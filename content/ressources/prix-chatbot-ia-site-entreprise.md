@@ -2,6 +2,7 @@
 title: Combien coûte un chatbot IA pour le site d’une entreprise en 2026 ?
 description: Abonnement, prix par conversation, développement sur mesure : ce que coûte vraiment un chatbot IA sur un site d’entreprise, et comment choisir la bonne formule.
 date: 2026-11-13
+updated: 2026-12-04
 service: agence-ia-tours
 keywords: [prix chatbot IA, coût chatbot site internet, tarif chatbot entreprise, chatbot IA PME, assistant IA site web]
 ---
@@ -68,6 +69,25 @@ C’est aussi pour cela qu’un outil très bon marché peut revenir cher : sans
 - Où sont hébergées les conversations, combien de temps sont-elles conservées, et le visiteur sait-il qu’il échange avec une IA ?
 - Qui met à jour la base de connaissances quand vos offres changent ?
 - Pouvez-vous récupérer vos contenus et l’historique si vous changez de prestataire ?
+
+## Questions fréquentes
+
+
+### Combien coûte un chatbot IA pour une PME ?
+
+De quelques dizaines d’euros par mois pour un outil à configurer soi-même, à 100 à 800 € par mois pour une plateforme clés en main. Un assistant sur mesure, relié à vos données et à vos outils, demande 8 000 à 20 000 € HT de mise en place, puis 50 à 200 € d’hébergement par mois et 0,10 à 0,50 € par conversation.
+
+### Combien coûte une plateforme IA interne, ou une base de connaissances d’entreprise dotée d’IA ?
+
+C’est la même technique qu’un assistant sur mesure, tourné vers vos équipes au lieu de vos clients : l’IA lit vos documents, vos procédures et vos réponses types, et répond aux questions des salariés. Le budget de départ est donc du même ordre, **autour de 8 000 à 20 000 € HT de mise en place**, puis un coût mensuel d’hébergement et d’usage. Trois choses le font monter : le volume et l’état de vos documents, les droits d’accès (qui a le droit de voir quoi) et le nombre d’outils à connecter.
+
+### Peut-on tester un chatbot IA sans gros investissement ?
+
+Oui : les outils en libre-service se configurent en quelques heures avec les pages de votre site et une liste de questions fréquentes. C’est une bonne façon de mesurer combien de visiteurs posent des questions et lesquelles, avant de payer un assistant sur mesure.
+
+### Quel est le coût caché d’un chatbot ?
+
+Le suivi. Un chatbot qui répond mal fait perdre des clients sans que vous le voyiez. Prévoyez du temps chaque mois pour relire les conversations et corriger les réponses, ou vérifiez que ce suivi est compris dans le prix.
 
 ## Chatbot écrit ou agent vocal ?
 

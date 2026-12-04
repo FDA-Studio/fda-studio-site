@@ -41,6 +41,15 @@ export default async function ArticlePage({ params }: Props) {
   const a = articleBySlug((await params).slug);
   if (!a) notFound();
   const service = serviceBySlug(a.service)!;
+  // Les quatre villes visées sont citées dans chaque article (demande d'Antoine du 04/12/2026),
+  // chacune reliée à sa page : la page IA de la ville pour un article IA, sinon la page web.
+  const ia = service.slug === "agence-ia-tours";
+  const cities = [
+    { name: "Tours", href: `/${service.slug}/` },
+    { name: "Orléans", href: ia ? "/agence-ia-orleans/" : "/agence-web-orleans/" },
+    { name: "Le Mans", href: ia ? "/agence-ia-le-mans/" : "/agence-web-le-mans/" },
+    { name: "Blois", href: "/agence-web-blois/" },
+  ];
   const url = `${site.url}/ressources/${a.slug}/`;
   const others = getArticles().filter((o) => o.slug !== a.slug).slice(0, 3);
 
@@ -70,6 +79,15 @@ export default async function ArticlePage({ params }: Props) {
     <article>
       <JsonLd data={breadcrumbJsonLd([{ name: "Accueil", path: "/" }, { name: "Ressources", path: "/ressources/" }, { name: a.title, path: `/ressources/${a.slug}/` }])} />
       <JsonLd data={articleLd} />
+      {a.faq.length > 0 && (
+        <JsonLd
+          data={{
+            "@context": "https://schema.org",
+            "@type": "FAQPage",
+            mainEntity: a.faq.map((f) => ({ "@type": "Question", name: f.q, acceptedAnswer: { "@type": "Answer", text: f.a } })),
+          }}
+        />
+      )}
 
       <header className="relative overflow-hidden pb-14 pt-32 md:pb-20 md:pt-44">
         <div className="glow-accent pointer-events-none absolute -right-48 -top-48 h-[40rem] w-[40rem] opacity-45" aria-hidden />
@@ -112,7 +130,14 @@ export default async function ArticlePage({ params }: Props) {
           <aside className="mt-16 rounded-2xl border border-line bg-surface p-8 md:p-10" aria-labelledby="article-cta">
             <h2 id="article-cta" className="font-display text-2xl text-paper md:text-3xl">Un projet en tête ?</h2>
             <p className="mt-3 max-w-[52ch] text-muted">
-              FDA Studio accompagne les entreprises de Tours et de toute la France : {service.name.toLowerCase()}, de l’idée à la mise en ligne.
+              FDA Studio se déplace chez vous à{" "}
+              {cities.map((c, i) => (
+                <span key={c.name}>
+                  <Link href={c.href} className="link-line text-soft hover:text-paper">{c.name}</Link>
+                  {i < cities.length - 2 ? ", " : i === cities.length - 2 ? " et " : ""}
+                </span>
+              ))}{" "}
+              : {service.name.toLowerCase()}, de l’idée à la mise en ligne.
             </p>
             <div className="mt-7 flex flex-wrap gap-3">
               <Link href="/#contact" className="btn btn-primary">Parler de votre projet <ArrowIcon /></Link>

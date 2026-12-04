@@ -2,6 +2,7 @@
 title: Automatiser ses devis et relances : méthode et coût pour une PME en 2026
 description: Modèles, relances programmées, signature en ligne, lien avec la facture : la méthode pour automatiser ses devis et relances, et ce que cela coûte.
 date: 2026-11-24
+updated: 2026-12-04
 service: agence-ia-tours
 keywords: [automatiser ses devis et relances, automatisation devis, relance devis automatique, relance facture impayée, logiciel devis PME]
 ---
@@ -103,6 +104,10 @@ Pas forcément au début : un logiciel de devis qui gère les relances suffit po
 ### L’IA peut-elle rédiger le devis à ma place ?
 
 L’IA peut préparer un brouillon à partir de la demande et de votre grille de prix. Elle ne doit pas fixer le prix final ni l’envoyer sans relecture : une erreur de quantité ou de tarif vous engage dès la signature du client.
+
+### Comment automatiser les demandes de devis d’une PME ?
+
+Commencez par un formulaire de demande qui pose les bonnes questions (besoin, quantités, délai, coordonnées), puis reliez-le à votre outil de devis ou à votre CRM : chaque demande arrive complète, au même endroit, avec un accusé de réception immédiat pour le client. L’étape suivante consiste à préparer le brouillon du devis à partir de ces réponses, puis à programmer les relances.
 
 ### Par quoi commencer ?
 

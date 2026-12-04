@@ -2,6 +2,7 @@
 title: Prix d’un site vitrine en 2026 : ce qui fait varier le devis
 description: Freelance, agence ou outil en ligne : combien coûte un site vitrine en 2026, ce qui fait monter ou baisser le devis, et les coûts à prévoir chaque année.
 date: 2026-11-15
+updated: 2026-12-04
 service: creation-site-internet-tours
 keywords: [prix site vitrine, coût site vitrine, tarif site vitrine, budget site internet PME, prix création site internet]
 ---
@@ -73,6 +74,25 @@ Dans les deux cas, le plus important est la clarté du devis.
 - Qui est propriétaire du nom de domaine, du site et de son code. La réponse doit être : vous.
 - Le prix et le contenu de la maintenance après la mise en ligne.
 - Le délai, avec les étapes intermédiaires.
+
+## Questions fréquentes
+
+
+### Quel est le prix moyen d’un site vitrine ?
+
+Le baromètre de La Fabrique du Net situe le prix médian d’un site vitrine à **3 500 €**, la moitié des projets se trouvant entre 2 000 et 8 000 €. Pour une TPE ou un indépendant, comptez plutôt 2 500 à 4 000 € ; pour une PME avec un vrai travail de design, 5 000 à 8 000 €.
+
+### Combien coûte un site internet vitrine fait par une agence ?
+
+En agence, un site vitrine de 5 à 8 pages se situe le plus souvent entre **6 000 et 18 000 € HT**, contre 3 000 à 8 000 € chez un freelance. L’écart vient surtout du design sur mesure, de la rédaction des textes et du travail de référencement compris dans le devis.
+
+### Quel budget prévoir chaque année après la création ?
+
+Prévoyez le nom de domaine (10 à 50 € par an), l’hébergement et la maintenance. Les forfaits de maintenance des agences pour WordPress vont de 39 à 99 € par mois ; une maintenance plus complète peut atteindre 150 à 500 € par mois. Sur trois ans, la maintenance peut peser autant que la création.
+
+### Peut-on faire un site vitrine soi-même pour moins cher ?
+
+Oui : un outil en ligne coûte 150 à 500 € par an d’abonnement. Le prix réel, c’est votre temps, pour écrire les textes, choisir les photos et régler le référencement. C’est une bonne solution pour démarrer, moins pour être trouvé sur Google face à des concurrents bien équipés.
 
 ## Combien prévoir pour votre site ?
 

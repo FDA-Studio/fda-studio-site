@@ -35,6 +35,8 @@ export type Article = z.infer<typeof FrontMatter> & {
   readingMinutes: number;
   /** Images de l'article, dans l'ordre : pour le plan du site (Google Images) et les données structurées. */
   images: ArticleImage[];
+  /** Questions de la section « Questions fréquentes », reprises en données structurées FAQPage. */
+  faq: { q: string; a: string }[];
 };
 
 export type ArticleImage = { src: string; alt: string; width: number; height: number };
@@ -167,6 +169,30 @@ function render(body: string) {
   return { html, toc, images };
 }
 
+/** Markdown en texte brut : liens réduits à leur texte, sans gras ni italique. */
+const plainText = (s: string) =>
+  s.replace(/!\[[^\]]*\]\([^)]*\)/g, "").replace(/\[([^\]]+)\]\([^)]*\)/g, "$1").replace(/[*_`]/g, "").replace(/\s+/g, " ").trim();
+
+/**
+ * Questions de la section « ## Questions fréquentes » (chaque question en « ### »), avec le
+ * premier paragraphe de leur réponse.
+ */
+function extractFaq(body: string): { q: string; a: string }[] {
+  const m = /^## Questions fréquentes\s*$([\s\S]*?)(?=^## |(?![\s\S]))/m.exec(body);
+  if (!m) return [];
+  return m[1]
+    .split(/^### /m)
+    .slice(1)
+    .map((block) => {
+      const [first, ...rest] = block.split("\n");
+      // Réponse = premier paragraphe : un texte de conclusion placé après la dernière question
+      // n'en fait jamais partie.
+      const answer = rest.join("\n").split(/\n\s*\n/).map((p) => p.trim()).find(Boolean) ?? "";
+      return { q: frTypo(plainText(first)), a: frTypo(plainText(answer)) };
+    })
+    .filter((f) => f.q && f.a);
+}
+
 let cache: Article[] | null = null;
 
 /** Tous les articles publiés, du plus récent au plus ancien. */
@@ -187,7 +213,7 @@ export function getArticles(): Article[] {
     const { html, toc, images } = render(body);
     const words = body.split(/\s+/).filter(Boolean).length;
     const fm = { ...parsed.data, title: frTypo(parsed.data.title), description: frTypo(parsed.data.description) };
-    return { ...fm, slug, html, toc, images, readingMinutes: Math.max(1, Math.round(words / 220)) };
+    return { ...fm, slug, html, toc, images, faq: extractFaq(body), readingMinutes: Math.max(1, Math.round(words / 220)) };
   });
   assertNoDuplicates(all);
   cache = all.filter((a) => !a.draft).sort((a, b) => b.date.localeCompare(a.date));

@@ -19,6 +19,7 @@ quand le sujet est déjà couvert par un article (voir AGENT.md, étape 3).
 | P2 | Chatbot IA ou FAQ : que mettre sur votre site ? | chatbot site internet | à faire |
 | P2 | Agent IA autonome : définition, exemples concrets et limites | agent IA entreprise | à faire |
 | P3 | Comment préparer ses données avant d'intégrer l'IA | intégrer l'IA en entreprise | à faire |
+| P1 | Base de connaissances d'entreprise avec IA : prix, méthode et limites (ajout du 04/12/2026 : Google classe déjà le site 4e sur « combien coûte généralement une plateforme de base de connaissances d'entreprise dotée d'IA ? » ; chiffres à sourcer, renvoyer vers prix-chatbot-ia-site-entreprise sans la concurrencer) | base de connaissances IA entreprise (« plateforme IA interne prix » en secondaire) | à faire |
 
 ## Automatisation — service : agence-ia-tours
 
@@ -39,7 +40,7 @@ quand le sujet est déjà couvert par un article (voir AGENT.md, étape 3).
 | P2 | Shopify ou site e-commerce sur mesure : que choisir ? | Shopify ou sur mesure | à faire |
 | P2 | Refonte de site : quand la faire et comment ne pas perdre son référencement | refonte site internet SEO | à faire |
 | P2 | Landing page : à quoi ça sert et quand en créer une | landing page | à faire |
-| P2 | Référencement local à Tours : les bases pour être trouvé sur Google | référencement local Tours | à faire |
+| P1 | Référencement local à Tours, Orléans, Le Mans et Blois : les bases pour être trouvé sur Google (passé en P1 le 04/12/2026 : « référencement local Tours » en position 69 dans la Search Console ; citer les quatre villes) | référencement local Tours | à faire |
 | P3 | Maintenance de site internet : ce que doit couvrir un contrat | maintenance site internet | à faire |
 | P3 | Les mentions légales obligatoires d'un site d'entreprise | mentions légales site | à faire |
 | P2 | Étude de cas : comment nous avons conçu le site fdastudio.fr | étude de cas site internet | publié (2026-11-15, PR #35) |
@@ -79,6 +80,18 @@ quand le sujet est déjà couvert par un article (voir AGENT.md, étape 3).
 | P1 | Sécuriser son site internet : les 10 vérifications à faire en priorité | sécuriser son site internet | à faire |
 | P2 | Site piraté : les premiers réflexes et qui contacter | site piraté que faire | à faire |
 | P2 | SPF, DKIM, DMARC : protéger les e-mails de son entreprise contre l'usurpation | DMARC PME | à faire |
+
+## Signaux de la Search Console (relevé du 04/12/2026, 3 derniers mois)
+
+Requêtes qui affichent déjà le site, à garder en tête pour les prochains articles et mises à jour :
+
+- Prix (site vitrine, chatbot, application mobile) : nombreux affichages, positions 80 à 100. Les articles existent ;
+  ils ont reçu une section « Questions fréquentes » le 04/12/2026 qui reprend les formulations exactes
+  (« prix moyen site vitrine », « tarif site internet vitrine », « coût développement application mobile »…).
+- « secrétariat téléphonique IA » : 17 affichages, position 66 ; « agent vocal IA PME » : position 21 ;
+  « automatiser demandes de devis PME » : position 31.
+- Questions longues formulées comme pour une IA : le site sort 4e sur l'une d'elles. Écrire des réponses
+  directes à des questions complètes, dans les FAQ des articles.
 
 ## Règles d'évolution du plan
 

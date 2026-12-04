@@ -2,6 +2,7 @@
 title: Agent vocal IA ou secrétariat téléphonique : que choisir pour votre PME ?
 description: Coût, horaires, qualité de réponse : la comparaison concrète entre secrétariat téléphonique externalisé et agent vocal IA, selon votre volume d’appels.
 date: 2026-11-10
+updated: 2026-12-04
 service: agence-ia-tours
 keywords: [secrétariat téléphonique IA, agent vocal IA ou secrétariat, permanence téléphonique externalisée, standard téléphonique IA, accueil téléphonique PME]
 ---
@@ -90,6 +91,25 @@ Ce montage demande de bien définir les règles de transfert : quels mots-clés,
 6. Qui ajustera les réponses quand vos services, vos tarifs ou vos horaires changeront ?
 
 Si vos réponses penchent vers des appels nombreux, répétitifs et à transformer en rendez-vous, l’agent vocal IA mérite un essai. Si elles penchent vers des appels rares, sensibles et tous différents, un bon secrétariat téléphonique reste le choix le plus sûr.
+
+## Questions fréquentes
+
+
+### Qu’est-ce qu’un secrétariat téléphonique IA ?
+
+C’est un agent vocal qui décroche à votre place : il répond aux questions courantes, prend les messages, propose un rendez-vous ou transfère l’appel à la bonne personne. Il parle avec une voix naturelle et suit les consignes que vous lui donnez : horaires, tarifs, sujets à éviter, cas où il doit passer la main à un humain.
+
+### Combien coûte un secrétariat téléphonique IA ?
+
+Les comparatifs publics le situent autour de 0,15 à 0,50 € la minute, contre 1,43 à 5 € la minute pour un secrétariat humain facturé au temps passé. Pour un agent relié à votre agenda et à vos outils, installé et suivi par un prestataire, comptez plutôt 1 000 à 5 000 € de mise en place, puis 200 à 900 € par mois.
+
+### Un secrétariat téléphonique IA peut-il transférer l’appel à un humain ?
+
+Oui, et c’est un réglage essentiel : on décide à l’avance quand l’agent passe la main (un client mécontent, une urgence, une question qu’il ne sait pas traiter) et vers quel numéro. Pendant les horaires d’ouverture, il peut d’abord cerner la demande, puis transférer l’appel avec le bon contexte.
+
+### Pour quelle entreprise le secrétariat IA est-il adapté ?
+
+Surtout pour celles qui manquent des appels : artisans sur un chantier, cabinets, commerces aux horaires étendus, PME dont l’accueil est saturé aux heures de pointe. Si vos appels sont rares mais délicats, un secrétariat humain reste souvent le meilleur choix.
 
 ## Écouter avant de décider
 
