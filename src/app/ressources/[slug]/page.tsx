@@ -70,6 +70,15 @@ export default async function ArticlePage({ params }: Props) {
     <article>
       <JsonLd data={breadcrumbJsonLd([{ name: "Accueil", path: "/" }, { name: "Ressources", path: "/ressources/" }, { name: a.title, path: `/ressources/${a.slug}/` }])} />
       <JsonLd data={articleLd} />
+      {a.faq.length > 0 && (
+        <JsonLd
+          data={{
+            "@context": "https://schema.org",
+            "@type": "FAQPage",
+            mainEntity: a.faq.map((f) => ({ "@type": "Question", name: f.q, acceptedAnswer: { "@type": "Answer", text: f.a } })),
+          }}
+        />
+      )}
 
       <header className="relative overflow-hidden pb-14 pt-32 md:pb-20 md:pt-44">
         <div className="glow-accent pointer-events-none absolute -right-48 -top-48 h-[40rem] w-[40rem] opacity-45" aria-hidden />

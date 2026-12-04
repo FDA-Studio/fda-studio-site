@@ -2,6 +2,7 @@
 title: Combien coûte une application mobile en 2026 ?
 description: MVP, application complète ou plateforme : le prix d’une application mobile en 2026, ce qui fait varier le budget et les coûts à prévoir après la sortie.
 date: 2026-11-15
+updated: 2026-12-04
 service: developpement-application-tours
 keywords: [prix application mobile, coût application mobile, budget application iOS Android, prix développement application, tarif création application]
 ---
@@ -75,6 +76,25 @@ Ces coûts sont la principale surprise des porteurs de projet : pour une applica
 - Qui est propriétaire du code, des comptes App Store et Google Play, et du serveur ? La réponse doit être : vous.
 - Que coûte la maintenance la première année, et que comprend-elle ?
 - Qui s’occupe de la publication sur les stores et des refus éventuels d’Apple ou de Google ?
+
+## Questions fréquentes
+
+
+### Combien coûte le développement d’une application mobile ?
+
+Le prix médian constaté en 2026 est de **30 000 €**, et la moitié des projets se situe entre 15 000 et 50 000 € HT. Une première version (MVP) démarre autour de 15 000 € ; une plateforme avec temps réel et intégrations lourdes dépasse 80 000 €.
+
+### Quel est le prix d’une application simple ?
+
+Les 10 % de projets les moins chers coûtent moins de 7 000 €, d’après La Fabrique du Net. À ce prix, l’application reste très simple : peu d’écrans, pas ou peu de serveur, pas de paiement. Dès qu’il faut des comptes utilisateurs, un espace d’administration ou des notifications, on se rapproche du budget d’un MVP.
+
+### Une application coûte-t-elle quelque chose après sa sortie ?
+
+Oui. Comptez les comptes développeur (99 $ par an chez Apple, 25 $ une seule fois chez Google), l’hébergement du serveur, et une maintenance estimée à 10 à 15 % du coût de développement par an. Pour une application à 30 000 €, cela représente déjà 3 000 à 4 500 € par an.
+
+### Faut-il développer pour iOS et Android en même temps ?
+
+Le plus souvent oui, avec une seule base de code pour les deux systèmes : c’est ce qui garde le budget raisonnable. C’est le périmètre fonctionnel, bien plus que le choix de la plateforme, qui fixe le prix.
 
 ## Par où commencer ?
 
