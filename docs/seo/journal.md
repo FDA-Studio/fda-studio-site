@@ -24,6 +24,19 @@ Le plus récent en haut. Une ligne par passage de l'agent, un bloc par rapport m
   2 articles par semaine en alternant les sujets d'intention d'achat (CRM sur mesure, fiche Google Business,
   sécuriser son site, Orléans et Le Mans) ; activer une mesure des visites et des demandes (toujours absente).
 
+- 2026-12-04 (vendredi, passage planifié, tâche du Bureau) — Article généraliste « Base de connaissances IA en entreprise :
+  prix, méthode et limites en 2026 » (slug base-de-connaissances-ia-entreprise ; mot-clé principal : base de connaissances IA
+  entreprise, « plateforme IA interne prix » en secondaire ; ~1 450 mots). Sujet P1 ajouté le 04/12 (le site sort déjà 4e sur
+  « combien coûte généralement une plateforme de base de connaissances d’entreprise dotée d’IA ? » : la question est reprise
+  telle quelle en FAQ). Anti-doublon : 12 articles existants, aucune PR ouverte ; voisin prix-chatbot-ia-site-entreprise
+  (chatbot côté clients, autre question), lié. Cite Tours, Orléans, Le Mans et Blois avec liens vers /agence-ia-orleans/,
+  /agence-ia-le-mans/, /agence-web-blois/. Sources ouvertes le 04/12 : communiqué du ministère de l’Économie du 28/09/2026
+  (baromètre France Num : 40 %, 53 %, 24 %, 13 %), guide des tarifs des agences IA de La Fabrique du Net (mis à jour le
+  16/10/2026, 679 budgets au 03/12 : chatbot RAG interne PME 15 000–30 000 €, 4–8 semaines ; données 5 000–20 000 € ;
+  cadrage 3 000–12 000 € ; maintenance 15–20 %/an), grille 2026 d’une agence IA (non nommée dans le texte : agent
+  documentaire 10 000–50 000 € + 1 000–3 000 €/mois), grilles Microsoft 365 (Copilot Business 15,60 € HT en offre,
+  18,20 € HT ; 20,36 € HT avec Business Standard) et Notion (Business 20 $), page CNIL des fiches France Num/CPME/CNIL
+  sur l’IA générative en TPE-PME. Pas d’audit (vendredi).
 - 2026-12-01 (mardi, passage planifié, tâche du Bureau) — Article « Combien coûte un site e-commerce en 2026 ? Prix,
   abonnements et frais » (slug prix-site-e-commerce ; mot-clé principal : prix site e-commerce ; ~1 350 mots ;
   PR #107 fusionnée, en ligne vers 08:54 UTC). Anti-doublon : 11 articles existants, aucune PR ouverte ; voisin prix-site-vitrine (autre question),
