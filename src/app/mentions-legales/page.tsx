@@ -19,6 +19,7 @@ export default function MentionsPage() {
           <li>Numéro D-U-N-S : {c.duns}</li>
           {c.vat && <li>TVA intracommunautaire : {c.vat}</li>}
           <li>Directeur de la publication : {c.director}</li>
+          <li>Téléphone : <a className="link-line text-paper" href={`tel:${site.phone.e164}`}>{site.phone.display}</a></li>
           <li>Contact : <a className="link-line text-paper" href={`mailto:${site.email}`}>{site.email}</a></li>
         </ul>
       </div>
