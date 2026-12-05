@@ -89,4 +89,4 @@ Le choix dépend du temps que vous pouvez y consacrer. Un outil en ligne convien
 
 Choisir une agence web à Tours, c’est vérifier sept points avant le devis : la propriété, le mobile, le référencement local, les demandes mesurées, les contenus, le suivi et l’interlocuteur. Une agence qui répond clairement à ces questions, par écrit, mérite votre confiance. Celle qui les esquive vous donne déjà sa réponse.
 
-Chez FDA Studio, nous concevons des sites pour les entreprises de Tours et de l’Indre-et-Loire avec cette méthode. Vous pouvez voir notre approche sur la page [création de site internet à Tours](/creation-site-internet-tours/), ou nous [décrire votre projet](/#contact) pour recevoir un devis détaillé.
+Chez FDA Studio, [agence web à Tours](/), nous concevons des sites pour les entreprises de Tours et de l’Indre-et-Loire avec cette méthode. Vous pouvez voir notre approche sur la page [création de site internet à Tours](/creation-site-internet-tours/), ou nous [décrire votre projet](/#contact) pour recevoir un devis détaillé.

@@ -189,9 +189,12 @@ export function WorldCopy() {
   return (
     <div className="sr-only">
       {/* Le H1 reprend ce qui est affiché à l'entrée : l'agence et ses villes, puis ses métiers */}
-      <h1>
-        {WORLD_SECTIONS[0].title} à {WORLD_SECTIONS[0].body}
-      </h1>
+      <h1>Agence web à Tours, Orléans, Le Mans et Blois</h1>
+      <p>
+        FDA Studio est une agence web et IA installée à Fondettes, près de Tours. Le studio crée des sites internet,
+        des identités visuelles, des applications et des solutions d’intelligence artificielle pour les entreprises
+        de Tours, Orléans, Le Mans, Blois et partout en France.
+      </p>
       <p>{WORLD_SECTIONS[0].eyebrow}.</p>
       {WORLD_SECTIONS.slice(1).map((s) => (
         <section key={s.id} aria-labelledby={`world-${s.id}`}>

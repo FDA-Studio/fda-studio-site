@@ -256,6 +256,12 @@ export const localPages: Service[] = [
       { q: "Mon site sera-t-il visible à Fondettes sur Google ?", a: "Le référencement local est prévu dès la conception : contenus ciblés sur votre activité et votre zone, données structurées, fiche Google Business Profile reliée au site. Personne ne peut garantir une position, mais toutes les bases sont posées." },
       ...WEB_FAQ,
     ],
+    links: [
+      { href: "/", label: "Agence web à Tours" },
+      { href: "/creation-site-internet-tours/", label: "Création de site internet à Tours" },
+      { href: "/referencement-naturel-tours/", label: "Référencement naturel à Tours" },
+      { href: "/agence-communication-tours/", label: "Agence de communication à Tours" },
+    ],
     demo: { href: "/#creations", label: "Voir les démos" },
   },
   {
