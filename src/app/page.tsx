@@ -13,7 +13,7 @@ export const metadata: Metadata = {
     path: "/",
     keywords: ["agence web Tours", "création site internet Tours", "agence IA Tours", "développement application Tours", "agence digitale Indre-et-Loire", "création de site internet", "agence IA", "intégration intelligence artificielle entreprise", "agent vocal IA", "chatbot entreprise", "automatisation IA", "création application mobile", "développement jeux vidéo"],
   }),
-  title: { absolute: "FDA Studio — Agence web et IA à Tours, Orléans, Le Mans" },
+  title: { absolute: "Agence web à Tours, Orléans, Le Mans, Blois | FDA Studio" },
 };
 
 export default function HomePage() {

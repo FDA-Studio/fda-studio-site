@@ -28,6 +28,7 @@ const keywordsFor = (commune: string) => [
 ];
 
 const TOURS_LINKS = [
+  { href: "/", label: "Agence web à Tours" },
   { href: "/creation-site-internet-tours/", label: "Création de site internet à Tours" },
   { href: "/referencement-naturel-tours/", label: "Référencement naturel à Tours" },
   { href: "/agent-vocal-chatbot-ia-tours/", label: "Agent vocal et chatbot IA" },

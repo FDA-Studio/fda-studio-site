@@ -32,6 +32,7 @@ export function Footer() {
           <summary>Toutes les pages</summary>
           <nav aria-label="Toutes les pages" className="pb-2 pt-3">
             <ul className="flex flex-wrap gap-x-6 gap-y-2 text-xs text-muted">
+              <li><Link href="/" className="link-line hover:text-paper">Agence web à Tours</Link></li>
               <li><Link href="/creation-site-internet-tours/" className="link-line hover:text-paper">Création de site internet à Tours</Link></li>
               <li><Link href="/agence-communication-tours/" className="link-line hover:text-paper">Agence de communication</Link></li>
               <li><Link href="/identite-visuelle-logo-tours/" className="link-line hover:text-paper">Identité visuelle et logo</Link></li>
