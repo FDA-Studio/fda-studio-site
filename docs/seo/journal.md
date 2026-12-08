@@ -36,7 +36,7 @@ Le plus récent en haut. Une ligne par passage de l'agent, un bloc par rapport m
   (maj 24/11/2026 : 5 000–100 000 €, 2–49 salariés, > 3 ans, sans garantie personnelle), page CCI Centre-Val de Loire programme
   Transition numérique (sans reste à charge, entretien Transition 360°), page CCI Touraine accompagnement IA (1 950 € HT / 3 jours),
   article France Num du 16/03/2026 sur l’analyse DEV’UP du baromètre 2025 (527 entreprises ; 66 % site, 63 % réseaux, 22 % IA,
-  67 %/19 % facturation). Écarté : programme CCI « Transitions » 2023–2025 (terminé le 31/12/2025).
+  67 %/19 % facturation). Écarté : programme CCI « Transitions » 2023–2025 (terminé le 31/12/2025). PR #148 fusionnée, article en ligne (200).
   Audit : 60 pages construites, un title, une meta description et un seul H1 partout (hors page d’erreur globale), liens internes
   de l’article valides, BlogPosting, BreadcrumbList, FAQPage et Service présents ; en ligne : robots.txt avec le groupe des robots IA
   en `Allow: /` et le sitemap, /llms.txt et /llms-full.txt en 200, sitemap de 62 adresses ; dernier IndexNow vert (05/12, 13:35 UTC).
