@@ -109,7 +109,7 @@ si ce n'est pas possible, changer d'angle ou écarter le sujet.
 
 | Prio | Sujet (titre de travail) | Mot-clé principal | Statut |
 | --- | --- | --- | --- |
-| P1 | Aides au numérique pour les TPE d'Indre-et-Loire et du Centre-Val de Loire : ce qui existe en 2026 | aide numérique TPE Centre-Val de Loire | proposé (2026-12-08, slug aides-numerique-tpe-indre-et-loire) |
+| P1 | Aides au numérique pour les TPE d'Indre-et-Loire et du Centre-Val de Loire : ce qui existe en 2026 | aide numérique TPE Centre-Val de Loire | proposé (2026-12-08, PR #148) |
 | P2 | Commerçants de Tours : fiche Google, site et avis, ce qui fait vraiment venir des clients | visibilité commerce Tours | à faire |
 | P2 | Tourisme en Touraine : réservations directes pour les gîtes et chambres d'hôtes, sans commission | réservation directe gîte Touraine | à faire |
 
