@@ -24,6 +24,25 @@ Le plus récent en haut. Une ligne par passage de l'agent, un bloc par rapport m
   2 articles par semaine en alternant les sujets d'intention d'achat (CRM sur mesure, fiche Google Business,
   sécuriser son site, Orléans et Le Mans) ; activer une mesure des visites et des demandes (toujours absente).
 
+- 2026-12-08 (mardi, passage planifié, tâche du Bureau) — Article local — Tours : « Aides au numérique pour les TPE
+  d’Indre-et-Loire et du Centre-Val de Loire en 2026 » (slug aides-numerique-tpe-indre-et-loire ; mot-clé principal : aide
+  numérique TPE Centre-Val de Loire ; ~1 450 mots hors tableau). Premier article local de la tournée (aucune ligne « Article
+  local » auparavant). Anti-doublon : 13 articles existants, aucune PR ouverte, aucun article sur les aides. Liens : /agence-ia-tours/,
+  2 articles (prix-site-vitrine, etapes-creation-site-internet-entreprise-tours), /agence-web-orleans/, /agence-web-blois/,
+  /agence-web-le-mans/, communes Saint-Cyr-sur-Loire, Joué-lès-Tours, Chambray-lès-Tours ; cite les quatre villes (Le Mans
+  présenté comme hors région Centre-Val de Loire). Sources ouvertes le 08/12 : fiche CAP TN de la Région (conseil 50 %,
+  3 000–20 000 €, 5 jours min. ; investissement 30 %, 10 000–200 000 €, étude < 12 mois ; jusqu’à 500 salariés ; contact préalable
+  Maison de Région), fiche France Num CAP Économie de proximité (maj 02/07/2026 : 800–20 000 €, 30 %), fiche France Num prêt Boost
+  (maj 24/11/2026 : 5 000–100 000 €, 2–49 salariés, > 3 ans, sans garantie personnelle), page CCI Centre-Val de Loire programme
+  Transition numérique (sans reste à charge, entretien Transition 360°), page CCI Touraine accompagnement IA (1 950 € HT / 3 jours),
+  article France Num du 16/03/2026 sur l’analyse DEV’UP du baromètre 2025 (527 entreprises ; 66 % site, 63 % réseaux, 22 % IA,
+  67 %/19 % facturation). Écarté : programme CCI « Transitions » 2023–2025 (terminé le 31/12/2025).
+  Audit : 60 pages construites, un title, une meta description et un seul H1 partout (hors page d’erreur globale), liens internes
+  de l’article valides, BlogPosting, BreadcrumbList, FAQPage et Service présents ; en ligne : robots.txt avec le groupe des robots IA
+  en `Allow: /` et le sitemap, /llms.txt et /llms-full.txt en 200, sitemap de 62 adresses ; dernier IndexNow vert (05/12, 13:35 UTC).
+  À signaler : `docs/STUDIO.md` (dépôt interne) dit « SARL FDA » alors que le site (mentions légales, site.ts) dit SAS ; à
+  harmoniser par Antoine.
+
 - 2026-12-04 (vendredi, passage planifié, tâche du Bureau) — Article généraliste « Base de connaissances IA en entreprise :
   prix, méthode et limites en 2026 » (slug base-de-connaissances-ia-entreprise ; mot-clé principal : base de connaissances IA
   entreprise, « plateforme IA interne prix » en secondaire ; ~1 450 mots). Sujet P1 ajouté le 04/12 (le site sort déjà 4e sur
