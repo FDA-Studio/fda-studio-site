@@ -40,7 +40,7 @@ quand le sujet est déjà couvert par un article (voir AGENT.md, étape 3).
 | P2 | Shopify ou site e-commerce sur mesure : que choisir ? | Shopify ou sur mesure | à faire |
 | P2 | Refonte de site : quand la faire et comment ne pas perdre son référencement | refonte site internet SEO | à faire |
 | P2 | Landing page : à quoi ça sert et quand en créer une | landing page | à faire |
-| P1 | Référencement local à Tours, Orléans, Le Mans et Blois : les bases pour être trouvé sur Google (passé en P1 le 04/12/2026 : « référencement local Tours » en position 69 dans la Search Console ; citer les quatre villes) | référencement local (« référencement local Tours » en secondaire, la page /referencement-naturel-tours/ garde ce mot-clé) | proposé (PR à venir) |
+| P1 | Référencement local à Tours, Orléans, Le Mans et Blois : les bases pour être trouvé sur Google (passé en P1 le 04/12/2026 : « référencement local Tours » en position 69 dans la Search Console ; citer les quatre villes) | référencement local (« référencement local Tours » en secondaire, la page /referencement-naturel-tours/ garde ce mot-clé) | proposé (PR #150) |
 | P3 | Maintenance de site internet : ce que doit couvrir un contrat | maintenance site internet | à faire |
 | P3 | Les mentions légales obligatoires d'un site d'entreprise | mentions légales site | à faire |
 | P2 | Étude de cas : comment nous avons conçu le site fdastudio.fr | étude de cas site internet | publié (2026-11-15, PR #35) |
