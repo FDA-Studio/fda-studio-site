@@ -34,7 +34,7 @@ Le plus récent en haut. Une ligne par passage de l'agent, un bloc par rapport m
   quatre villes. Sources ouvertes le 11/12 : aide Google « classement local » (pertinence, distance, proéminence ; pas de classement payant),
   consignes Google de représentation (nom, catégories, zone desservie, bureau virtuel, coworking), communiqué DGE du 28/09/2026 (France Num
   2026 : 46 %, 83 %), BrightLocal Local Consumer Review Survey 2026 (1 002 consommateurs aux États-Unis : 97 %, 74 %, 47 %, 89 %, 45 %, 54 %),
-  fiche DGCCRF sur les faux avis (2 ans, 300 000 €, 10 % du CA), doc Google Search Central LocalBusiness. PR #150. Pas d’audit (vendredi).
+  fiche DGCCRF sur les faux avis (2 ans, 300 000 €, 10 % du CA), doc Google Search Central LocalBusiness. Relecture : formulations non sourcées retirées (délais, concurrence par ville). PR #150 fusionnée, article en ligne (200, vérifié via un service de lecture de pages, fdastudio.fr refusé par le proxy). Pas d’audit (vendredi).
 
 - 2026-12-08 (mardi, passage planifié, tâche du Bureau) — Article local — Tours : « Aides au numérique pour les TPE
   d’Indre-et-Loire et du Centre-Val de Loire en 2026 » (slug aides-numerique-tpe-indre-et-loire ; mot-clé principal : aide
