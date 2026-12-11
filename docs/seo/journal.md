@@ -24,6 +24,18 @@ Le plus récent en haut. Une ligne par passage de l'agent, un bloc par rapport m
   2 articles par semaine en alternant les sujets d'intention d'achat (CRM sur mesure, fiche Google Business,
   sécuriser son site, Orléans et Le Mans) ; activer une mesure des visites et des demandes (toujours absente).
 
+- 2026-12-11 (vendredi, passage planifié, tâche du Bureau) — Article généraliste « Référencement local : les bases pour être
+  trouvé sur Google près de chez vous » (slug referencement-local-bases-pme ; mot-clé principal : référencement local, « référencement
+  local PME » et « référencement local Tours » en secondaires ; ~1 580 mots hors tableau). Sujet P1 du plan (passé en P1 le 04/12) ;
+  mot-clé du plan « référencement local Tours » laissé à la page /referencement-naturel-tours/ (règle des mots-clés réservés), l’article
+  y renvoie. Anti-doublon : 15 articles existants, aucune PR ouverte, aucun article sur le référencement ; le sujet voisin « Fiche Google
+  Business Profile » reste à faire (autre question : réglages détaillés). Liens : /referencement-naturel-tours/,
+  etapes-creation-site-internet-entreprise-tours, /agence-web-orleans/, /agence-web-le-mans/, /agence-web-blois/, /#contact ; cite les
+  quatre villes. Sources ouvertes le 11/12 : aide Google « classement local » (pertinence, distance, proéminence ; pas de classement payant),
+  consignes Google de représentation (nom, catégories, zone desservie, bureau virtuel, coworking), communiqué DGE du 28/09/2026 (France Num
+  2026 : 46 %, 83 %), BrightLocal Local Consumer Review Survey 2026 (1 002 consommateurs aux États-Unis : 97 %, 74 %, 47 %, 89 %, 45 %, 54 %),
+  fiche DGCCRF sur les faux avis (2 ans, 300 000 €, 10 % du CA), doc Google Search Central LocalBusiness. PR #150. Pas d’audit (vendredi).
+
 - 2026-12-08 (mardi, passage planifié, tâche du Bureau) — Article local — Tours : « Aides au numérique pour les TPE
   d’Indre-et-Loire et du Centre-Val de Loire en 2026 » (slug aides-numerique-tpe-indre-et-loire ; mot-clé principal : aide
   numérique TPE Centre-Val de Loire ; ~1 450 mots hors tableau). Premier article local de la tournée (aucune ligne « Article
