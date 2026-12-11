@@ -32,7 +32,7 @@ La fiche d’établissement Google (ex-Google My Business, aujourd’hui Google 
 
 - **La validation** : une fiche validée indique à Google que vous représentez bien l’entreprise, ce qui augmente ses chances d’apparaître.
 - **Le nom réel**, tel qu’il figure sur votre enseigne, vos factures et votre site. Les consignes de Google interdisent d’ajouter dans le nom des mots-clés, une ville, un slogan ou un numéro de téléphone, sous peine de suspension de la fiche ([consignes de représentation des établissements](https://support.google.com/business/answer/3038177?hl=fr)).
-- **Le moins de catégories possible**, mais la bonne en premier : c’est elle qui décide pour quelles recherches vous pouvez sortir.
+- **Le moins de catégories possible**, mais la bonne en premier : elle dit à Google quel est votre métier principal.
 - **Les horaires, y compris exceptionnels** (fêtes, congés), les photos de vos réalisations et les attributs utiles (parking, accès).
 - **Une description honnête** de vos services, sans prix promotionnels ni liens, que Google refuse dans ce champ.
 
@@ -42,7 +42,7 @@ Si vous travaillez chez vos clients sans les recevoir, Google demande de créer 
 
 ## Les avis clients : régularité et réponses
 
-Les avis pèsent à la fois sur le classement et sur le choix du client. L’enquête annuelle de BrightLocal, menée en 2026 auprès de 1 002 consommateurs aux États-Unis, donne des ordres de grandeur utiles : **97 % des consommateurs lisent des avis** sur les entreprises locales, 74 % ne s’intéressent qu’aux avis des trois derniers mois et 47 % n’iraient pas vers une entreprise qui compte moins de 20 avis ([BrightLocal, Local Consumer Review Survey 2026](https://www.brightlocal.com/research/local-consumer-review-survey/)). La même enquête indique que 89 % attendent une réponse du professionnel à leur avis. Ces chiffres viennent d’un panel américain : en France, la tendance est la même, l’ampleur peut varier.
+Les avis pèsent à la fois sur le classement et sur le choix du client. L’enquête annuelle de BrightLocal, menée en 2026 auprès de 1 002 consommateurs aux États-Unis, donne des ordres de grandeur utiles : **97 % des consommateurs lisent des avis** sur les entreprises locales, 74 % ne s’intéressent qu’aux avis des trois derniers mois et 47 % n’iraient pas vers une entreprise qui compte moins de 20 avis ([BrightLocal, Local Consumer Review Survey 2026](https://www.brightlocal.com/research/local-consumer-review-survey/)). La même enquête indique que 89 % attendent une réponse du professionnel à leur avis. Ces chiffres viennent d’un panel américain : en France, les proportions peuvent différer.
 
 Ce qu’il faut en retenir pour une PME :
 
@@ -52,7 +52,7 @@ Ce qu’il faut en retenir pour une PME :
 
 ### Ce que la loi interdit sur les avis
 
-Acheter des avis, en écrire soi-même ou en faire écrire par des proches est interdit. La DGCCRF rappelle que diffuser de faux avis, se faire passer pour un consommateur ou modifier des avis pour se mettre en valeur constitue une **pratique commerciale trompeuse, punie de deux ans d’emprisonnement et de 300 000 € d’amende**, montant qui peut être porté à 10 % du chiffre d’affaires annuel moyen ([DGCCRF, fiche pratique sur les avis en ligne](https://www.economie.gouv.fr/dgccrf/les-fiches-pratiques/avis-en-ligne-attention-aux-faux-commentaires)). Offrir une contrepartie contre un avis positif expose aussi le client. Pour une situation précise, vérifiez auprès d’un juriste.
+Acheter des avis, en écrire soi-même ou en faire écrire par des proches est interdit. La DGCCRF rappelle que diffuser de faux avis, se faire passer pour un consommateur ou modifier des avis pour se mettre en valeur constitue une **pratique commerciale trompeuse, punie de deux ans d’emprisonnement et de 300 000 € d’amende**, montant qui peut être porté à 10 % du chiffre d’affaires annuel moyen ([DGCCRF, fiche pratique sur les avis en ligne](https://www.economie.gouv.fr/dgccrf/les-fiches-pratiques/avis-en-ligne-attention-aux-faux-commentaires)). Selon la DGCCRF, les particuliers recrutés pour poster un avis contre une contrepartie engagent eux aussi leur responsabilité pénale. Pour une situation précise, vérifiez auprès d’un juriste.
 
 ## Le site internet : ce que la fiche ne peut pas dire
 
@@ -89,7 +89,7 @@ Les clients ne cherchent plus seulement sur Google. Dans l’enquête BrightLoca
 
 ### Combien de temps faut-il pour apparaître dans les résultats locaux ?
 
-Il n’y a pas de délai garanti. Une fiche validée et complète peut apparaître sur des recherches précises en quelques semaines ; sur des recherches disputées, il faut souvent plusieurs mois d’avis réguliers et de contenus. Google rappelle qu’on ne peut pas payer pour être mieux classé.
+Il n’y a pas de délai garanti : Google n’en annonce aucun, et tout dépend de la concurrence sur votre métier et votre zone. Une fiche validée et complète est le point de départ ; les avis réguliers et les contenus font la différence dans la durée. Google rappelle qu’on ne peut pas payer pour être mieux classé.
 
 ### Peut-on faire du référencement local sans adresse ouverte au public ?
 
@@ -101,4 +101,4 @@ Non. La fiche Google attire l’attention, le site convainc. Selon l’enquête 
 
 ## Être trouvé à Tours, Orléans, Le Mans et Blois
 
-Ces bases valent partout, mais la concurrence change d’une ville à l’autre : une recherche de métier à Tours ou à Orléans met face à face plus d’entreprises qu’à Blois ou dans une commune de la périphérie du Mans. FDA Studio, agence web et IA à Fondettes, près de Tours, accompagne des entreprises de l’Indre-et-Loire, du Loiret, de la Sarthe et du Loir-et-Cher sur leur [référencement naturel et local](/referencement-naturel-tours/) : fiche, site, contenus et suivi dans la Search Console. Pour en savoir plus selon votre ville : [Orléans](/agence-web-orleans/), [Le Mans](/agence-web-le-mans/), [Blois](/agence-web-blois/). Pour faire le point sur votre fiche et votre site, [écrivez-nous](/#contact).
+Ces bases valent partout, mais la concurrence n’est pas la même d’une ville à l’autre ni d’un métier à l’autre, à Tours, Orléans, Le Mans ou Blois. FDA Studio, agence web et IA à Fondettes, près de Tours, intervient en Indre-et-Loire, dans le Loiret, la Sarthe et le Loir-et-Cher sur le [référencement naturel et local](/referencement-naturel-tours/) : fiche, site, contenus et suivi dans la Search Console. Pour en savoir plus selon votre ville : [Orléans](/agence-web-orleans/), [Le Mans](/agence-web-le-mans/), [Blois](/agence-web-blois/). Pour faire le point sur votre fiche et votre site, [écrivez-nous](/#contact).
