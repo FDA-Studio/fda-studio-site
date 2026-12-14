@@ -32,15 +32,22 @@ export type Service = {
   links?: { href: string; label: string }[];
   /** Villes et territoires desservis, pour les données structurées (Tours et sa région par défaut) */
   areaServed?: string[];
+  /** Déclinaison d'un service pour une autre ville (Orléans, Le Mans, Blois) : absente de la liste « Nos autres services » */
+  city?: string;
 };
 
-export const services: Service[] = [
+/** Prix d'appel décidé par Antoine (14 déc. 2026). */
+export const PRIX_SITE_MIN = "490 €";
+const PRIX_SITE =
+  "La création d’un site internet commence à partir de 490 €. Le prix final dépend du nombre de pages, des fonctionnalités et du niveau de design : après un premier échange, vous recevez un devis détaillé et gratuit.";
+
+const tours: Service[] = [
   {
     slug: "creation-site-internet-tours",
     name: "Création de site internet",
-    title: "Création de site internet à Tours (37) | Agence web FDA Studio",
+    title: "Création de site internet à Tours (37) dès 490 € | FDA Studio",
     description:
-      "Création de sites internet à Tours et en Touraine : sites vitrines, e-commerce et landing pages rapides, bien référencés et faits sur mesure. Devis gratuit.",
+      "Création de site internet à Tours dès 490 € : sites vitrines, e-commerce et landing pages rapides, bien référencés et faits sur mesure. Devis gratuit.",
     keywords: [
       "création site internet Tours",
       "agence web Tours",
@@ -102,6 +109,7 @@ export const services: Service[] = [
       "Le studio est installé à Fondettes, aux portes de Tours. Antoine vient rencontrer chez elles les entreprises de Tours, Joué-lès-Tours, Saint-Cyr-sur-Loire, Saint-Avertin, Chambray-lès-Tours, Saint-Pierre-des-Corps, La Riche, Amboise et du reste de l’Indre-et-Loire, comme partout dans le Centre-Val de Loire et la Sarthe. Ailleurs en France, le travail se fait par téléphone et en visio.",
     areaServed: ["Tours", "Joué-lès-Tours", "Saint-Cyr-sur-Loire", "Saint-Avertin", "Chambray-lès-Tours", "Saint-Pierre-des-Corps", "La Riche", "Fondettes", "Amboise", "Indre-et-Loire", "Centre-Val de Loire"],
     links: [
+      { href: "/refonte-site-internet-tours/", label: "Refonte de site internet à Tours" },
       { href: "/agence-web-joue-les-tours/", label: "Agence web à Joué-lès-Tours" },
       { href: "/agence-web-saint-cyr-sur-loire/", label: "Agence web à Saint-Cyr-sur-Loire" },
       { href: "/agence-web-saint-avertin/", label: "Agence web à Saint-Avertin" },
@@ -112,7 +120,7 @@ export const services: Service[] = [
       { q: "Pouvez-vous aussi créer mon logo et mon identité visuelle ?", a: "Oui. Le logo, les couleurs, les typographies et la charte graphique peuvent être créés ou modernisés avant le site, par le même interlocuteur. Vous recevez aussi les fichiers prêts à imprimer ; l’impression n’est pas assurée." },
       {
         q: "Combien coûte la création d’un site internet ?",
-        a: "Le prix dépend du nombre de pages, des fonctionnalités et du niveau de design. Après un premier échange, vous recevez un devis détaillé et gratuit. Le formulaire de contact propose des fourchettes de budget pour orienter la discussion.",
+        a: PRIX_SITE,
       },
       {
         q: "Mon site sera-t-il bien référencé sur Google à Tours ?",
@@ -843,5 +851,145 @@ export const services: Service[] = [
     ],
   },
 ];
+
+type City = {
+  key: string;
+  /** « Orléans », « Le Mans »… */
+  name: string;
+  /** « à Orléans », « au Mans » */
+  at: string;
+  /** « d’Orléans », « du Mans » */
+  of: string;
+  /** « dans le Loiret (45) » */
+  deptIn: string;
+  /** « du Loiret » */
+  deptOf: string;
+  /** « Loiret » */
+  deptName: string;
+  num: string;
+  region: string;
+  communes: string[];
+  links: { href: string; label: string }[];
+  /** Phrase propre à la ville pour l'introduction */
+  context: string;
+};
+
+const cities: City[] = [
+  {
+    key: "orleans",
+    name: "Orléans",
+    at: "à Orléans",
+    of: "d’Orléans",
+    deptIn: "dans le Loiret (45)",
+    deptOf: "du Loiret",
+    deptName: "Loiret",
+    num: "45",
+    region: "Centre-Val de Loire",
+    communes: ["Olivet", "Saint-Jean-de-Braye", "Fleury-les-Aubrais", "Saran", "Saint-Jean-de-la-Ruelle", "La Chapelle-Saint-Mesmin"],
+    links: [
+      { href: "/agence-web-orleans/", label: "Agence web à Orléans" },
+      { href: "/agence-web-olivet/", label: "Agence web à Olivet" },
+      { href: "/agence-ia-orleans/", label: "Agence IA à Orléans" },
+    ],
+    context: "Commerces du centre-ville, artisans de la métropole ou PME du Loiret",
+  },
+  {
+    key: "le-mans",
+    name: "Le Mans",
+    at: "au Mans",
+    of: "du Mans",
+    deptIn: "dans la Sarthe (72)",
+    deptOf: "de la Sarthe",
+    deptName: "Sarthe",
+    num: "72",
+    region: "Pays de la Loire",
+    communes: ["Allonnes", "Coulaines", "Arnage", "Changé", "Mulsanne", "Ruaudin", "Yvré-l’Évêque", "Sargé-lès-le-Mans"],
+    links: [
+      { href: "/agence-web-le-mans/", label: "Agence web au Mans" },
+      { href: "/agence-web-allonnes/", label: "Agence web à Allonnes" },
+      { href: "/agence-ia-le-mans/", label: "Agence IA au Mans" },
+    ],
+    context: "Commerces, artisans et PME du Mans et de la Sarthe",
+  },
+  {
+    key: "blois",
+    name: "Blois",
+    at: "à Blois",
+    of: "de Blois",
+    deptIn: "dans le Loir-et-Cher (41)",
+    deptOf: "du Loir-et-Cher",
+    deptName: "Loir-et-Cher",
+    num: "41",
+    region: "Centre-Val de Loire",
+    communes: ["Vineuil", "La Chaussée-Saint-Victor", "Saint-Gervais-la-Forêt", "Villebarou", "Mer"],
+    links: [
+      { href: "/agence-web-blois/", label: "Agence web à Blois" },
+      { href: "/agence-web-vineuil/", label: "Agence web à Vineuil" },
+      { href: "/agence-communication-blois/", label: "Agence de communication à Blois" },
+    ],
+    context: "Commerces, artisans, hébergements touristiques et PME de Blois et du Loir-et-Cher",
+  },
+];
+
+const localText = (c: City) =>
+  `FDA Studio est installé à Fondettes, près de Tours, et Antoine se déplace ${c.at} pour rencontrer chez elles les entreprises ${c.of}, ${c.communes.slice(0, 4).join(", ")} et du reste ${c.deptOf}. Le suivi se fait ensuite par téléphone, en visio ou sur place, selon ce qui vous arrange. Le studio travaille aussi à Tours, Orléans, Le Mans et Blois.`;
+
+const cityPages = (c: City): Service[] => {
+  const base = (slug: string) => tours.find((t) => t.slug === slug)!;
+  const creation = base("creation-site-internet-tours");
+  const refonte = base("refonte-site-internet-tours");
+  const area = [c.name, ...c.communes, c.deptName, c.region];
+  return [
+    {
+      ...creation,
+      slug: `creation-site-internet-${c.key}`,
+      city: c.name,
+      title: `Création de site internet ${c.at} dès 490 € | FDA Studio`,
+      description: `Création de site internet ${c.at} dès 490 € : site vitrine, e-commerce ou landing page sur mesure, rapide et bien référencé. Déplacement ${c.deptIn.replace(/ \(.*/, "")}. Devis gratuit.`,
+      keywords: [`création site internet ${c.name}`, `agence web ${c.name}`, `site web ${c.name}`, `site vitrine ${c.name}`, `création site web ${c.deptName}`, `maintenance site internet ${c.name}`],
+      h1: ["Création de site internet", `${c.at}, dès 490 €`],
+      headings: {
+        offers: `Les sites web que nous créons ${c.at}.`,
+        forWhom: `Pour les entreprises ${c.of} et du ${c.num}.`,
+        steps: `Votre site web ${c.at}, étape par étape.`,
+        included: "Ce que comprend chaque site.",
+        local: `Création de site internet ${c.at}, ${c.deptIn} et partout en France.`,
+        faq: `Questions fréquentes sur la création de site ${c.at}.`,
+      },
+      intro: `${c.context} : FDA Studio conçoit des sites internet sur mesure, rapides sur téléphone et pensés pour être trouvés sur Google ${c.at}. À partir de 490 €, avec un devis gratuit et détaillé.`,
+      local: localText(c),
+      areaServed: area,
+      links: [...c.links, { href: `/refonte-site-internet-${c.key}/`, label: `Refonte de site ${c.at}` }],
+      faq: [
+        { q: `Combien coûte la création d’un site internet ${c.at} ?`, a: PRIX_SITE },
+        { q: `Vous déplacez-vous ${c.at} ?`, a: `Oui. Antoine vient vous rencontrer ${c.at} et ${c.deptIn.replace(/^dans /, "dans tout ").replace(/ \(.*/, "")} pour le premier échange et les étapes importantes. Le reste du suivi peut se faire par téléphone ou en visio.` },
+        { q: `Mon site sera-t-il bien référencé ${c.at} ?`, a: `Le référencement local est pris en compte dès la conception : pages rapides, contenus ciblés sur votre métier et sur ${c.name}, données structurées, fiche Google Business Profile reliée au site. Personne ne peut garantir une position, mais toutes les bases sont posées.` },
+        ...creation.faq
+          .filter((f) => !/Combien coûte|bien référencé|en dehors de Tours/.test(f.q))
+          .map((f) => ({ q: f.q.replace("à Tours", c.at), a: f.a.replace("à Tours", c.at) })),
+      ],
+    },
+    {
+      ...refonte,
+      slug: `refonte-site-internet-${c.key}`,
+      city: c.name,
+      title: `Refonte de site internet ${c.at} | FDA Studio`,
+      description: `Refonte de site internet ${c.at} : nouveau design, pages plus rapides et contenus repensés, sans perdre le référencement acquis sur Google. Devis gratuit.`,
+      keywords: [`refonte site internet ${c.name}`, `refonte site web ${c.name}`, `refonte site ${c.deptName}`, `agence web ${c.name}`, "refonte site sans perdre référencement"],
+      h1: ["Refonte de site internet", `${c.at}, sans perdre votre référencement`],
+      headings: {
+        ...refonte.headings,
+        steps: `Une refonte ${c.at}, étape par étape.`,
+        local: `Refonte de site internet ${c.at}, ${c.deptIn} et partout en France.`,
+      },
+      intro: `Votre site a vieilli, s’affiche mal sur téléphone ou n’apporte plus de demandes ? FDA Studio le refait sur mesure pour les entreprises ${c.of} et ${c.deptOf}, en gardant ce qui fonctionne déjà : les adresses de vos pages, vos contenus utiles et votre place sur Google.`,
+      local: localText(c),
+      areaServed: area,
+      links: [...c.links, { href: `/creation-site-internet-${c.key}/`, label: `Création de site ${c.at}` }],
+    },
+  ];
+};
+
+export const services: Service[] = [...tours, ...cities.flatMap(cityPages)];
 
 export const serviceBySlug = (slug: string) => services.find((s) => s.slug === slug);

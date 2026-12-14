@@ -48,6 +48,8 @@ export const localPages: Service[] = [
     serviceType: "Agence web et intelligence artificielle",
     areaServed: ["Orléans", "Olivet", "Saint-Jean-de-Braye", "Fleury-les-Aubrais", "Saran", "Saint-Jean-de-la-Ruelle", "La Chapelle-Saint-Mesmin", "Loiret", "Centre-Val de Loire"],
     links: [
+      { href: "/creation-site-internet-orleans/", label: "Création de site internet à Orléans" },
+      { href: "/refonte-site-internet-orleans/", label: "Refonte de site internet à Orléans" },
       { href: "/agence-web-olivet/", label: "Agence web à Olivet" },
       { href: "/agence-communication-orleans/", label: "Agence de communication" },
     ],
@@ -105,6 +107,8 @@ export const localPages: Service[] = [
     serviceType: "Agence web et intelligence artificielle",
     areaServed: ["Le Mans", "Allonnes", "Coulaines", "Arnage", "Changé", "Sargé-lès-le-Mans", "Sarthe", "Pays de la Loire"],
     links: [
+      { href: "/creation-site-internet-le-mans/", label: "Création de site internet au Mans" },
+      { href: "/refonte-site-internet-le-mans/", label: "Refonte de site internet au Mans" },
       { href: "/agence-web-allonnes/", label: "Allonnes" },
       { href: "/agence-web-coulaines/", label: "Coulaines" },
       { href: "/agence-web-change/", label: "Changé" },
@@ -169,6 +173,8 @@ export const localPages: Service[] = [
     serviceType: "Agence web, graphisme et intelligence artificielle",
     areaServed: ["Blois", "Vineuil", "La Chaussée-Saint-Victor", "Saint-Gervais-la-Forêt", "Loir-et-Cher", "Centre-Val de Loire"],
     links: [
+      { href: "/creation-site-internet-blois/", label: "Création de site internet à Blois" },
+      { href: "/refonte-site-internet-blois/", label: "Refonte de site internet à Blois" },
       { href: "/agence-web-vineuil/", label: "Vineuil" },
       { href: "/agence-web-la-chaussee-saint-victor/", label: "La Chaussée-Saint-Victor" },
       { href: "/agence-web-saint-gervais-la-foret/", label: "Saint-Gervais-la-Forêt" },

@@ -51,7 +51,7 @@ export default async function ServicePage({ params }: Props) {
   if (!s) notFound();
   const url = `${site.url}/${s.slug}/`;
   const visual = visualFor(s.slug);
-  const others = services.filter((o) => o.slug !== s.slug);
+  const others = services.filter((o) => o.slug !== s.slug && !o.city);
   // Maillage interne : les articles du même service, les plus récents d'abord. Une page locale
   // reprend les articles du service qui lui correspond ; une page de ville, les plus récents.
   const relatedService = services.some((o) => o.slug === s.slug)
