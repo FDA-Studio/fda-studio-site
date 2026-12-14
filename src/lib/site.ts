@@ -65,7 +65,7 @@ export const site = {
   group: { name: "Groupe FDA" },
   tagline: "We build what's next.",
   description:
-    "Agence web et IA près de Tours : sites internet, identité visuelle et logos, intelligence artificielle, applications et jeux vidéo, partout en France.",
+    "Agence web et agence digitale à Tours (37) : sites internet, identité visuelle, logos, IA, applications et jeux vidéo. Aussi à Orléans, Le Mans et Blois.",
   /**
    * Point d'envoi du formulaire de contact : les demandes arrivent dans l'outil interne FDA Studio
    * (app.fdastudio.fr, dépôt fda-studio-internal), qui n'accepte que l'origine fdastudio.fr.
