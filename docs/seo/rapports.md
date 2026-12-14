@@ -2,6 +2,112 @@
 
 Le plus récent en haut.
 
+## Rapport du lundi 14 décembre 2026
+
+Source : Google Search Console via Windsor.ai (propriété https://fdastudio.fr/ uniquement : les propriétés fdaholding.fr et doorknight.games, aussi remontées par Windsor, sont exclues). Fenêtre A = 05–11/12 ; B = 28/11–04/12 ; C (suivi long, 28 j) = 14/11–11/12. Légende : **[mesuré]** = lu dans un outil ce jour ; **[estimé]** = calcul ou jugement. Les lignes « requête × page » se recoupent : leurs sommes ne sont pas égales aux totaux. Les sommes par ville sont additionnées à la main sur ces lignes (±quelques unités).
+
+### Ça avance ?
+
+**Oui : nettement plus de visibilité et les premiers clics hors marque, mais pas encore de bonne position sur les recherches visées.** Impressions 269 → 716 (+166 %) ; clics 11 → 14 [mesuré]. Hors marque : ≈152 → ≈554 impressions en lignes requête × page [estimé]. Tours, Orléans et Le Mans progressent tous les trois en impressions, mais aucune recherche suivie n'est au-dessus de la position 13. Les 2 seuls clics hors marque lisibles viennent de « agence web fondettes ».
+
+### 1) Recherches suivies (fenêtre C, 28 j) [mesuré]
+
+Évolution = comparaison avec le bloc du rapport du 07/12 (sa fenêtre C allait du 07/11 au 04/12 ; la nouvelle commence une semaine plus tard).
+
+**Tours**
+
+| Recherche | Impressions | Clics | Position | Évolution |
+| --- | --- | --- | --- | --- |
+| agence web tours | 5 | 0 | 36 (accueil /) | en hausse (2 impr., position 41) |
+| agence communication tours | pas encore dans les résultats de Google | – | – | stable (absente) |
+| création site internet tours (et « creation site internet tours ») | 8 | 0 | 77 (/ressources/etapes-creation-site-internet-entreprise-tours/) | nouvelle (jusqu'ici seule une variante « joué-lès-tours ») |
+| creation site tours | 6 | 0 | 74 (/creation-site-internet-tours/), 87 sur l'article | en hausse (1 impr.) |
+| logo tours / identité visuelle tours | 2 (« création logo tours ») | 0 | 96 (/agence-communication-tours/) | nouvelle |
+| agence ia tours | 1 | 0 | 50 (/agence-ia-tours/) | stable (2 impr. avant : les premiers jours ont quitté la fenêtre) |
+
+**Orléans**
+
+| Recherche | Impressions | Clics | Position | Évolution |
+| --- | --- | --- | --- | --- |
+| agence web orleans | pas encore dans les résultats de Google | – | – | stable (absente) |
+| création site internet / creation site orleans | pas encore dans les résultats de Google | – | – | stable (absente) |
+| agence communication orleans | pas encore dans les résultats de Google (variante « agence communication print orléans » : 4 impr., position 70) | – | – | stable (absente) |
+| logo orleans | 1 (« création de logo orléans ») | 0 | 28 (/agence-communication-orleans/) | nouvelle |
+| agence ia orleans | pas encore dans les résultats de Google | – | – | stable (absente) |
+
+**Le Mans**
+
+| Recherche | Impressions | Clics | Position | Évolution |
+| --- | --- | --- | --- | --- |
+| agence web le mans | pas encore dans les résultats de Google | – | – | stable (absente) |
+| création site internet / creation site le mans | pas encore dans les résultats de Google | – | – | stable (absente) |
+| agence communication le mans | pas encore dans les résultats de Google (variantes : « agence graphisme le mans » 4 impr., position 59 ; « agence de publicité le mans » 3 impr., position 78) | – | – | stable (absente) |
+| logo le mans | 2 (« agence création logo le mans », « création logo le mans ») | 0 | meilleure 13, l'autre 90 (/agence-communication-le-mans/) | nouvelle |
+| agence ia le mans | pas encore dans les résultats de Google | – | – | stable (absente) |
+
+Les pages « agence de communication » des 4 villes (indexées le 5/12) sont les premières à faire apparaître Orléans et Le Mans (logo, graphisme, packaging).
+
+### 2) Évolution A vs B [mesuré : totaux Search Console par jour]
+
+| Indicateur | B (28/11–04/12) | A (05–11/12) | Évolution |
+| --- | --- | --- | --- |
+| Clics | 11 | 14 | +3 (+27 %) [estimé] |
+| Impressions | 269 | 716 | +447 (+166 %) [estimé] |
+| CTR [estimé : clics ÷ impressions] | 4,1 % | 2,0 % | −2,1 pt (beaucoup d'impressions nouvelles sans clic) |
+| Position moyenne [estimé : moyenne des jours pondérée par les impressions] | 51,8 | 52,9 | stable, basse : la marque en position 1–6 est diluée par des recherches hors marque en positions 80–100 |
+
+Volumes encore faibles : un signal, pas une tendance.
+
+Ville × hors marque (lignes requête × page ; marque = requête contenant « fda ») [estimé : sommes à la main sur des lignes mesurées] :
+
+| Ville | Impressions B → A | Clics A | Requêtes ≤ 3 | Requêtes ≤ 10 |
+| --- | --- | --- | --- | --- |
+| Tours | 8 → ≈55 | 0 | 0 | 0 |
+| Orléans | 4 → ≈39 | 0 | 0 | 0 |
+| Le Mans | 2 → ≈27 | 0 | 0 | 1 (« visuels 3d pour agences immobilières le mans », position 8, 5 impr.) |
+| Sans ville | 138 → ≈433 | 2 | 5 | 7 |
+
+Clics : 14 au total, dont 8 lisibles (6 sur « fda studio », 2 sur « agence web fondettes », position 2 sur l'accueil et 5,8 sur /agence-web-fondettes/) ; Google masque les 6 autres (requêtes rares). Les requêtes sans ville en top 3 : « agence refonte identité » (3), « agence web ia » (3), « agence web fondettes » (2), « studio de développement » (2), « visuels 3d réalistes sarthe » (2), toutes à 1–4 impressions.
+
+Pages locales, impressions en A [mesuré] : /agence-web-orleans/ oui (≈8, hors marque : « agence ux design orléans », « agence application mobile orléans ») ; /agence-web-le-mans/ oui (5, dont « agence web allonnes » 4) ; /agence-ia-orleans/ non (0, aussi 0 sur C) ; /agence-ia-le-mans/ non (0, aussi 0 sur C).
+
+Indexation : **non mesuré** par Windsor (champ obsolète). Contrôle manuel Antoine/agent du 10/12 [journal du Bureau] : les 61 pages du plan du site sont « sur Google » à l'inspection ; le rapport « Pages » de la Search Console reste figé au 04/12 (49 indexées, 8 non indexées), nouvelle validation lancée le 08/12.
+
+### 3) Actions de la semaine
+
+Sur le site [mesuré : git sur main, 08–11/12 ; IndexNow : les 3 derniers passages sur main sont réussis, dernier le 11/12 à 08:44 UTC] :
+- Articles : « Aides au numérique pour les TPE d'Indre-et-Loire et du Centre-Val de Loire en 2026 » (08/12, #148) ; « Référencement local : les bases pour être trouvé sur Google près de chez vous » (11/12, #150).
+- SEO technique : fichier de clé IndexNow pour soumettre les pages à Bing via OpenSEO (10/12, #149).
+- Rapport du 07/12 fusionné (#147).
+
+Hors site [mesuré : mises à jour du Bureau du 07 au 10/12, non remesurées en ligne ce jour] :
+- Indexation : contrôle des 61 pages (toutes sur Google), validation Search Console lancée le 08/12 ; robots.txt ouvert aux robots d'IA et llms.txt en ligne (10/12).
+- Positions : contrôle du 10/12, fdastudio.fr absent du top 30 sur « agence web Tours » et du top 20 sur « agence IA Tours » ; visible indirectement via La Fabrique du Net (8e du classement « Agence web à Tours ») et Sortlist (12e sur « intelligence artificielle Indre-et-Loire »). Pack local occupé par Tribu and Co, Creatis'web, Webuz.
+- Avis Google, annuaires, liens : pas de nouveau chiffre d'avis cette semaine (dernier état : rapport du 07/12, non remesuré) ; visio CCI Touraine prévue le 11/12 à 10 h 30 : résultat non connu à la date de ce rapport ; crédits OpenSEO épuisés.
+
+### 4) Problèmes détectés
+
+- Aucune recherche suivie d'Orléans ou du Mans au-dessus de la position 13 ; les 2 villes n'ont que des variantes (logo, graphisme, UX) [mesuré].
+- Les recherches « agence web / création de site / agence IA » d'Orléans et du Mans restent absentes ; /agence-ia-orleans/ et /agence-ia-le-mans/ n'ont aucune impression en 28 jours [mesuré].
+- CTR en baisse (4,1 % → 2,0 %) : l'essentiel des nouvelles impressions vient des pages « prix » en positions 80–100 [mesuré].
+- fdastudio.fr absent du top 30 sur « agence web Tours » (contrôle du 10/12) : la position 36 de la Search Console est une moyenne sur 5 impressions, pas un classement stable [mesuré].
+- Rapport « Pages » de la Search Console en retard (figé au 04/12) ; Bing n'indexe presque rien (dernier chiffre : 2 pages au 03/12, non remesuré).
+
+### 5) Opportunités
+
+- Requêtes hors marque proches du top 10 en A [mesuré] : « visuels 3d pour agences immobilières le mans » (position 8, 5 impr., /site-agence-immobiliere-tours/, page à Tours qui répond à une requête du Mans) ; « base de connaissance ia entreprise » (12,6, 9 impr.) et « base de connaissances interne sur mesure » (14,3, 7 impr.) sur /ressources/base-de-connaissances-ia-entreprise/ ; « agence création logo le mans » (13, 1 impr.) ; « studio graphique loiret » (12). Sur C : « agent vocal ia pme » (20,75), « crm tours » (20). Volumes très faibles.
+- Pages avec impressions et 0 clic en A [estimé : sommes de lignes] : /ressources/prix-site-vitrine/ (≈115), /ressources/prix-site-e-commerce/ (≈55), /ressources/base-de-connaissances-ia-entreprise/ (≈42), /agence-web-olivet/ (≈60), /agence-communication-blois/ (≈33), /agence-web-allonnes/ (≈31). Un meilleur titre ne changerait rien aux pages « prix » en positions 80–100 ; la page « base de connaissances » (position 12–14) est la seule à pouvoir passer en page 1 avec un coup de pouce (liens internes, FAQ).
+
+### 6) Trois priorités pour la semaine
+
+1. **Orléans et Le Mans (aucune recherche « agence web / création de site » visible)** : poser les premiers liens de sites locaux vers /agence-web-orleans/ et /agence-web-le-mans/ (validation Boosterlink du Mans, suite du rendez-vous CCI Touraine du 11/12 : action Antoine), et renforcer les liens internes vers /agence-ia-orleans/ et /agence-ia-le-mans/ (0 impression).
+2. **Avis Google** : obtenir 3 à 5 avis de vrais clients via le lien du pied de page, et un avis sur La Fabrique du Net où FDA Studio est déjà 8e (action Antoine).
+3. **Capitaliser sur les logos et la communication** : les recherches « logo » de Tours, Orléans et Le Mans sont les premières à apparaître ; vérifier les titres et FAQ des 3 pages « agence de communication » (ajustement à confier à l'agent SEO, hors de ce rapport).
+
+### 7) Résultats commerciaux
+
+Non mesuré : la mesure des visites et des demandes de devis n'est pas branchée. Seul indicateur indirect : 14 clics Google en A, dont 8 lisibles (6 sur la marque, 2 sur « agence web fondettes »).
+
 ## Rapport du lundi 7 décembre 2026
 
 Source : Google Search Console via Windsor.ai (propriété https://fdastudio.fr/). Fenêtre A = 28/11–04/12 ; B = 21–27/11 ; C (suivi long) = 07/11–04/12 (données depuis le 9/11). Légende : **[mesuré]** = lu dans un outil ce jour ; **[estimé]** = calcul ou jugement. Les lignes « requête × page » se recoupent (« fda studio » s'affiche sur plusieurs pages) : leurs sommes ne sont pas égales aux totaux.
