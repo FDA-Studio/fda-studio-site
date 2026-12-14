@@ -32,19 +32,30 @@ export type Service = {
   links?: { href: string; label: string }[];
   /** Villes et territoires desservis, pour les données structurées (Tours et sa région par défaut) */
   areaServed?: string[];
+  /** Déclinaison d'un service pour une autre ville (Orléans, Le Mans, Blois) : absente de la liste « Nos autres services » */
+  city?: string;
 };
 
-export const services: Service[] = [
+/** Prix d'appel décidé par Antoine (14 déc. 2026). */
+export const PRIX_SITE_MIN = "490 €";
+const PRIX_SITE =
+  "La création d’un site internet commence à partir de 490 €. Le prix final dépend du nombre de pages, des fonctionnalités et du niveau de design : après un premier échange, vous recevez un devis détaillé et gratuit.";
+
+const tours: Service[] = [
   {
     slug: "creation-site-internet-tours",
     name: "Création de site internet",
-    title: "Création de site internet à Tours — Agence web FDA Studio",
+    title: "Création de site internet à Tours (37) dès 490 € | FDA Studio",
     description:
-      "Création de sites internet à Tours et en Touraine : sites vitrines, e-commerce et landing pages rapides, bien référencés et faits sur mesure. Devis gratuit.",
+      "Création de site internet à Tours dès 490 € : sites vitrines, e-commerce et landing pages rapides, bien référencés et faits sur mesure. Devis gratuit.",
     keywords: [
       "création site internet Tours",
       "agence web Tours",
+      "site web Tours",
       "création site web Indre-et-Loire",
+      "développeur web Tours",
+      "webdesigner Tours",
+      "maintenance site internet Tours",
       "site vitrine Tours",
       "site e-commerce Tours",
       "refonte site internet",
@@ -52,12 +63,12 @@ export const services: Service[] = [
     ],
     h1: ["Création de site internet", "à Tours et partout en France"],
     headings: {
-      offers: "Les sites internet que nous créons.",
-      forWhom: "À qui s’adressent nos sites.",
-      steps: "Comment nous créons votre site.",
+      offers: "Les sites web que nous créons à Tours.",
+      forWhom: "Pour les entreprises de Tours et du 37.",
+      steps: "Votre site web à Tours, étape par étape.",
       included: "Ce que comprend chaque site.",
-      local: "Création de site internet à Tours, en Touraine et partout en France.",
-      faq: "Questions fréquentes sur la création de site.",
+      local: "Création de site internet à Tours, en Indre-et-Loire (37) et partout en France.",
+      faq: "Questions fréquentes sur la création de site à Tours.",
     },
     intro:
       "FDA Studio conçoit et développe des sites internet sur mesure pour les entreprises de Tours, de Touraine et de toute la France : rapides, faciles à trouver sur Google et pensés pour transformer les visites en demandes de contact.",
@@ -67,6 +78,7 @@ export const services: Service[] = [
       { title: "Site e-commerce", text: "Vendre en ligne avec un catalogue, un paiement sécurisé et une gestion des commandes simple." },
       { title: "Landing page", text: "Une page unique centrée sur une offre, pour vos campagnes Google Ads ou réseaux sociaux." },
       { title: "Refonte de site", text: "Moderniser un site existant sans perdre son référencement : redirections, contenus et structure conservés." },
+      { title: "Maintenance et évolutions", text: "Mises à jour, nouvelles pages, corrections et vérifications de sécurité après la mise en ligne, pour un site qui reste à jour." },
       { title: "Référencement naturel", text: "Structure, balises, données structurées, vitesse et contenus travaillés pour Google dès la conception." },
       { title: "Expériences interactives", text: "Animations, 3D et son pour les marques qui veulent marquer les esprits, comme ce site." },
       { title: "Logo et identité visuelle", text: "Votre logo, vos couleurs et vos typographies créés ou modernisés en même temps que le site, pour une image cohérente partout." },
@@ -97,6 +109,7 @@ export const services: Service[] = [
       "Le studio est installé à Fondettes, aux portes de Tours. Antoine vient rencontrer chez elles les entreprises de Tours, Joué-lès-Tours, Saint-Cyr-sur-Loire, Saint-Avertin, Chambray-lès-Tours, Saint-Pierre-des-Corps, La Riche, Amboise et du reste de l’Indre-et-Loire, comme partout dans le Centre-Val de Loire et la Sarthe. Ailleurs en France, le travail se fait par téléphone et en visio.",
     areaServed: ["Tours", "Joué-lès-Tours", "Saint-Cyr-sur-Loire", "Saint-Avertin", "Chambray-lès-Tours", "Saint-Pierre-des-Corps", "La Riche", "Fondettes", "Amboise", "Indre-et-Loire", "Centre-Val de Loire"],
     links: [
+      { href: "/refonte-site-internet-tours/", label: "Refonte de site internet à Tours" },
       { href: "/agence-web-joue-les-tours/", label: "Agence web à Joué-lès-Tours" },
       { href: "/agence-web-saint-cyr-sur-loire/", label: "Agence web à Saint-Cyr-sur-Loire" },
       { href: "/agence-web-saint-avertin/", label: "Agence web à Saint-Avertin" },
@@ -107,7 +120,7 @@ export const services: Service[] = [
       { q: "Pouvez-vous aussi créer mon logo et mon identité visuelle ?", a: "Oui. Le logo, les couleurs, les typographies et la charte graphique peuvent être créés ou modernisés avant le site, par le même interlocuteur. Vous recevez aussi les fichiers prêts à imprimer ; l’impression n’est pas assurée." },
       {
         q: "Combien coûte la création d’un site internet ?",
-        a: "Le prix dépend du nombre de pages, des fonctionnalités et du niveau de design. Après un premier échange, vous recevez un devis détaillé et gratuit. Le formulaire de contact propose des fourchettes de budget pour orienter la discussion.",
+        a: PRIX_SITE,
       },
       {
         q: "Mon site sera-t-il bien référencé sur Google à Tours ?",
@@ -126,6 +139,10 @@ export const services: Service[] = [
         a: "Oui, nous réalisons des refontes complètes ou partielles, en préservant les adresses des pages et le référencement déjà acquis.",
       },
       {
+        q: "Assurez-vous la maintenance de site internet à Tours ?",
+        a: "Oui. Après la mise en ligne, nous pouvons nous charger des mises à jour, des nouvelles pages et des corrections, et vérifier régulièrement la sécurité du site. Le suivi est défini avec vous dans le devis.",
+      },
+      {
         q: "Combien de temps faut-il pour créer un site ?",
         a: "Cela dépend du nombre de pages, des contenus à produire et des fonctions attendues. Un site vitrine se compte généralement en semaines, une boutique en ligne demande davantage. Le planning est fixé dans le devis, et les contenus fournis à temps sont souvent ce qui fait gagner le plus de temps.",
       },
@@ -137,6 +154,77 @@ export const services: Service[] = [
         q: "Pourrai-je modifier les contenus moi-même ?",
         a: "Si vous le souhaitez, oui : nous pouvons prévoir un espace d’édition simple pour vos textes, vos photos ou vos actualités. Pour les sites qui évoluent peu, nous pouvons aussi nous charger des mises à jour.",
       },
+    ],
+  },
+  {
+    slug: "refonte-site-internet-tours",
+    name: "Refonte de site internet",
+    title: "Refonte de site internet à Tours (37) | FDA Studio",
+    description:
+      "Refonte de site internet à Tours : nouveau design, pages plus rapides et contenus repensés, sans perdre le référencement déjà acquis sur Google. Devis gratuit.",
+    keywords: [
+      "refonte site internet Tours",
+      "refonte site web Tours",
+      "refonte site Indre-et-Loire",
+      "moderniser site internet",
+      "refonte site sans perdre référencement",
+      "agence web Tours",
+    ],
+    h1: ["Refonte de site internet", "à Tours, sans perdre votre référencement"],
+    headings: {
+      offers: "Ce que change la refonte.",
+      forWhom: "Quand faut-il refaire son site internet ?",
+      steps: "Une refonte à Tours, étape par étape.",
+      included: "Ce que comprend chaque refonte.",
+      local: "Refonte de site internet à Tours, en Indre-et-Loire (37) et partout en France.",
+      faq: "Questions fréquentes sur la refonte de site internet.",
+    },
+    intro:
+      "Votre site a vieilli, s’affiche mal sur téléphone ou n’apporte plus de demandes ? FDA Studio le refait sur mesure pour les entreprises de Tours et de Touraine, en gardant ce qui fonctionne déjà : les adresses de vos pages, vos contenus utiles et votre place sur Google.",
+    serviceType: "Refonte de site internet",
+    offers: [
+      { title: "Nouveau design", text: "Une interface moderne, à l’image de votre entreprise aujourd’hui, pensée d’abord pour le téléphone." },
+      { title: "Pages plus rapides", text: "Images optimisées, code léger et chargement vérifié : un site rapide plaît aux visiteurs comme à Google." },
+      { title: "Référencement préservé", text: "Les anciennes adresses sont redirigées vers les nouvelles pages, pour garder le référencement acquis." },
+      { title: "Contenus repensés", text: "Vos textes réorganisés autour de ce que cherchent vos clients, avec des pages claires par service et par ville." },
+      { title: "Formulaires qui fonctionnent", text: "Des demandes de contact ou de devis protégées contre le spam, qui arrivent directement dans votre boîte." },
+      { title: "Logo et identité modernisés", text: "Si votre image a aussi vieilli, le logo et les couleurs peuvent être revus en même temps que le site." },
+    ],
+    steps: [
+      { title: "État des lieux", text: "Nous regardons votre site actuel : pages visitées, adresses à conserver, ce qui fonctionne et ce qui freine." },
+      { title: "Plan des pages", text: "Vous validez la nouvelle structure et la correspondance entre anciennes et nouvelles pages." },
+      { title: "Maquettes", text: "Le nouveau design est validé avec vous avant la moindre ligne de code." },
+      { title: "Développement", text: "Le site est reconstruit, testé sur mobile, tablette et ordinateur, puis les redirections sont préparées." },
+      { title: "Bascule et suivi", text: "Mise en ligne, redirections vérifiées et suivi dans Google Search Console les semaines suivantes." },
+    ],
+    forWhom: [
+      { title: "Un site difficile à lire sur téléphone", text: "La majorité des visites se font sur mobile : un site qui s’y affiche mal perd des clients avant même qu’ils ne lisent." },
+      { title: "Un site lent ou daté", text: "Un chargement long ou un design d’une autre époque donnent une mauvaise image de l’entreprise." },
+      { title: "Un site que vous ne pouvez plus modifier", text: "Ancien prestataire injoignable, outil abandonné ou accès perdus : nous reprenons la main proprement." },
+      { title: "Un site qui n’apporte plus de demandes", text: "Les visiteurs arrivent mais ne contactent pas : structure, textes et appels à l’action sont à revoir." },
+    ],
+    included: [
+      "Un état des lieux du site actuel et la liste des adresses à conserver",
+      "Un design sur mesure, sans thème acheté ni modèle recyclé",
+      "Les redirections des anciennes pages vers les nouvelles",
+      "Les bases du référencement : balises, données structurées, plan du site",
+      "Un affichage testé sur mobile, tablette et ordinateur",
+      "Le suivi dans Google Search Console après la mise en ligne",
+    ],
+    local:
+      "Le studio est installé à Fondettes, aux portes de Tours. Antoine vient rencontrer chez elles les entreprises de Tours, Joué-lès-Tours, Saint-Cyr-sur-Loire, Saint-Avertin, Chambray-lès-Tours et du reste de l’Indre-et-Loire, comme à Orléans, au Mans et à Blois. Ailleurs en France, le travail se fait par téléphone et en visio.",
+    areaServed: ["Tours", "Joué-lès-Tours", "Saint-Cyr-sur-Loire", "Saint-Avertin", "Chambray-lès-Tours", "Fondettes", "Indre-et-Loire", "Centre-Val de Loire"],
+    links: [
+      { href: "/creation-site-internet-tours/", label: "Création de site internet à Tours" },
+      { href: "/referencement-naturel-tours/", label: "Agence SEO à Tours" },
+      { href: "/securite-site-internet-tours/", label: "Sécurité de site internet à Tours" },
+    ],
+    faq: [
+      { q: "Vais-je perdre mon référencement en refaisant mon site ?", a: "Pas si la refonte est bien préparée. Les adresses des pages qui comptent sont conservées ou redirigées vers les nouvelles, et le suivi dans Google Search Console permet de corriger vite ce qui doit l’être. Aucune agence sérieuse ne peut garantir une position." },
+      { q: "Combien coûte la refonte d’un site internet ?", a: "Le prix dépend du nombre de pages, des contenus à reprendre et des fonctionnalités. Après l’état des lieux, vous recevez un devis détaillé et gratuit." },
+      { q: "Pouvez-vous reprendre un site fait par un autre prestataire ?", a: "Oui. Il faut seulement récupérer les accès au nom de domaine et à l’hébergement ; nous vous aidons à les retrouver si besoin." },
+      { q: "Mon site restera-t-il en ligne pendant la refonte ?", a: "Oui. Le nouveau site est construit à part, puis remplace l’ancien le jour de la bascule." },
+      { q: "Pouvez-vous refaire mon logo en même temps ?", a: "Oui. Le logo, les couleurs et la charte graphique peuvent être modernisés avant le site, par le même interlocuteur." },
     ],
   },
   {
@@ -631,6 +719,7 @@ export const services: Service[] = [
       "Agence SEO à Tours : audit, corrections techniques, contenus, fiche Google Business et visibilité dans les réponses des IA. Sans promesse de position.",
     keywords: [
       "agence SEO Tours",
+      "agence web SEO Tours",
       "référencement naturel Tours",
       "agence SEO Orléans",
       "agence SEO Le Mans",
@@ -762,5 +851,145 @@ export const services: Service[] = [
     ],
   },
 ];
+
+type City = {
+  key: string;
+  /** « Orléans », « Le Mans »… */
+  name: string;
+  /** « à Orléans », « au Mans » */
+  at: string;
+  /** « d’Orléans », « du Mans » */
+  of: string;
+  /** « dans le Loiret (45) » */
+  deptIn: string;
+  /** « du Loiret » */
+  deptOf: string;
+  /** « Loiret » */
+  deptName: string;
+  num: string;
+  region: string;
+  communes: string[];
+  links: { href: string; label: string }[];
+  /** Phrase propre à la ville pour l'introduction */
+  context: string;
+};
+
+const cities: City[] = [
+  {
+    key: "orleans",
+    name: "Orléans",
+    at: "à Orléans",
+    of: "d’Orléans",
+    deptIn: "dans le Loiret (45)",
+    deptOf: "du Loiret",
+    deptName: "Loiret",
+    num: "45",
+    region: "Centre-Val de Loire",
+    communes: ["Olivet", "Saint-Jean-de-Braye", "Fleury-les-Aubrais", "Saran", "Saint-Jean-de-la-Ruelle", "La Chapelle-Saint-Mesmin"],
+    links: [
+      { href: "/agence-web-orleans/", label: "Agence web à Orléans" },
+      { href: "/agence-web-olivet/", label: "Agence web à Olivet" },
+      { href: "/agence-ia-orleans/", label: "Agence IA à Orléans" },
+    ],
+    context: "Commerces du centre-ville, artisans de la métropole ou PME du Loiret",
+  },
+  {
+    key: "le-mans",
+    name: "Le Mans",
+    at: "au Mans",
+    of: "du Mans",
+    deptIn: "dans la Sarthe (72)",
+    deptOf: "de la Sarthe",
+    deptName: "Sarthe",
+    num: "72",
+    region: "Pays de la Loire",
+    communes: ["Allonnes", "Coulaines", "Arnage", "Changé", "Mulsanne", "Ruaudin", "Yvré-l’Évêque", "Sargé-lès-le-Mans"],
+    links: [
+      { href: "/agence-web-le-mans/", label: "Agence web au Mans" },
+      { href: "/agence-web-allonnes/", label: "Agence web à Allonnes" },
+      { href: "/agence-ia-le-mans/", label: "Agence IA au Mans" },
+    ],
+    context: "Commerces, artisans et PME du Mans et de la Sarthe",
+  },
+  {
+    key: "blois",
+    name: "Blois",
+    at: "à Blois",
+    of: "de Blois",
+    deptIn: "dans le Loir-et-Cher (41)",
+    deptOf: "du Loir-et-Cher",
+    deptName: "Loir-et-Cher",
+    num: "41",
+    region: "Centre-Val de Loire",
+    communes: ["Vineuil", "La Chaussée-Saint-Victor", "Saint-Gervais-la-Forêt", "Villebarou", "Mer"],
+    links: [
+      { href: "/agence-web-blois/", label: "Agence web à Blois" },
+      { href: "/agence-web-vineuil/", label: "Agence web à Vineuil" },
+      { href: "/agence-communication-blois/", label: "Agence de communication à Blois" },
+    ],
+    context: "Commerces, artisans, hébergements touristiques et PME de Blois et du Loir-et-Cher",
+  },
+];
+
+const localText = (c: City) =>
+  `FDA Studio est installé à Fondettes, près de Tours, et Antoine se déplace ${c.at} pour rencontrer chez elles les entreprises ${c.of}, ${c.communes.slice(0, 4).join(", ")} et du reste ${c.deptOf}. Le suivi se fait ensuite par téléphone, en visio ou sur place, selon ce qui vous arrange. Le studio travaille aussi à Tours, Orléans, Le Mans et Blois.`;
+
+const cityPages = (c: City): Service[] => {
+  const base = (slug: string) => tours.find((t) => t.slug === slug)!;
+  const creation = base("creation-site-internet-tours");
+  const refonte = base("refonte-site-internet-tours");
+  const area = [c.name, ...c.communes, c.deptName, c.region];
+  return [
+    {
+      ...creation,
+      slug: `creation-site-internet-${c.key}`,
+      city: c.name,
+      title: `Création de site internet ${c.at} dès 490 € | FDA Studio`,
+      description: `Création de site internet ${c.at} dès 490 € : site vitrine, e-commerce ou landing page sur mesure, rapide et bien référencé. Déplacement ${c.deptIn.replace(/ \(.*/, "")}. Devis gratuit.`,
+      keywords: [`création site internet ${c.name}`, `agence web ${c.name}`, `site web ${c.name}`, `site vitrine ${c.name}`, `création site web ${c.deptName}`, `maintenance site internet ${c.name}`],
+      h1: ["Création de site internet", `${c.at}, dès 490 €`],
+      headings: {
+        offers: `Les sites web que nous créons ${c.at}.`,
+        forWhom: `Pour les entreprises ${c.of} et du ${c.num}.`,
+        steps: `Votre site web ${c.at}, étape par étape.`,
+        included: "Ce que comprend chaque site.",
+        local: `Création de site internet ${c.at}, ${c.deptIn} et partout en France.`,
+        faq: `Questions fréquentes sur la création de site ${c.at}.`,
+      },
+      intro: `${c.context} : FDA Studio conçoit des sites internet sur mesure, rapides sur téléphone et pensés pour être trouvés sur Google ${c.at}. À partir de 490 €, avec un devis gratuit et détaillé.`,
+      local: localText(c),
+      areaServed: area,
+      links: [...c.links, { href: `/refonte-site-internet-${c.key}/`, label: `Refonte de site ${c.at}` }],
+      faq: [
+        { q: `Combien coûte la création d’un site internet ${c.at} ?`, a: PRIX_SITE },
+        { q: `Vous déplacez-vous ${c.at} ?`, a: `Oui. Antoine vient vous rencontrer ${c.at} et ${c.deptIn.replace(/^dans /, "dans tout ").replace(/ \(.*/, "")} pour le premier échange et les étapes importantes. Le reste du suivi peut se faire par téléphone ou en visio.` },
+        { q: `Mon site sera-t-il bien référencé ${c.at} ?`, a: `Le référencement local est pris en compte dès la conception : pages rapides, contenus ciblés sur votre métier et sur ${c.name}, données structurées, fiche Google Business Profile reliée au site. Personne ne peut garantir une position, mais toutes les bases sont posées.` },
+        ...creation.faq
+          .filter((f) => !/Combien coûte|bien référencé|en dehors de Tours/.test(f.q))
+          .map((f) => ({ q: f.q.replace("à Tours", c.at), a: f.a.replace("à Tours", c.at) })),
+      ],
+    },
+    {
+      ...refonte,
+      slug: `refonte-site-internet-${c.key}`,
+      city: c.name,
+      title: `Refonte de site internet ${c.at} | FDA Studio`,
+      description: `Refonte de site internet ${c.at} : nouveau design, pages plus rapides et contenus repensés, sans perdre le référencement acquis sur Google. Devis gratuit.`,
+      keywords: [`refonte site internet ${c.name}`, `refonte site web ${c.name}`, `refonte site ${c.deptName}`, `agence web ${c.name}`, "refonte site sans perdre référencement"],
+      h1: ["Refonte de site internet", `${c.at}, sans perdre votre référencement`],
+      headings: {
+        ...refonte.headings,
+        steps: `Une refonte ${c.at}, étape par étape.`,
+        local: `Refonte de site internet ${c.at}, ${c.deptIn} et partout en France.`,
+      },
+      intro: `Votre site a vieilli, s’affiche mal sur téléphone ou n’apporte plus de demandes ? FDA Studio le refait sur mesure pour les entreprises ${c.of} et ${c.deptOf}, en gardant ce qui fonctionne déjà : les adresses de vos pages, vos contenus utiles et votre place sur Google.`,
+      local: localText(c),
+      areaServed: area,
+      links: [...c.links, { href: `/creation-site-internet-${c.key}/`, label: `Création de site ${c.at}` }],
+    },
+  ];
+};
+
+export const services: Service[] = [...tours, ...cities.flatMap(cityPages)];
 
 export const serviceBySlug = (slug: string) => services.find((s) => s.slug === slug);
