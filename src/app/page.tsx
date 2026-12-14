@@ -14,6 +14,8 @@ export const metadata: Metadata = {
     keywords: ["agence web Tours", "création site internet Tours", "agence IA Tours", "développement application Tours", "agence digitale Indre-et-Loire", "création de site internet", "agence IA", "intégration intelligence artificielle entreprise", "agent vocal IA", "chatbot entreprise", "automatisation IA", "création application mobile", "développement jeux vidéo"],
   }),
   title: { absolute: "Agence web à Tours, Orléans, Le Mans, Blois | FDA Studio" },
+  // Vérification de la fiche FDA Studio dans le Business Hub de ChatGPT (OpenAI).
+  other: { "business-profile-verification": "VXpUpLuconOveTFBHssDgdU6WoRgwNsa-VkIpFsNZJU" },
 };
 
 export default function HomePage() {
