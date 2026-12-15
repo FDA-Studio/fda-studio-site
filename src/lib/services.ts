@@ -2,6 +2,8 @@
  * Pages de service optimisées pour la recherche locale (Tours, Touraine) et nationale.
  * Contenu factuel uniquement : aucun client, chiffre ou prix inventé.
  */
+import { citySearches, type CitySearches } from "./city-searches";
+
 export type Service = {
   slug: string;
   /** Libellé court (navigation, fil d'Ariane, liens internes) */
@@ -32,6 +34,8 @@ export type Service = {
   links?: { href: string; label: string }[];
   /** Villes et territoires desservis, pour les données structurées (Tours et sa région par défaut) */
   areaServed?: string[];
+  /** Recherches Google des entreprises qui veulent un site, présentées en cartes (pages de ville) */
+  searches?: CitySearches;
   /** Déclinaison d'un service pour une autre ville (Orléans, Le Mans, Blois) : absente de la liste « Nos autres services » */
   city?: string;
 };
@@ -44,6 +48,7 @@ const PRIX_SITE =
 const tours: Service[] = [
   {
     slug: "creation-site-internet-tours",
+    searches: citySearches("tours"),
     name: "Création de site internet",
     title: "Création de site internet à Tours (37) dès 490 € | FDA Studio",
     description:
@@ -943,6 +948,7 @@ const cityPages = (c: City): Service[] => {
     {
       ...creation,
       slug: `creation-site-internet-${c.key}`,
+      searches: citySearches(c.key),
       city: c.name,
       title: `Création de site internet ${c.at} dès 490 € | FDA Studio`,
       description: `Création de site internet ${c.at} dès 490 € : site vitrine, e-commerce ou landing page sur mesure, rapide et bien référencé. Déplacement ${c.deptIn.replace(/ \(.*/, "")}. Devis gratuit.`,
@@ -990,6 +996,9 @@ const cityPages = (c: City): Service[] => {
   ];
 };
 
-export const services: Service[] = [...tours, ...cities.flatMap(cityPages)];
+const withSearchKeywords = (s: Service): Service =>
+  s.searches ? { ...s, keywords: [...new Set([...s.keywords, ...s.searches.keywords])] } : s;
+
+export const services: Service[] = [...tours, ...cities.flatMap(cityPages)].map(withSearchKeywords);
 
 export const serviceBySlug = (slug: string) => services.find((s) => s.slug === slug);

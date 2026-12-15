@@ -2,6 +2,7 @@ import type { Service } from "./services";
 import { communePages } from "./commune-pages";
 import { communicationPages } from "./communication-pages";
 import { SHARED_STEPS } from "./local-shared";
+import { citySearches } from "./city-searches";
 
 /**
  * Pages locales : une page par ville (Orléans, Le Mans, Blois) et une page par métier de client
@@ -29,6 +30,7 @@ const WEB_FAQ: Service["faq"] = [
 export const localPages: Service[] = [
   {
     slug: "agence-web-orleans",
+    searches: citySearches("orleans"),
     name: "Agence web et IA à Orléans",
     title: "Agence web et IA pour les entreprises d’Orléans — FDA Studio",
     description:
@@ -88,6 +90,7 @@ export const localPages: Service[] = [
   },
   {
     slug: "agence-web-le-mans",
+    searches: citySearches("le-mans"),
     name: "Agence web et IA au Mans",
     title: "Agence web et IA pour les entreprises du Mans — FDA Studio",
     description:
@@ -154,6 +157,7 @@ export const localPages: Service[] = [
   },
   {
     slug: "agence-web-blois",
+    searches: citySearches("blois"),
     name: "Agence web et graphiste à Blois",
     title: "Agence web et graphiste à Blois — FDA Studio",
     description:

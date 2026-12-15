@@ -25,7 +25,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const s = pageBySlug((await params).service);
   if (!s) return {};
   return {
-    ...pageMeta({ title: s.title, description: s.description, path: `/${s.slug}/`, keywords: s.keywords }),
+    ...pageMeta({ title: s.title, description: s.description, path: `/${s.slug}/`, keywords: [...new Set([...s.keywords, ...(s.searches?.keywords ?? [])])] }),
     title: { absolute: s.title },
   };
 }
@@ -209,6 +209,29 @@ export default async function ServicePage({ params }: Props) {
           </ul>
         </div>
       </section>
+
+      {/* Recherches Google des entreprises qui veulent un site (pages de ville) */}
+      {s.searches && (
+        <section aria-labelledby="searches-title" className="section border-t border-line">
+          <div className="wrap">
+            <h2 id="searches-title" className="section-title max-w-[22ch]">{s.searches.heading}</h2>
+            <ul className="mt-8 grid gap-px overflow-hidden rounded-[1.5rem] border border-line bg-line md:mt-10 md:grid-cols-2 lg:grid-cols-3">
+              {s.searches.items.map((it) => (
+                <li key={it.title} className="offer-card bg-ink p-6 md:p-8">
+                  <h3 className="tile-title">
+                    {it.href && it.href !== `/${s.slug}/` ? (
+                      <Link href={it.href} className="link-line hover:text-paper">{it.title}</Link>
+                    ) : (
+                      it.title
+                    )}
+                  </h3>
+                  <p className="mt-3 text-soft">{it.text}</p>
+                </li>
+              ))}
+            </ul>
+          </div>
+        </section>
+      )}
 
       {/* Zone d'intervention */}
       <section aria-labelledby="local-title" className="section">
