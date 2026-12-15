@@ -2,6 +2,8 @@
  * Pages de service optimisées pour la recherche locale (Tours, Touraine) et nationale.
  * Contenu factuel uniquement : aucun client, chiffre ou prix inventé.
  */
+import { citySearches, type CitySearches } from "./city-searches";
+
 export type Service = {
   slug: string;
   /** Libellé court (navigation, fil d'Ariane, liens internes) */
@@ -32,6 +34,8 @@ export type Service = {
   links?: { href: string; label: string }[];
   /** Villes et territoires desservis, pour les données structurées (Tours et sa région par défaut) */
   areaServed?: string[];
+  /** Recherches Google des entreprises qui veulent un site, présentées en cartes (pages de ville) */
+  searches?: CitySearches;
   /** Déclinaison d'un service pour une autre ville (Orléans, Le Mans, Blois) : absente de la liste « Nos autres services » */
   city?: string;
 };
@@ -44,6 +48,7 @@ const PRIX_SITE =
 const tours: Service[] = [
   {
     slug: "creation-site-internet-tours",
+    searches: citySearches("tours"),
     name: "Création de site internet",
     title: "Création de site internet à Tours (37) dès 490 € | FDA Studio",
     description:
@@ -297,34 +302,38 @@ const tours: Service[] = [
       { q: "Serai-je propriétaire de mon logo ?", a: "Les droits d’utilisation et les fichiers livrés sont précisés dans le devis, avant le début du travail. Vous savez dès le départ ce que vous pourrez faire de votre logo." },
       { q: "Pouvez-vous moderniser mon logo actuel ?", a: "Oui. Une refonte peut garder ce que vos clients reconnaissent déjà, tout en rendant votre image plus actuelle et plus lisible." },
       { q: "Faites-vous aussi le site internet ?", a: "Oui. C’est même l’intérêt de travailler avec un seul studio : l’identité visuelle et le site sont pensés ensemble, pour une image cohérente partout." },
-      { q: "Faut-il un graphiste ou une agence pour son logo ?", a: "Chez FDA Studio, c’est le même interlocuteur : le travail de graphiste (logo, couleurs, typographies, charte) et la suite, site internet et réseaux sociaux, sont pensés ensemble." },
+      { q: "Faut-il un graphiste ou une agence pour son logo ?", a: "Chez FDA Studio, c’est le même interlocuteur : le travail de graphiste (logo, couleurs, typographies, charte) et la suite, site internet et supports imprimés, sont pensés ensemble." },
       { q: "Travaillez-vous avec des entreprises d’Orléans et du Mans ?", a: "Oui. Nous créons des identités visuelles pour des entreprises de Tours, d’Orléans, du Mans et de toute la France, en visioconférence ou chez vous." },
     ],
   },
   {
     slug: "agence-communication-tours",
     name: "Agence de communication",
-    title: "Agence de communication à Tours | FDA Studio",
+    title: "Agence de communication à Tours (37) — Logo, site, print | FDA Studio",
     description:
-      "Agence de communication à Tours, Orléans, Le Mans et Blois : identité visuelle, site internet, maquettes prêtes à imprimer et référencement local.",
+      "Agence de communication à Tours (37) : logo et identité visuelle, site internet, supports print prêts à imprimer et référencement local. Aussi à Orléans, Le Mans et Blois.",
     keywords: [
       "agence communication Tours",
       "agence de communication Tours",
       "communication entreprise Tours",
       "maquette impression Tours",
       "communication digitale Tours",
+      "agence communication Indre-et-Loire",
+      "agence communication print Tours",
+      "création supports communication Tours",
+      "graphiste Tours",
     ],
     h1: ["Agence de communication à Tours", "votre image, votre site et vos supports, au même endroit"],
     headings: {
-      offers: "Ce que nous prenons en charge pour votre communication.",
-      forWhom: "Pour qui.",
-      steps: "Comment nous travaillons ensemble.",
-      included: "Ce que comprend chaque projet.",
+      offers: "Ce que fait notre agence de communication à Tours.",
+      forWhom: "Pour les entreprises de Tours et du 37.",
+      steps: "Votre communication à Tours, étape par étape.",
+      included: "Ce que comprend chaque projet de communication.",
       local: "Agence de communication à Tours, Orléans, Le Mans, Blois et partout en France.",
-      faq: "Questions fréquentes sur notre agence de communication.",
+      faq: "Questions fréquentes sur notre agence de communication à Tours.",
     },
     intro:
-      "Une communication qui marche, c’est la même image partout où vos clients vous rencontrent : votre logo, votre site, vos réseaux sociaux, vos documents. FDA Studio, agence de communication installée à Fondettes près de Tours, réunit tout cela chez un seul interlocuteur, pour les entreprises de Touraine, d’Orléans, du Mans, de Blois et de toute la France.",
+      "Une communication qui marche, c’est la même image partout où vos clients vous rencontrent : votre logo, votre site, votre fiche Google, vos documents. FDA Studio, agence de communication installée à Fondettes près de Tours, réunit tout cela chez un seul interlocuteur, pour les entreprises de Touraine, d’Orléans, du Mans, de Blois et de toute la France.",
     serviceType: "Agence de communication",
     offers: [
       { title: "Identité visuelle et logo", text: "Logo, couleurs, typographies et charte graphique : le socle de toute votre communication." },
@@ -362,8 +371,9 @@ const tours: Service[] = [
       { href: "/agence-communication-blois/", label: "Agence de communication à Blois" },
     ],
     faq: [
+      { q: "Gérez-vous nos réseaux sociaux ?", a: "Non. FDA Studio crée votre logo, votre identité visuelle, votre site et vos supports prêts à imprimer, mais ne publie pas et ne gère pas les comptes de réseaux sociaux de ses clients." },
       { q: "Imprimez-vous les affiches et les flyers ?", a: "Non. Nous concevons la maquette et livrons des fichiers prêts à imprimer, aux bons formats et avec les marges demandées par l’imprimeur. Vous choisissez librement votre imprimeur." },
-      { q: "Pourquoi un seul interlocuteur pour toute la communication ?", a: "Parce que le logo, le site, les réseaux et les documents restent alors cohérents entre eux, et que vous n’avez qu’une personne à briefer." },
+      { q: "Pourquoi un seul interlocuteur pour toute la communication ?", a: "Parce que le logo, le site et les documents restent alors cohérents entre eux, et que vous n’avez qu’une personne à briefer." },
       { q: "Combien coûte un accompagnement en communication ?", a: "Cela dépend de ce que vous voulez faire : un logo seul, un site, ou une communication complète. Après un premier échange, vous recevez un devis détaillé et gratuit." },
       { q: "Travaillez-vous en dehors de Tours ?", a: "Oui : à Orléans, au Mans, à Blois et partout en France. Dans le Centre-Val de Loire et la Sarthe, Antoine vient chez vous ; ailleurs, le travail se fait par téléphone et en visio." },
     ],
@@ -943,6 +953,7 @@ const cityPages = (c: City): Service[] => {
     {
       ...creation,
       slug: `creation-site-internet-${c.key}`,
+      searches: citySearches(c.key),
       city: c.name,
       title: `Création de site internet ${c.at} dès 490 € | FDA Studio`,
       description: `Création de site internet ${c.at} dès 490 € : site vitrine, e-commerce ou landing page sur mesure, rapide et bien référencé. Déplacement ${c.deptIn.replace(/ \(.*/, "")}. Devis gratuit.`,
@@ -990,6 +1001,9 @@ const cityPages = (c: City): Service[] => {
   ];
 };
 
-export const services: Service[] = [...tours, ...cities.flatMap(cityPages)];
+const withSearchKeywords = (s: Service): Service =>
+  s.searches ? { ...s, keywords: [...new Set([...s.keywords, ...s.searches.keywords])] } : s;
+
+export const services: Service[] = [...tours, ...cities.flatMap(cityPages)].map(withSearchKeywords);
 
 export const serviceBySlug = (slug: string) => services.find((s) => s.slug === slug);
