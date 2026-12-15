@@ -118,7 +118,7 @@ si ce n'est pas possible, changer d'angle ou écarter le sujet.
 | Prio | Sujet (titre de travail) | Mot-clé principal | Statut |
 | --- | --- | --- | --- |
 | P1 | Artisans du Loiret : être trouvé sur Google quand on est sur les chantiers toute la journée | artisan Loiret Google | doublon (voir referencement-local-bases-pme : même question, fiche Google, zone desservie et avis des artisans) |
-| P2 | Entreprises des parcs d'activités d'Orléans : recruter grâce à son site internet | recruter site internet Orléans | proposé (PR #154) |
+| P2 | Entreprises des parcs d'activités d'Orléans : recruter grâce à son site internet | recruter site internet Orléans | publié (2026-12-15, PR #154) |
 | P2 | Commerces d'Orléans : proposer la réservation ou la commande en ligne, par où commencer | commande en ligne commerce Orléans | à faire |
 
 ### Le Mans et la Sarthe

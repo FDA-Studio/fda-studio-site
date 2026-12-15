@@ -34,7 +34,7 @@ Le plus récent en haut. Une ligne par passage de l'agent, un bloc par rapport m
   (20 344 projets, 25,5 %, 41,1 % difficiles contre 49 %, 31,5 % < 10 salariés, 79 % non saisonniers, 5 métiers en tension) et page
   Centre-Val de Loire (81 326, 42,6 %) ; Orléans Métropole (37 parcs, 3 321 ha, près de 4 000 établissements, plus de 53 000 emplois ; 4 grands
   pôles) ; Service Public Entreprendre F39133 (vérifiée le 02/10/2025 : mentions obligatoires et interdites, sanctions, salaire non obligatoire
-  à ce jour) ; Google Search Central JobPosting ; CNIL TPE/PME recrutement (vivier 2 ans max.). PR #154.
+  à ce jour) ; Google Search Central JobPosting ; CNIL TPE/PME recrutement (vivier 2 ans max.). PR #154 fusionnée, article en ligne (200, vérifié via un service de lecture de pages).
   Audit : 72 pages construites, un title, une meta description et un seul H1 partout (hors page d’erreur globale), liens internes de l’article
   valides, BlogPosting, BreadcrumbList et FAQPage présents ; en ligne (via un service de lecture de pages, fdastudio.fr refusé par le proxy) :
   robots.txt avec le groupe des robots IA en `Allow: /` et le sitemap, /llms.txt et /llms-full.txt en 200, sitemap en 200 avec les nouvelles
