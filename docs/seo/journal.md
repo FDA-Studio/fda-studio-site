@@ -24,6 +24,24 @@ Le plus récent en haut. Une ligne par passage de l'agent, un bloc par rapport m
   2 articles par semaine en alternant les sujets d'intention d'achat (CRM sur mesure, fiche Google Business,
   sécuriser son site, Orléans et Le Mans) ; activer une mesure des visites et des demandes (toujours absente).
 
+- 2026-12-15 (mardi, passage planifié, tâche du Bureau) — Article local — Orléans : « Recruter grâce à son site internet : le guide
+  des entreprises d’Orléans en 2026 » (slug recruter-site-internet-orleans ; mot-clé principal : recruter site internet Orléans ; ~1 475 mots
+  hors tableau). Ville suivante de la tournée après Tours (08/12). Anti-doublon : 15 articles existants, aucune PR ouverte ; le premier sujet
+  d’Orléans (« Artisans du Loiret : être trouvé sur Google ») passé en `doublon (voir referencement-local-bases-pme)`, même question que
+  l’article du 11/12 ; pris le suivant (P2, recrutement). Liens : /creation-site-internet-tours/, referencement-local-bases-pme,
+  /agence-web-orleans/, /agence-web-olivet/ (seule page de commune de l’agglomération orléanaise dans commune-pages.ts : 1 lien au lieu de 2–3),
+  /agence-web-le-mans/, /agence-web-blois/, /#contact ; cite les quatre villes. Sources ouvertes le 15/12 : France Travail BMO 2026 zoom Loiret
+  (20 344 projets, 25,5 %, 41,1 % difficiles contre 49 %, 31,5 % < 10 salariés, 79 % non saisonniers, 5 métiers en tension) et page
+  Centre-Val de Loire (81 326, 42,6 %) ; Orléans Métropole (37 parcs, 3 321 ha, près de 4 000 établissements, plus de 53 000 emplois ; 4 grands
+  pôles) ; Service Public Entreprendre F39133 (vérifiée le 02/10/2025 : mentions obligatoires et interdites, sanctions, salaire non obligatoire
+  à ce jour) ; Google Search Central JobPosting ; CNIL TPE/PME recrutement (vivier 2 ans max.). PR #154.
+  Audit : 72 pages construites, un title, une meta description et un seul H1 partout (hors page d’erreur globale), liens internes de l’article
+  valides, BlogPosting, BreadcrumbList et FAQPage présents ; en ligne (via un service de lecture de pages, fdastudio.fr refusé par le proxy) :
+  robots.txt avec le groupe des robots IA en `Allow: /` et le sitemap, /llms.txt et /llms-full.txt en 200, sitemap en 200 avec les nouvelles
+  pages création/refonte d’Orléans, Le Mans et Blois ; derniers IndexNow verts (14/12, 16:38 UTC). Suggestions hors périmètre : ajouter des
+  pages de communes de l’agglomération orléanaise (Fleury-les-Aubrais, Saint-Jean-de-Braye, Saran…) pour le maillage des articles d’Orléans ;
+  `docs/STUDIO.md` dit toujours « SARL FDA » (le site dit SAS).
+
 - 2026-12-11 (vendredi, passage planifié, tâche du Bureau) — Article généraliste « Référencement local : les bases pour être
   trouvé sur Google près de chez vous » (slug referencement-local-bases-pme ; mot-clé principal : référencement local, « référencement
   local PME » et « référencement local Tours » en secondaires ; ~1 580 mots hors tableau). Sujet P1 du plan (passé en P1 le 04/12) ;
