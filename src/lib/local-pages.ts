@@ -76,6 +76,7 @@ export const localPages: Service[] = [
     local:
       "Le studio est installé à Fondettes, près de Tours, et travaille avec les entreprises d’Orléans, d’Olivet, de Saint-Jean-de-Braye, de Fleury-les-Aubrais, de Saran, de Saint-Jean-de-la-Ruelle, de La Chapelle-Saint-Mesmin et de tout le Loiret. Antoine vient vous rencontrer chez vous, à Orléans comme dans tout le Centre-Val de Loire ; les points d’étape peuvent aussi se faire par téléphone ou en visio. Le studio ne reçoit pas de public.",
     faq: [
+      { q: "Avez-vous déjà réalisé un projet à Orléans ?", a: "Oui. Pour SGBOX45, entreprise de self-stockage à Orléans, FDA Studio a mis en place un agent vocal IA qui répond aux clients en dehors des horaires d’ouverture.." },
       { q: "Travaillez-vous vraiment avec des entreprises d’Orléans sans y avoir de bureau ?", a: "Oui. Antoine vient vous rencontrer à Orléans et dans tout le Loiret, et le suivi peut aussi se faire par téléphone ou en visio. Vous avez un interlocuteur unique, joignable directement." },
       { q: "Combien coûte un projet ?", a: "Cela dépend de ce que vous voulez faire. Après un premier échange, vous recevez un devis détaillé et gratuit." },
       { q: "Mon site sera-t-il visible à Orléans sur Google ?", a: "Le référencement local est pris en compte dès la conception : contenus ciblés sur votre activité et votre zone, données structurées, fiche Google Business Profile reliée au site. Personne ne peut garantir une position, mais toutes les bases sont posées." },
@@ -299,6 +300,7 @@ export const localPages: Service[] = [
     local:
       "Le studio est installé à Fondettes, près de Tours, à un peu plus d’une heure d’Orléans par l’autoroute. Nous accompagnons les entreprises d’Orléans, d’Olivet, de Saint-Jean-de-Braye, de Saran, de Fleury-les-Aubrais et de tout le Loiret : Antoine vient chez vous, et le suivi peut aussi se faire par téléphone ou en visio.",
     faq: [
+      { q: "Avez-vous déjà réalisé un projet à Orléans ?", a: "Oui. Pour SGBOX45, entreprise de self-stockage à Orléans, FDA Studio a mis en place un agent vocal IA qui répond aux clients en dehors des horaires d’ouverture.." },
       { q: "Faites-vous aussi le logo et l’identité visuelle à Orléans ?", a: "Oui. Le même interlocuteur crée votre logo et votre charte graphique, construit votre site et met en place vos outils d’IA." },
       { q: "Faut-il de grandes quantités de données pour utiliser l’IA ?", a: "Non. Un agent vocal ou un chatbot fonctionne à partir de vos informations pratiques, de vos documents et de vos règles. Le diagnostic de départ permet de vérifier ce dont vous disposez." },
       { q: "Les appels et les données de mes clients sont-ils protégés ?", a: "Les données sont traitées au strict nécessaire, pour l’usage prévu, et vos clients sont informés qu’ils échangent avec un assistant. Nous vous aidons à le faire figurer dans votre politique de confidentialité." },
