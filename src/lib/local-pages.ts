@@ -1,5 +1,4 @@
 import type { Service } from "./services";
-import { communePages } from "./commune-pages";
 import { communicationPages } from "./communication-pages";
 import { SHARED_STEPS } from "./local-shared";
 import { citySearches } from "./city-searches";
@@ -51,8 +50,6 @@ export const localPages: Service[] = [
     areaServed: ["Orléans", "Olivet", "Saint-Jean-de-Braye", "Fleury-les-Aubrais", "Saran", "Saint-Jean-de-la-Ruelle", "La Chapelle-Saint-Mesmin", "Loiret", "Centre-Val de Loire"],
     links: [
       { href: "/creation-site-internet-orleans/", label: "Création de site internet à Orléans" },
-      { href: "/refonte-site-internet-orleans/", label: "Refonte de site internet à Orléans" },
-      { href: "/agence-web-olivet/", label: "Agence web à Olivet" },
       { href: "/agence-communication-orleans/", label: "Agence de communication" },
     ],
     offers: [
@@ -111,15 +108,6 @@ export const localPages: Service[] = [
     areaServed: ["Le Mans", "Allonnes", "Coulaines", "Arnage", "Changé", "Sargé-lès-le-Mans", "Sarthe", "Pays de la Loire"],
     links: [
       { href: "/creation-site-internet-le-mans/", label: "Création de site internet au Mans" },
-      { href: "/refonte-site-internet-le-mans/", label: "Refonte de site internet au Mans" },
-      { href: "/agence-web-allonnes/", label: "Allonnes" },
-      { href: "/agence-web-coulaines/", label: "Coulaines" },
-      { href: "/agence-web-change/", label: "Changé" },
-      { href: "/agence-web-arnage/", label: "Arnage" },
-      { href: "/agence-web-mulsanne/", label: "Mulsanne" },
-      { href: "/agence-web-ruaudin/", label: "Ruaudin" },
-      { href: "/agence-web-yvre-l-eveque/", label: "Yvré-l’Évêque" },
-      { href: "/agence-web-sarge-les-le-mans/", label: "Sargé-lès-le-Mans" },
       { href: "/agence-communication-le-mans/", label: "Agence de communication" },
     ],
     offers: [
@@ -178,12 +166,6 @@ export const localPages: Service[] = [
     areaServed: ["Blois", "Vineuil", "La Chaussée-Saint-Victor", "Saint-Gervais-la-Forêt", "Loir-et-Cher", "Centre-Val de Loire"],
     links: [
       { href: "/creation-site-internet-blois/", label: "Création de site internet à Blois" },
-      { href: "/refonte-site-internet-blois/", label: "Refonte de site internet à Blois" },
-      { href: "/agence-web-vineuil/", label: "Vineuil" },
-      { href: "/agence-web-la-chaussee-saint-victor/", label: "La Chaussée-Saint-Victor" },
-      { href: "/agence-web-saint-gervais-la-foret/", label: "Saint-Gervais-la-Forêt" },
-      { href: "/agence-web-villebarou/", label: "Villebarou" },
-      { href: "/agence-web-mer/", label: "Mer" },
       { href: "/agence-communication-blois/", label: "Agence de communication" },
     ],
     offers: [
@@ -581,7 +563,6 @@ export const localPages: Service[] = [
     demo: { href: "/#creations", label: "Voir les démos" },
   },
   ...communicationPages,
-  ...communePages,
 ];
 
 export const localBySlug = (slug: string) => localPages.find((p) => p.slug === slug);

@@ -73,7 +73,7 @@ FDA Studio, agence web et IA à Fondettes près de Tours, ne gère pas les dossi
 
 Les aides de la Région Centre-Val de Loire valent aussi à Orléans et dans le Loiret, ainsi qu’à Blois et dans le Loir-et-Cher : chaque département a sa Maison de Région et sa CCI. Pour une entreprise d’Orléans, voyez notre page [agence web à Orléans](/agence-web-orleans/) ; pour Blois, la page [agence web à Blois](/agence-web-blois/). Le Mans et la Sarthe dépendent d’une autre région, les Pays de la Loire, avec d’autres dispositifs ; le prêt Boost de Bpifrance, lui, est national. Notre page [agence web au Mans](/agence-web-le-mans/) présente ce que nous faisons pour les entreprises sarthoises.
 
-Dans l’agglomération de Tours, nous intervenons notamment à [Saint-Cyr-sur-Loire](/agence-web-saint-cyr-sur-loire/), [Joué-lès-Tours](/agence-web-joue-les-tours/) et [Chambray-lès-Tours](/agence-web-chambray-les-tours/).
+Dans l’agglomération de Tours, nous intervenons notamment à Saint-Cyr-sur-Loire, Joué-lès-Tours et Chambray-lès-Tours : voir notre page [création de site internet à Tours](/creation-site-internet-tours/).
 
 ## Questions fréquentes
 

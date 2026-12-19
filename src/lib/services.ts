@@ -115,10 +115,6 @@ const tours: Service[] = [
     areaServed: ["Tours", "Joué-lès-Tours", "Saint-Cyr-sur-Loire", "Saint-Avertin", "Chambray-lès-Tours", "Saint-Pierre-des-Corps", "La Riche", "Fondettes", "Amboise", "Indre-et-Loire", "Centre-Val de Loire"],
     links: [
       { href: "/refonte-site-internet-tours/", label: "Refonte de site internet à Tours" },
-      { href: "/agence-web-joue-les-tours/", label: "Agence web à Joué-lès-Tours" },
-      { href: "/agence-web-saint-cyr-sur-loire/", label: "Agence web à Saint-Cyr-sur-Loire" },
-      { href: "/agence-web-saint-avertin/", label: "Agence web à Saint-Avertin" },
-      { href: "/agence-web-chambray-les-tours/", label: "Agence web à Chambray-lès-Tours" },
       { href: "/agence-web-fondettes/", label: "Agence web à Fondettes" },
     ],
     faq: [
@@ -898,7 +894,6 @@ const cities: City[] = [
     communes: ["Olivet", "Saint-Jean-de-Braye", "Fleury-les-Aubrais", "Saran", "Saint-Jean-de-la-Ruelle", "La Chapelle-Saint-Mesmin"],
     links: [
       { href: "/agence-web-orleans/", label: "Agence web à Orléans" },
-      { href: "/agence-web-olivet/", label: "Agence web à Olivet" },
       { href: "/agence-ia-orleans/", label: "Agence IA à Orléans" },
     ],
     context: "Commerces du centre-ville, artisans de la métropole ou PME du Loiret",
@@ -916,7 +911,6 @@ const cities: City[] = [
     communes: ["Allonnes", "Coulaines", "Arnage", "Changé", "Mulsanne", "Ruaudin", "Yvré-l’Évêque", "Sargé-lès-le-Mans"],
     links: [
       { href: "/agence-web-le-mans/", label: "Agence web au Mans" },
-      { href: "/agence-web-allonnes/", label: "Agence web à Allonnes" },
       { href: "/agence-ia-le-mans/", label: "Agence IA au Mans" },
     ],
     context: "Commerces, artisans et PME du Mans et de la Sarthe",
@@ -934,7 +928,6 @@ const cities: City[] = [
     communes: ["Vineuil", "La Chaussée-Saint-Victor", "Saint-Gervais-la-Forêt", "Villebarou", "Mer"],
     links: [
       { href: "/agence-web-blois/", label: "Agence web à Blois" },
-      { href: "/agence-web-vineuil/", label: "Agence web à Vineuil" },
       { href: "/agence-communication-blois/", label: "Agence de communication à Blois" },
     ],
     context: "Commerces, artisans, hébergements touristiques et PME de Blois et du Loir-et-Cher",
@@ -947,7 +940,6 @@ const localText = (c: City) =>
 const cityPages = (c: City): Service[] => {
   const base = (slug: string) => tours.find((t) => t.slug === slug)!;
   const creation = base("creation-site-internet-tours");
-  const refonte = base("refonte-site-internet-tours");
   const area = [c.name, ...c.communes, c.deptName, c.region];
   return [
     {
@@ -957,7 +949,7 @@ const cityPages = (c: City): Service[] => {
       city: c.name,
       title: `Création de site internet ${c.at} dès 490 € | FDA Studio`,
       description: `Création de site internet ${c.at} dès 490 € : site vitrine, e-commerce ou landing page sur mesure, rapide et bien référencé. Déplacement ${c.deptIn.replace(/ \(.*/, "")}. Devis gratuit.`,
-      keywords: [`création site internet ${c.name}`, `agence web ${c.name}`, `site web ${c.name}`, `site vitrine ${c.name}`, `création site web ${c.deptName}`, `maintenance site internet ${c.name}`],
+      keywords: [`création site internet ${c.name}`, `refonte site internet ${c.name}`, `agence web ${c.name}`, `site web ${c.name}`, `site vitrine ${c.name}`, `création site web ${c.deptName}`, `maintenance site internet ${c.name}`],
       h1: ["Création de site internet", `${c.at}, dès 490 €`],
       headings: {
         offers: `Les sites web que nous créons ${c.at}.`,
@@ -970,33 +962,16 @@ const cityPages = (c: City): Service[] => {
       intro: `${c.context} : FDA Studio conçoit des sites internet sur mesure, rapides sur téléphone et pensés pour être trouvés sur Google ${c.at}. À partir de 490 €, avec un devis gratuit et détaillé.`,
       local: localText(c),
       areaServed: area,
-      links: [...c.links, { href: `/refonte-site-internet-${c.key}/`, label: `Refonte de site ${c.at}` }],
+      links: c.links,
       faq: [
         { q: `Combien coûte la création d’un site internet ${c.at} ?`, a: PRIX_SITE },
         { q: `Vous déplacez-vous ${c.at} ?`, a: `Oui. Antoine vient vous rencontrer ${c.at} et ${c.deptIn.replace(/^dans /, "dans tout ").replace(/ \(.*/, "")} pour le premier échange et les étapes importantes. Le reste du suivi peut se faire par téléphone ou en visio.` },
+        { q: `Pouvez-vous refaire un site existant ${c.at} ?`, a: `Oui. La refonte part de votre site actuel : on garde ce qui fonctionne (adresses des pages, contenus utiles, place sur Google), on redirige proprement ce qui change, et on refait le reste pour qu’il soit rapide sur téléphone et apporte des demandes.` },
         { q: `Mon site sera-t-il bien référencé ${c.at} ?`, a: `Le référencement local est pris en compte dès la conception : pages rapides, contenus ciblés sur votre métier et sur ${c.name}, données structurées, fiche Google Business Profile reliée au site. Personne ne peut garantir une position, mais toutes les bases sont posées.` },
         ...creation.faq
           .filter((f) => !/Combien coûte|bien référencé|en dehors de Tours/.test(f.q))
           .map((f) => ({ q: f.q.replace("à Tours", c.at), a: f.a.replace("à Tours", c.at) })),
       ],
-    },
-    {
-      ...refonte,
-      slug: `refonte-site-internet-${c.key}`,
-      city: c.name,
-      title: `Refonte de site internet ${c.at} | FDA Studio`,
-      description: `Refonte de site internet ${c.at} : nouveau design, pages plus rapides et contenus repensés, sans perdre le référencement acquis sur Google. Devis gratuit.`,
-      keywords: [`refonte site internet ${c.name}`, `refonte site web ${c.name}`, `refonte site ${c.deptName}`, `agence web ${c.name}`, "refonte site sans perdre référencement"],
-      h1: ["Refonte de site internet", `${c.at}, sans perdre votre référencement`],
-      headings: {
-        ...refonte.headings,
-        steps: `Une refonte ${c.at}, étape par étape.`,
-        local: `Refonte de site internet ${c.at}, ${c.deptIn} et partout en France.`,
-      },
-      intro: `Votre site a vieilli, s’affiche mal sur téléphone ou n’apporte plus de demandes ? FDA Studio le refait sur mesure pour les entreprises ${c.of} et ${c.deptOf}, en gardant ce qui fonctionne déjà : les adresses de vos pages, vos contenus utiles et votre place sur Google.`,
-      local: localText(c),
-      areaServed: area,
-      links: [...c.links, { href: `/creation-site-internet-${c.key}/`, label: `Création de site ${c.at}` }],
     },
   ];
 };

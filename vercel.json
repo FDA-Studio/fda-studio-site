@@ -16,6 +16,216 @@
       ],
       "destination": "https://fdastudio.fr/:path*",
       "permanent": true
+    },
+    {
+      "source": "/agence-web-joue-les-tours",
+      "destination": "/creation-site-internet-tours/",
+      "permanent": true
+    },
+    {
+      "source": "/agence-web-joue-les-tours/",
+      "destination": "/creation-site-internet-tours/",
+      "permanent": true
+    },
+    {
+      "source": "/agence-web-saint-cyr-sur-loire",
+      "destination": "/creation-site-internet-tours/",
+      "permanent": true
+    },
+    {
+      "source": "/agence-web-saint-cyr-sur-loire/",
+      "destination": "/creation-site-internet-tours/",
+      "permanent": true
+    },
+    {
+      "source": "/agence-web-saint-avertin",
+      "destination": "/creation-site-internet-tours/",
+      "permanent": true
+    },
+    {
+      "source": "/agence-web-saint-avertin/",
+      "destination": "/creation-site-internet-tours/",
+      "permanent": true
+    },
+    {
+      "source": "/agence-web-chambray-les-tours",
+      "destination": "/creation-site-internet-tours/",
+      "permanent": true
+    },
+    {
+      "source": "/agence-web-chambray-les-tours/",
+      "destination": "/creation-site-internet-tours/",
+      "permanent": true
+    },
+    {
+      "source": "/agence-web-olivet",
+      "destination": "/agence-web-orleans/",
+      "permanent": true
+    },
+    {
+      "source": "/agence-web-olivet/",
+      "destination": "/agence-web-orleans/",
+      "permanent": true
+    },
+    {
+      "source": "/agence-web-allonnes",
+      "destination": "/agence-web-le-mans/",
+      "permanent": true
+    },
+    {
+      "source": "/agence-web-allonnes/",
+      "destination": "/agence-web-le-mans/",
+      "permanent": true
+    },
+    {
+      "source": "/agence-web-coulaines",
+      "destination": "/agence-web-le-mans/",
+      "permanent": true
+    },
+    {
+      "source": "/agence-web-coulaines/",
+      "destination": "/agence-web-le-mans/",
+      "permanent": true
+    },
+    {
+      "source": "/agence-web-change",
+      "destination": "/agence-web-le-mans/",
+      "permanent": true
+    },
+    {
+      "source": "/agence-web-change/",
+      "destination": "/agence-web-le-mans/",
+      "permanent": true
+    },
+    {
+      "source": "/agence-web-arnage",
+      "destination": "/agence-web-le-mans/",
+      "permanent": true
+    },
+    {
+      "source": "/agence-web-arnage/",
+      "destination": "/agence-web-le-mans/",
+      "permanent": true
+    },
+    {
+      "source": "/agence-web-mulsanne",
+      "destination": "/agence-web-le-mans/",
+      "permanent": true
+    },
+    {
+      "source": "/agence-web-mulsanne/",
+      "destination": "/agence-web-le-mans/",
+      "permanent": true
+    },
+    {
+      "source": "/agence-web-ruaudin",
+      "destination": "/agence-web-le-mans/",
+      "permanent": true
+    },
+    {
+      "source": "/agence-web-ruaudin/",
+      "destination": "/agence-web-le-mans/",
+      "permanent": true
+    },
+    {
+      "source": "/agence-web-yvre-l-eveque",
+      "destination": "/agence-web-le-mans/",
+      "permanent": true
+    },
+    {
+      "source": "/agence-web-yvre-l-eveque/",
+      "destination": "/agence-web-le-mans/",
+      "permanent": true
+    },
+    {
+      "source": "/agence-web-sarge-les-le-mans",
+      "destination": "/agence-web-le-mans/",
+      "permanent": true
+    },
+    {
+      "source": "/agence-web-sarge-les-le-mans/",
+      "destination": "/agence-web-le-mans/",
+      "permanent": true
+    },
+    {
+      "source": "/agence-web-vineuil",
+      "destination": "/agence-web-blois/",
+      "permanent": true
+    },
+    {
+      "source": "/agence-web-vineuil/",
+      "destination": "/agence-web-blois/",
+      "permanent": true
+    },
+    {
+      "source": "/agence-web-la-chaussee-saint-victor",
+      "destination": "/agence-web-blois/",
+      "permanent": true
+    },
+    {
+      "source": "/agence-web-la-chaussee-saint-victor/",
+      "destination": "/agence-web-blois/",
+      "permanent": true
+    },
+    {
+      "source": "/agence-web-saint-gervais-la-foret",
+      "destination": "/agence-web-blois/",
+      "permanent": true
+    },
+    {
+      "source": "/agence-web-saint-gervais-la-foret/",
+      "destination": "/agence-web-blois/",
+      "permanent": true
+    },
+    {
+      "source": "/agence-web-villebarou",
+      "destination": "/agence-web-blois/",
+      "permanent": true
+    },
+    {
+      "source": "/agence-web-villebarou/",
+      "destination": "/agence-web-blois/",
+      "permanent": true
+    },
+    {
+      "source": "/agence-web-mer",
+      "destination": "/agence-web-blois/",
+      "permanent": true
+    },
+    {
+      "source": "/agence-web-mer/",
+      "destination": "/agence-web-blois/",
+      "permanent": true
+    },
+    {
+      "source": "/refonte-site-internet-orleans",
+      "destination": "/creation-site-internet-orleans/",
+      "permanent": true
+    },
+    {
+      "source": "/refonte-site-internet-orleans/",
+      "destination": "/creation-site-internet-orleans/",
+      "permanent": true
+    },
+    {
+      "source": "/refonte-site-internet-le-mans",
+      "destination": "/creation-site-internet-le-mans/",
+      "permanent": true
+    },
+    {
+      "source": "/refonte-site-internet-le-mans/",
+      "destination": "/creation-site-internet-le-mans/",
+      "permanent": true
+    },
+    {
+      "source": "/refonte-site-internet-blois",
+      "destination": "/creation-site-internet-blois/",
+      "permanent": true
+    },
+    {
+      "source": "/refonte-site-internet-blois/",
+      "destination": "/creation-site-internet-blois/",
+      "permanent": true
     }
   ],
   "headers": [

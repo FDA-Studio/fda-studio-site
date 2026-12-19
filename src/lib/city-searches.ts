@@ -32,7 +32,7 @@ export const citySearches = (key: keyof typeof CITIES | string): CitySearches =>
       { title: `Création de site internet ${c.at}`, text: `Un site web sur mesure, rapide sur téléphone et pensé pour Google, à partir de 490 €, avec un devis gratuit.`, href: `/creation-site-internet-${c.key}/` },
       { title: `Création de site vitrine ${c.at}`, text: "Présenter votre entreprise, vos services et vos réalisations, avec un formulaire de contact qui arrive directement dans votre boîte." },
       { title: `Site e-commerce ${c.at}`, text: "Vendre en ligne avec un catalogue, un paiement sécurisé et une gestion des commandes simple.", href: "/ressources/prix-site-e-commerce/" },
-      { title: `Refonte de site web ${c.at}`, text: "Moderniser un site existant sans perdre son référencement : anciennes adresses redirigées, contenus repris.", href: `/refonte-site-internet-${c.key}/` },
+      { title: `Refonte de site web ${c.at}`, text: "Moderniser un site existant sans perdre son référencement : anciennes adresses redirigées, contenus repris.", href: c.key === "tours" ? "/refonte-site-internet-tours/" : `/creation-site-internet-${c.key}/` },
       { title: `Maintenance de site internet ${c.at}`, text: "Mises à jour, nouvelles pages, corrections et vérifications de sécurité après la mise en ligne.", href: "/securite-site-internet-tours/" },
       { title: `Référencement de site internet ${c.at}`, text: `Agence web et SEO : pages rapides, contenus ciblés sur ${n}, données structurées et fiche Google reliée au site. Sans promesse de position.`, href: "/referencement-naturel-tours/" },
       { title: `Webdesigner ${c.at}`, text: "Un design dessiné pour votre marque, maquettes validées avec vous avant la moindre ligne de code. Pas de thème acheté." },
