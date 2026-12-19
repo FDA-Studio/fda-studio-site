@@ -1,5 +1,12 @@
+import type { Metadata } from "next";
 import Link from "next/link";
 import { LegacyRedirect } from "@/components/LegacyRedirect";
+
+// Next ajoute lui-même « noindex » sur la page 404 : on retire le « index, follow » hérité du layout pour ne garder qu’une seule balise robots.
+export const metadata: Metadata = {
+  title: "Page introuvable",
+  robots: null,
+};
 
 export default function NotFound() {
   return (
