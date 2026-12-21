@@ -2,6 +2,116 @@
 
 Le plus récent en haut.
 
+## Rapport du lundi 21 décembre 2026
+
+Source : Google Search Console, lue cette semaine par la connexion Search Console d'OpenSEO (propriété de domaine sc-domain:fdastudio.fr, lecture gratuite). Windsor.ai a refusé toutes les lectures ce matin (forfait gratuit limité à 1 compte, 6 comptes branchés). Contrôle de cohérence : la fenêtre B ci-dessous redonne exactement les chiffres de la fenêtre A du rapport du 14/12 (14 clics, 716 impressions), les deux sources sont donc comparables. Fenêtre A = 12–18/12 ; B = 05–11/12 ; C (suivi long, 28 j) = 21/11–18/12. Légende : **[mesuré]** = lu dans un outil ce jour ; **[estimé]** = calcul ou jugement. Totaux hors marque et par ville : lus directement avec un filtre sur la requête (Google n'y compte pas les requêtes rares qu'il masque).
+
+### Ça avance ?
+
+**Oui en visibilité, pas encore en clics.** Impressions 716 → 1 256 (+75 %) ; impressions hors marque 549 → 1 196 (+118 %) [mesuré]. Pour la première fois, Orléans et Le Mans apparaissent sur leurs recherches principales (« création site internet », « agence web », « agence ia orléans ») [mesuré]. Mais les clics baissent (14 → 4), dont aucun clic hors marque lisible, et aucune recherche suivie n'est en page 1 : les meilleures sont en positions 13 à 55.
+
+### 1) Recherches suivies (fenêtre C, 28 j) [mesuré]
+
+Évolution = comparaison avec le bloc du rapport du 14/12 (sa fenêtre C allait du 14/11 au 11/12). Impressions = somme des variantes avec et sans accent ; position = meilleure position moyenne lue.
+
+**Tours**
+
+| Recherche | Impressions | Clics | Position | Évolution |
+| --- | --- | --- | --- | --- |
+| agence web tours | 5 | 0 | 36 (accueil /) | stable (5 impr., position 36) |
+| agence communication tours | pas encore dans les résultats de Google | – | – | stable (absente) |
+| création site internet tours | 24 | 0 | 76 (/creation-site-internet-tours/) | en hausse (8 impr.) |
+| creation site tours | 12 | 0 | 85 (/creation-site-internet-tours/) | en hausse en impressions (6), position en baisse (74) |
+| logo tours / identité visuelle tours | 12 (« création logo tours » 9, « identité visuelle tours » 3) | 0 | 69 (/identite-visuelle-logo-tours/) | en hausse (2 impr., position 96) |
+| agence ia tours | 1 | 0 | 50 (/agence-ia-tours/) | stable |
+
+**Orléans**
+
+| Recherche | Impressions | Clics | Position | Évolution |
+| --- | --- | --- | --- | --- |
+| agence web orleans | 1 | 0 | 97 (/agence-web-orleans/) | nouvelle |
+| création site internet / creation site orleans | 14 | 0 | 55 (/creation-site-internet-orleans/) | nouvelle |
+| agence communication orleans | pas encore dans les résultats de Google (variante « agence communication print orléans » : 4 impr., position 70) | – | – | stable (absente) |
+| logo orleans | 3 (« création de logo orléans ») | 0 | 75 (/agence-communication-orleans/) | en hausse en impressions (1), position en baisse (28) |
+| agence ia orleans | 2 | 0 | 28 (/agence-ia-orleans/) | nouvelle |
+
+**Le Mans**
+
+| Recherche | Impressions | Clics | Position | Évolution |
+| --- | --- | --- | --- | --- |
+| agence web le mans | 3 | 0 | 51 (/agence-web-le-mans/) | nouvelle |
+| création site internet / creation site le mans | 14 | 0 | 53 (/creation-site-internet-le-mans/) | nouvelle |
+| agence communication le mans | 1 | 0 | 49 (/agence-communication-le-mans/) | nouvelle |
+| logo le mans | 6 (3 variantes) | 0 | 13 (« studio création logo le mans », /agence-communication-le-mans/) | en hausse (2 impr.) |
+| agence ia le mans | pas encore dans les résultats de Google | – | – | stable (absente) |
+
+Les pages « création de site » des 4 villes (en ligne le 14/12, #153) sont celles qui font entrer Orléans et Le Mans sur leurs recherches principales.
+
+### 2) Évolution A vs B [mesuré : totaux Search Console par jour]
+
+| Indicateur | B (05–11/12) | A (12–18/12) | Évolution |
+| --- | --- | --- | --- |
+| Clics | 14 | 4 | −10 [estimé] |
+| Impressions | 716 | 1 256 | +540 (+75 %) [estimé] |
+| CTR [estimé : clics ÷ impressions] | 2,0 % | 0,3 % | −1,6 pt |
+| Position moyenne [estimé : moyenne des jours pondérée par les impressions] | 52,9 | 63,4 | en baisse : les nouvelles impressions arrivent en positions 50 à 90 |
+| Impressions hors marque (requêtes sans « fda ») | 549 | 1 196 | +118 % [estimé] |
+| Clics hors marque lisibles | 2 | 0 | −2 |
+
+Les 17 et 18/12 font à eux seuls 625 impressions [mesuré]. Clics de A : 2 sur « fda studio » (accueil), 2 masqués par Google ; par page, 3 sur l'accueil et 1 sur /gaming/ [mesuré].
+
+Ville × hors marque, fenêtre A [mesuré : totaux filtrés ; positions : par requête] :
+
+| Ville | Impressions B → A | Clics A | Requêtes ≤ 3 | Requêtes ≤ 10 |
+| --- | --- | --- | --- | --- |
+| Tours | 56 → 173 | 0 | 0 | 0 (meilleure : « referencement naturel tours », 27) |
+| Orléans | 39 → 64 | 0 | 0 | 0 (meilleure : « visuels 3d pour agences immobilières orléans », 13) |
+| Le Mans | 27 → 101 | 0 | 0 | 5 (« création visuels réseaux sociaux le mans » 7, « studio graphique le mans » 7,5, « studio de création le mans » 9, « studio packaging le mans » 9, « visuels 3d pour agences immobilières le mans » 9 ; 1 à 6 impr. chacune) |
+| Sans ville | ≈427 → ≈858 [estimé : hors marque moins les 3 villes] | 0 | ≈4 [estimé, lignes requête × page] | ≈7 [estimé] |
+
+Sans ville en top 3 : « combien coûte généralement une plateforme de base de connaissances d'entreprise dotée d'ia ? » (position 2, 41 impr., 0 clic), « agence web fondettes », « web development studio », « seo » (1 impr. chacune).
+
+Pages locales, impressions en A [mesuré] : /agence-web-orleans/ oui (19) ; /agence-web-le-mans/ oui (16) ; /agence-ia-orleans/ oui (2, une première) ; /agence-ia-le-mans/ non (0).
+
+Indexation : **non mesuré** (ni Windsor ni OpenSEO ne donnent le nombre de pages indexées).
+
+### 3) Actions de la semaine
+
+Sur le site [mesuré : git sur main, 14–19/12 ; IndexNow : les 3 derniers passages sur main sont réussis, dernier le 19/12 à 18:11 UTC] :
+- Pages : création et refonte de site pour Tours, Orléans, Le Mans, Blois, prix « à partir de 490 € » (14/12, #153) ; 12 recherches « création de site web » et mots-clés sur les pages de ville et de communication (15/12, #155) ; 21 pages fusionnées en redirections 301 (18 communes sauf Fondettes, refonte Orléans, Le Mans, Blois ; plan du site 75 → 54 adresses) contre le risque « pages satellites » de Google (19/12, #162) ; réalisation réelle à Orléans (agent vocal IA pour SGBOX45) sur /agence-web-orleans/ et /agence-ia-orleans/ (19/12, #163) ; page 404 propre (#158).
+- Articles : « Recruter grâce à son site internet à Orléans » (#154), « Site internet pas cher en 2026 » (#156), « Agent IA en entreprise » (#157), « Référencement local sur Google, combien ça coûte » (#159), « Logo créé par l'IA ou par un graphiste » (#160), « Claude ou ChatGPT en entreprise » (#161).
+- Balise de vérification ChatGPT Business Hub sur l'accueil (#152) ; rapport du 14/12 (#151).
+
+Hors site [mesuré : mises à jour du Bureau du 14 au 19/12, non remesurées en ligne ce jour] :
+- Indexation demandée dans la Search Console pour les nouvelles pages et articles (9 le 14/12, puis 7 le 16/12, puis 3 le 19/12) ; IndexNow envoyé à Bing après chaque fusion.
+- Bing Places : fiche FDA Studio réimportée depuis Google le 14/12, « Publication en attente ».
+- ChatGPT Business Hub : fiche en cours (site et téléphone vérifiés), arrêtée à l'envoi des photos, rien de soumis.
+- Avis Google, annuaires, liens : aucune action ni aucun chiffre d'avis rapporté cette semaine. Crédits OpenSEO épuisés pour les recherches payantes.
+
+### 4) Problèmes détectés
+
+- Clics en baisse (14 → 4) et CTR à 0,3 % : la hausse des impressions vient de pages vues en positions 50 à 90, où personne ne clique [mesuré].
+- Les pages « prix » restent les plus vues sans clic : /ressources/prix-site-vitrine/ (252 impr., position 91) et /ressources/prix-site-e-commerce/ (118, position 88) [mesuré].
+- Les redirections du 19/12 touchent des pages qui avaient de la visibilité en A : /agence-web-olivet/ (133 impr.), /refonte-site-internet-orleans/ (9, position 30), /refonte-site-internet-le-mans/ (5, position 17) [mesuré]. Effet sur les pages de ville cibles à surveiller les deux prochaines semaines [estimé].
+- « agence ia le mans » et « agence communication tours » toujours absentes [mesuré].
+- Lecture Windsor.ai bloquée (forfait gratuit dépassé) : la routine dépend désormais d'OpenSEO pour la Search Console.
+
+### 5) Opportunités
+
+- **Titre à revoir en priorité** : la question « combien coûte généralement une plateforme de base de connaissances d'entreprise dotée d'ia ? » place /ressources/base-de-connaissances-ia-entreprise/ en **position 2** (41 impr., 0 clic) ; la page entière fait 85 impr. en position 17, 0 clic [mesuré]. Un titre et une description qui annoncent un prix ou une fourchette pourraient faire venir les premiers clics hors marque [estimé].
+- Requêtes proches du top 10 en A [mesuré] : « visuels 3d pour agences immobilières orléans » (13, 6 impr.) et « … le mans » (9, 3 impr.) sur une page « Tours » ; « charte graphique le mans » (17, 4 impr.) ; « base de connaissances interne sur mesure » (22, 5 impr.) ; « referencement naturel tours » (27, 6 impr.) ; « agence de communication blois » (27, 14 impr.).
+- Pages avec impressions et 0 clic en A [mesuré] : /ressources/prix-site-vitrine/ (252), /agence-web-olivet/ (133, redirigée), /ressources/prix-site-e-commerce/ (118), /creation-site-internet-tours/ (85), /ressources/base-de-connaissances-ia-entreprise/ (85), /creation-site-internet-blois/ (76), /agence-web-blois/ (73), /creation-site-internet-le-mans/ (63), /referencement-naturel-tours/ (61). Seule la page « base de connaissances » est assez haut pour qu'un meilleur titre change quelque chose tout de suite [estimé].
+
+### 6) Trois priorités pour la semaine
+
+1. **Liens locaux et avis pour Orléans et Le Mans** : ces villes entrent enfin dans Google mais en positions 50 à 97 ; poser des liens de sites locaux (Boosterlink avec ancres Orléans et Le Mans) vers /creation-site-internet-orleans/ et /creation-site-internet-le-mans/, et demander 3 à 5 avis Google à de vrais clients (action Antoine). Aucun avis rapporté cette semaine.
+2. **Titre et description de /ressources/base-de-connaissances-ia-entreprise/** : déjà en position 2 sur une question de prix sans aucun clic ; à confier à l'agent SEO (hors de ce rapport).
+3. **Surveiller les redirections du 19/12** : vérifier dans la Search Console que les pages cibles (/agence-web-orleans/, /creation-site-internet-orleans/, /creation-site-internet-le-mans/) récupèrent les impressions d'Olivet et des pages refonte ; et régler l'accès Windsor.ai (retirer des comptes ou garder OpenSEO comme source).
+
+### 7) Résultats commerciaux
+
+Non mesuré : la mesure des visites et des demandes de devis n'est pas branchée. Seul indicateur indirect : 4 clics Google en A, dont 2 lisibles, tous deux sur « fda studio ».
+
 ## Rapport du lundi 14 décembre 2026
 
 Source : Google Search Console via Windsor.ai (propriété https://fdastudio.fr/ uniquement : les propriétés fdaholding.fr et doorknight.games, aussi remontées par Windsor, sont exclues). Fenêtre A = 05–11/12 ; B = 28/11–04/12 ; C (suivi long, 28 j) = 14/11–11/12. Légende : **[mesuré]** = lu dans un outil ce jour ; **[estimé]** = calcul ou jugement. Les lignes « requête × page » se recoupent : leurs sommes ne sont pas égales aux totaux. Les sommes par ville sont additionnées à la main sur ces lignes (±quelques unités).
