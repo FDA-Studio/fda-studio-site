@@ -38,7 +38,7 @@ Le plus récent en haut. Une ligne par passage de l'agent, un bloc par rapport m
   visés, « hôtels complets des mois à l’avance ») ; Google Search Central, versions localisées (hreflang) ; aide Google Hotel Center, liens de
   réservation gratuits ; Service Public A18880 du 27/07/2026 (enregistrement des meublés obligatoire partout à la mise en service du téléservice
   national prévue au 4e trimestre 2026, numéro sur l’annonce). Relecture : retirés une FAQ sur l’affichage des prix (règle non sourcée) et une phrase
-  sur le programme de la semaine (page non ouverte).
+  sur le programme de la semaine (page non ouverte). PR #165 fusionnée, article en ligne (200, vérifié via un service de lecture de pages).
   Audit : 57 pages construites, un title, une meta description et un seul H1 partout (hors page d’erreur globale), liens internes de l’article
   valides, BlogPosting, BreadcrumbList et FAQPage présents ; en ligne (via un service de lecture de pages, fdastudio.fr refusé par le proxy) :
   robots.txt avec le groupe des robots IA en `Allow: /` et le sitemap, /llms.txt, /llms-full.txt et /sitemap.xml en 200 ; derniers IndexNow verts
