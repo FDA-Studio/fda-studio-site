@@ -125,7 +125,7 @@ si ce n'est pas possible, changer d'angle ou écarter le sujet.
 
 | Prio | Sujet (titre de travail) | Mot-clé principal | Statut |
 | --- | --- | --- | --- |
-| P1 | 24 Heures du Mans : préparer le site d'un hébergement ou d'un restaurant pour la clientèle internationale | site hébergement 24 Heures du Mans | à faire |
+| P1 | 24 Heures du Mans : préparer le site d'un hébergement ou d'un restaurant pour la clientèle internationale | site hébergement 24 Heures du Mans | proposé (PR #165, 2026-12-22) |
 | P1 | Aides au numérique pour les TPE de la Sarthe et des Pays de la Loire : ce qui existe en 2026 | aide numérique TPE Sarthe | à faire |
 | P2 | Garages et ateliers mécaniques de la Sarthe : ne plus perdre d'appels pendant les interventions | appels manqués garage | à faire |
 
