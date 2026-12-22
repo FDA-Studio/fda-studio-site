@@ -24,6 +24,27 @@ Le plus récent en haut. Une ligne par passage de l'agent, un bloc par rapport m
   2 articles par semaine en alternant les sujets d'intention d'achat (CRM sur mesure, fiche Google Business,
   sécuriser son site, Orléans et Le Mans) ; activer une mesure des visites et des demandes (toujours absente).
 
+- 2026-12-22 (mardi, passage planifié, tâche du Bureau) — Article local — Le Mans : « Site d’un hébergement pour les 24 Heures du Mans :
+  ce qu’il faut préparer avant juin 2027 » (slug site-hebergement-24-heures-du-mans ; mot-clé principal : site hébergement 24 Heures du Mans ;
+  ~1 400 mots hors tableau). Ville suivante de la tournée après Orléans (15/12). Anti-doublon : 21 articles existants, aucune PR ouverte,
+  aucun article sur les 24 Heures, l’hôtellerie ou les gîtes ; premier sujet `à faire` de la section Le Mans (P1). Liens : /creation-site-internet-le-mans/,
+  /agence-web-le-mans/, /agence-ia-le-mans/, /site-internet-restaurant-tours/, /ressources/referencement-local-bases-pme/, /agence-web-orleans/,
+  /agence-web-blois/, /#contact ; cite les quatre villes. Pas de lien de commune : les pages de communes ont été fusionnées en redirections 301
+  le 19/12 (#162, `src/lib/commune-pages.ts` supprimé) ; la règle « 2 ou 3 pages de communes » d’AGENT.md est donc devenue inapplicable (à mettre
+  à jour par Antoine). Sources ouvertes le 22/12 : ACO, annonce de la 95e édition (15/06/2026 : 9–13 juin 2027, 350 105 spectateurs en 2026,
+  5e manche du WEC) ; Département de la Sarthe, étude FluxVision / Sarthe Tourisme 2023 (431 967 personnes uniques, 129 216 étrangers, 66 pays,
+  un tiers d’étrangers dès le jeudi, Américains ×2, 503 252 nuitées en Sarthe dont 51 % étrangères, 8 % des nuitées de l’année, 1 étranger sur 2
+  au moins 4 jours) ; L’Informateur judiciaire du 02/06/2026 (162,1 M€ de retombées estimées en 2023, M24 ouvert fin mai 2026 et 300 000 visiteurs
+  visés, « hôtels complets des mois à l’avance ») ; Google Search Central, versions localisées (hreflang) ; aide Google Hotel Center, liens de
+  réservation gratuits ; Service Public A18880 du 27/07/2026 (enregistrement des meublés obligatoire partout à la mise en service du téléservice
+  national prévue au 4e trimestre 2026, numéro sur l’annonce). Relecture : retirés une FAQ sur l’affichage des prix (règle non sourcée) et une phrase
+  sur le programme de la semaine (page non ouverte).
+  Audit : 57 pages construites, un title, une meta description et un seul H1 partout (hors page d’erreur globale), liens internes de l’article
+  valides, BlogPosting, BreadcrumbList et FAQPage présents ; en ligne (via un service de lecture de pages, fdastudio.fr refusé par le proxy) :
+  robots.txt avec le groupe des robots IA en `Allow: /` et le sitemap, /llms.txt, /llms-full.txt et /sitemap.xml en 200 ; derniers IndexNow verts
+  (19/12, 18:11 UTC). Suggestions hors périmètre : mettre à jour AGENT.md (liens de communes) ; `docs/STUDIO.md` dit toujours « SARL FDA »
+  (le site dit SAS).
+
 - 2026-12-15 (mardi, passage planifié, tâche du Bureau) — Article local — Orléans : « Recruter grâce à son site internet : le guide
   des entreprises d’Orléans en 2026 » (slug recruter-site-internet-orleans ; mot-clé principal : recruter site internet Orléans ; ~1 475 mots
   hors tableau). Ville suivante de la tournée après Tours (08/12). Anti-doublon : 15 articles existants, aucune PR ouverte ; le premier sujet
