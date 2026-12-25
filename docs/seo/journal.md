@@ -24,6 +24,21 @@ Le plus récent en haut. Une ligne par passage de l'agent, un bloc par rapport m
   2 articles par semaine en alternant les sujets d'intention d'achat (CRM sur mesure, fiche Google Business,
   sécuriser son site, Orléans et Le Mans) ; activer une mesure des visites et des demandes (toujours absente).
 
+- 2026-12-25 (vendredi, passage planifié, tâche du Bureau) — Article généraliste « Les étapes du développement d’une application :
+  délais et préparation, de l’idée aux stores » (slug etapes-developpement-application ; mot-clé principal : étapes développement application,
+  « développer une application à Tours » en secondaire ; ~1 400 mots hors tableaux). Premier sujet P1 `à faire` du plan (Applications) ;
+  mot-clé du plan « développement application Tours » laissé à la page /developpement-application-tours/ (son premier mot-clé), l’article y renvoie.
+  Anti-doublon : 22 articles existants, aucune PR ouverte ; voisin prix-application-mobile (budget) : autre question, lié, sans reprendre ses fourchettes.
+  Liens : /developpement-application-tours/, /ressources/prix-application-mobile/, /agence-web-orleans/, /agence-web-le-mans/, /agence-web-blois/ ;
+  cite les quatre villes. Sources ouvertes le 25/12 : La Fabrique du Net, tarifs des agences d’application mobile (569 budgets, calcul du 24/12/2026 :
+  MVP en 3 à 6 semaines, application aboutie en plusieurs mois, plus d’un projet sur deux avec back-end, Google Play 25 USD une fois) ; Apple Developer
+  App Review (50 % des envois examinés en moins de 24 h, 90 % en moins de 48 h ; plus de 40 % des problèmes non résolus relèvent de la règle 2.1 ;
+  politique de confidentialité et lien de support exigés) ; Apple Developer, inscription (99 USD/an ; organisation : D-U-N-S, e-mail au nom de domaine,
+  site en ligne) ; Aide Google Play Console 14151465 (comptes personnels créés après le 13/11/2023 : test fermé de 12 testeurs pendant 14 jours,
+  examen généralement d’une semaine ou moins) ; CNIL, recommandations applications mobiles (mises à jour le 08/04/2025). Relecture : retirés deux
+  rythmes non sourcés (versions « toutes les deux ou trois semaines », « quelques heures / des jours ») ; refus Apple formulé en risque. PR #166.
+  Pas d’audit (vendredi). Suggestions hors périmètre toujours ouvertes : AGENT.md (liens de communes) ; `docs/STUDIO.md` dit « SARL FDA » (le site dit SAS).
+
 - 2026-12-22 (mardi, passage planifié, tâche du Bureau) — Article local — Le Mans : « Site d’un hébergement pour les 24 Heures du Mans :
   ce qu’il faut préparer avant juin 2027 » (slug site-hebergement-24-heures-du-mans ; mot-clé principal : site hébergement 24 Heures du Mans ;
   ~1 400 mots hors tableau). Ville suivante de la tournée après Orléans (15/12). Anti-doublon : 21 articles existants, aucune PR ouverte,
