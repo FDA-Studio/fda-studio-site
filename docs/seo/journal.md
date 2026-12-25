@@ -36,7 +36,7 @@ Le plus récent en haut. Une ligne par passage de l'agent, un bloc par rapport m
   politique de confidentialité et lien de support exigés) ; Apple Developer, inscription (99 USD/an ; organisation : D-U-N-S, e-mail au nom de domaine,
   site en ligne) ; Aide Google Play Console 14151465 (comptes personnels créés après le 13/11/2023 : test fermé de 12 testeurs pendant 14 jours,
   examen généralement d’une semaine ou moins) ; CNIL, recommandations applications mobiles (mises à jour le 08/04/2025). Relecture : retirés deux
-  rythmes non sourcés (versions « toutes les deux ou trois semaines », « quelques heures / des jours ») ; refus Apple formulé en risque. PR #166.
+  rythmes non sourcés (versions « toutes les deux ou trois semaines », « quelques heures / des jours ») ; refus Apple formulé en risque. PR #166 fusionnée, article en ligne (200, vérifié via un service de lecture de pages).
   Pas d’audit (vendredi). Suggestions hors périmètre toujours ouvertes : AGENT.md (liens de communes) ; `docs/STUDIO.md` dit « SARL FDA » (le site dit SAS).
 
 - 2026-12-22 (mardi, passage planifié, tâche du Bureau) — Article local — Le Mans : « Site d’un hébergement pour les 24 Heures du Mans :
