@@ -8,7 +8,7 @@ Source : Google Search Console, lue par la connexion Search Console d'OpenSEO (p
 
 ### Ça avance ?
 
-**Oui, lentement : la visibilité continue de monter, toujours presque sans clics.** Impressions 1 256 → 2 094 (+67 %) ; hors marque 1 196 → 2 006 (+68 %) [mesuré]. Les 14 recherches suivies présentes dans Google sont toutes en hausse ou stables, mais aucune n'est en page 1 sur 28 jours (meilleures : « logo le mans » 13, « agence ia orleans » 28, « agence web tours » 29). Clics : 2, tous deux hors marque, vers /agence-web-fondettes/ [mesuré].
+**Oui, lentement : la visibilité continue de monter, toujours presque sans clics.** Impressions 1 256 → 2 094 (+67 %) ; hors marque 1 196 → 2 006 (+68 %) [mesuré]. Les 13 recherches suivies présentes dans Google sont toutes en hausse ou stables, mais aucune n'est en page 1 sur 28 jours (meilleures : « logo le mans » 13, « agence ia orleans » 28, « agence web tours » 29). Clics : 2, tous deux hors marque, vers /agence-web-fondettes/ [mesuré].
 
 ### 1) Recherches suivies (fenêtre C, 28 j) [mesuré]
 
@@ -92,7 +92,7 @@ Hors site [mesuré : aucune mise à jour du Bureau sur les avis, Google, annuair
 ### 5) Opportunités
 
 - Requêtes proches du top 10 [mesuré, A sauf mention] : « crm tours » (14, 2 impr.) ; « visuels 3d pour agences immobilières orléans / le mans » (9 et 8) ; « charte graphique le mans » (17 sur C) ; « chartre graphique tours » (25, 4 impr.) ; « referencement naturel tours » (24, 9 impr.) ; « agence référencement naturel tours » (24,5) ; « referencement tours » (26, 10 impr.).
-- Pages avec impressions et 0 clic en A [mesuré] : /creation-site-internet-tours/ (350, position 74), /ressources/prix-site-vitrine/ (303, 94), /ressources/prix-site-e-commerce/ (203, 89), /agence-web-blois/ (192, 68), /ressources/tarif-referencement-local-google/ (141, 58 ; article du 18/12), /agence-web-olivet/ (140, redirigée), /referencement-naturel-tours/ (106, 54), /identite-visuelle-logo-tours/ (81, 71), /ressources/base-de-connaissances-ia-entreprise/ (73, 23). Seule la page « base de connaissances » est assez haut pour qu'un meilleur titre change quelque chose tout de suite [estimé].
+- Pages avec impressions et 0 clic en A [mesuré] : /creation-site-internet-tours/ (350, position 74), /ressources/prix-site-vitrine/ (303, 94), /ressources/prix-site-e-commerce/ (203, 89), /agence-web-blois/ (192, 68), /ressources/tarif-referencement-local-google/ (141, 58 ; article du 19/12), /agence-web-olivet/ (140, redirigée), /referencement-naturel-tours/ (106, 54), /identite-visuelle-logo-tours/ (81, 71), /ressources/base-de-connaissances-ia-entreprise/ (73, 23). Seule la page « base de connaissances » est assez haut pour qu'un meilleur titre change quelque chose tout de suite [estimé].
 
 ### 6) Trois priorités pour la semaine
 
