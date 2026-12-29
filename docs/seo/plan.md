@@ -133,7 +133,7 @@ si ce n'est pas possible, changer d'angle ou écarter le sujet.
 
 | Prio | Sujet (titre de travail) | Mot-clé principal | Statut |
 | --- | --- | --- | --- |
-| P1 | Gîtes et hébergements autour de Blois et Chambord : réserver en direct sur son site | réservation directe gîte Loir-et-Cher | à faire |
+| P1 | Gîtes et hébergements autour de Blois et Chambord : réserver en direct sur son site | réservation directe gîte Loir-et-Cher | proposé (2026-12-29, PR #168) |
 | P2 | Logistique et industrie autour de Blois et de Mer : un site qui aide à recruter | site recrutement entreprise Loir-et-Cher | à faire |
 | P2 | Aides au numérique pour les TPE du Loir-et-Cher : ce qui existe en 2026 | aide numérique TPE Loir-et-Cher | à faire |
 
