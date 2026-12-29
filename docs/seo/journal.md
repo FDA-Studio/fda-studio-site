@@ -24,6 +24,26 @@ Le plus récent en haut. Une ligne par passage de l'agent, un bloc par rapport m
   2 articles par semaine en alternant les sujets d'intention d'achat (CRM sur mesure, fiche Google Business,
   sécuriser son site, Orléans et Le Mans) ; activer une mesure des visites et des demandes (toujours absente).
 
+- 2026-12-29 (mardi, passage planifié, tâche du Bureau) — Article local — Blois : « Réservation directe d’un gîte en Loir-et-Cher : ce que
+  votre site doit faire, autour de Blois et Chambord » (slug reservation-directe-gite-blois-chambord ; mot-clé principal : réservation directe gîte
+  Loir-et-Cher ; ~1 450 mots hors tableaux). Ville suivante de la tournée après Le Mans (22/12) ; premier sujet `à faire` de la section Blois (P1).
+  Anti-doublon : 23 articles existants, aucune PR ouverte ; voisin site-hebergement-24-heures-du-mans (clientèle internationale de la course, Sarthe) :
+  autre question, lié. Liens : /creation-site-internet-tours/, /creation-site-internet-blois/, /agence-web-blois/, /agence-web-orleans/,
+  /agence-web-le-mans/, referencement-local-bases-pme, site-hebergement-24-heures-du-mans, /#contact ; cite les quatre villes ; pas de pages de communes
+  (fusionnées le 19/12). Sources ouvertes le 29/12 : Repères 2025 ADT Val de Loire – Loir-et-Cher / OET (PDF, avril 2026 : 6,1 M d’entrées, 3,2 M de
+  nuitées, Chambord 1 218 055, Château royal de Blois 348 439, 7 490 logements sur les plateformes, 696 835 nuits, 37 % d’occupation, offre + 5,4 %
+  et réservations + 3,5 %, Gîtes de France 115 032 nuitées − 1,5 %, 11,5 % d’étrangers, volume d’affaires + 4,14 %) ; Airbnb, frais hôtes du 13/10/2026
+  (frais uniques de 15,5 % payés par l’hôte) ; plateforme taxe de séjour du Pays des Châteaux (clients majeurs, trois périodes de déclaration) ;
+  DGE, fiches meublés de tourisme (Cerfa 14004, contravention jusqu’à 450 €) et chambres d’hôtes (Cerfa 13566, 5 chambres / 15 personnes, triple
+  affichage des prix) ; Service Public A18880 (téléservice national annoncé, numéro sur l’annonce ; date non reprise, la mise en service semble
+  reportée selon des sites non officiels). Relecture : phrase non sourcée sur une clientèle « qui réserve de plus en plus tôt » retirée. PR #168
+  fusionnée, article en ligne (200, vérifié via un service de lecture de pages, déjà listé dans /llms.txt).
+  Audit : 59 pages construites, un title, une meta description et un seul H1 partout (hors page d’erreur globale), liens internes de l’article
+  valides, BlogPosting, BreadcrumbList et FAQPage présents ; en ligne : robots.txt avec le groupe des robots IA en `Allow: /` et le sitemap,
+  /llms.txt, /llms-full.txt et /sitemap.xml en 200 ; IndexNow vert (29/12, 08:44 UTC, commit de l’article). Suggestions hors périmètre toujours
+  ouvertes : AGENT.md (liens de communes) ; `docs/STUDIO.md` dit « SARL FDA » (le site dit SAS) ; /llms.txt et les pages de création de site
+  affichent « dès 490 € », à confirmer par Antoine au regard de la règle « aucun prix public » de `docs/STUDIO.md`.
+
 - 2026-12-25 (vendredi, passage planifié, tâche du Bureau) — Article généraliste « Les étapes du développement d’une application :
   délais et préparation, de l’idée aux stores » (slug etapes-developpement-application ; mot-clé principal : étapes développement application,
   « développer une application à Tours » en secondaire ; ~1 400 mots hors tableaux). Premier sujet P1 `à faire` du plan (Applications) ;
