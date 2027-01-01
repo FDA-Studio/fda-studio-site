@@ -37,7 +37,7 @@ Le plus récent en haut. Une ligne par passage de l'agent, un bloc par rapport m
   Arcep, cadre réglementaire du cloud (mis à jour le 24/07/2026 : Data Act couvre le SaaS, frais de changement supprimés à partir du 12/01/2027,
   préavis 2 mois max., récupération 30 jours min., exemptions pour les services développés pour un seul client) ; CNIL, référentiel gestion des
   activités commerciales (prospects 3 ans, clients 3 ans après la fin de la relation, contrat de sous-traitance art. 28). Relecture : retirés des
-  délais de mise en place et une phrase sur les formules haut de gamme non sourcés. Pas d’audit (vendredi). Suggestion hors périmètre : la page
+  délais de mise en place et une phrase sur les formules haut de gamme non sourcés. PR #169 fusionnée, article en ligne (200, vérifié via un service de lecture de pages, fdastudio.fr refusé par le proxy). Pas d’audit (vendredi). Suggestion hors périmètre : la page
   /crm-sur-mesure-tours/ écrit « application iPhone » alors que `docs/STUDIO.md` demande « mobile » sur le site.
 
 - 2026-12-29 (mardi, passage planifié, tâche du Bureau) — Article local — Blois : « Réservation directe d’un gîte en Loir-et-Cher : ce que
