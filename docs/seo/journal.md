@@ -24,6 +24,22 @@ Le plus récent en haut. Une ligne par passage de l'agent, un bloc par rapport m
   2 articles par semaine en alternant les sujets d'intention d'achat (CRM sur mesure, fiche Google Business,
   sécuriser son site, Orléans et Le Mans) ; activer une mesure des visites et des demandes (toujours absente).
 
+- 2027-01-01 (vendredi, passage planifié, tâche du Bureau) — Article généraliste « CRM sur mesure ou CRM du marché : comment choisir pour
+  votre PME » (slug crm-sur-mesure-ou-crm-du-marche ; mot-clé principal : CRM sur mesure ou CRM du marché, « choisir un CRM PME » en secondaire ;
+  ~1 450 mots hors tableaux). Premier sujet P1 `à faire` du plan hors articles locaux (section CRM) ; mot-clé du plan « CRM sur mesure » précisé
+  en « CRM sur mesure ou CRM du marché » pour ne pas concurrencer la page /crm-sur-mesure-tours/ (premier mot-clé « CRM sur mesure Tours »), l’article
+  y renvoie. Anti-doublon : 24 articles existants, aucune PR ouverte, aucun article sur le CRM ; voisin automatiser-devis-relances (autre question), lié.
+  Liens : /crm-sur-mesure-tours/, /ressources/automatiser-devis-relances/, /agence-web-orleans/, /agence-web-le-mans/, /agence-web-blois/, /#creations,
+  /#contact ; cite les quatre villes ; aucun éditeur de CRM nommé. Sources ouvertes le 01/01/2027 : France Num, dossier CRM (mis à jour le 20/10/2025 :
+  offres TPE dès 12,5 € à 29 € par utilisateur et par mois, essais de 14 à 30 jours, budget total 500 €/an à 50 000 €/an selon des simulations citées,
+  « solution existante ou développée sur mesure », limites de l’open source) ; La Fabrique du Net, tarifs des projets CRM (219 budgets, calcul du
+  01/01/2027 : médiane 18 000 €, mise en place 5 000–10 000 €, intégration 15 000–25 000 €, CRM construit de zéro plus de 40 000 €, hors licences) ;
+  Arcep, cadre réglementaire du cloud (mis à jour le 24/07/2026 : Data Act couvre le SaaS, frais de changement supprimés à partir du 12/01/2027,
+  préavis 2 mois max., récupération 30 jours min., exemptions pour les services développés pour un seul client) ; CNIL, référentiel gestion des
+  activités commerciales (prospects 3 ans, clients 3 ans après la fin de la relation, contrat de sous-traitance art. 28). Relecture : retirés des
+  délais de mise en place et une phrase sur les formules haut de gamme non sourcés. Pas d’audit (vendredi). Suggestion hors périmètre : la page
+  /crm-sur-mesure-tours/ écrit « application iPhone » alors que `docs/STUDIO.md` demande « mobile » sur le site.
+
 - 2026-12-29 (mardi, passage planifié, tâche du Bureau) — Article local — Blois : « Réservation directe d’un gîte en Loir-et-Cher : ce que
   votre site doit faire, autour de Blois et Chambord » (slug reservation-directe-gite-blois-chambord ; mot-clé principal : réservation directe gîte
   Loir-et-Cher ; ~1 450 mots hors tableaux). Ville suivante de la tournée après Le Mans (22/12) ; premier sujet `à faire` de la section Blois (P1).

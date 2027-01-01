@@ -61,7 +61,7 @@ quand le sujet est déjà couvert par un article (voir AGENT.md, étape 3).
 
 | Prio | Sujet | Mot-clé principal | Statut |
 | --- | --- | --- | --- |
-| P1 | CRM sur mesure ou CRM du marché : comment choisir ? | CRM sur mesure | à faire |
+| P1 | CRM sur mesure ou CRM du marché : comment choisir ? | CRM sur mesure ou CRM du marché (« CRM sur mesure Tours » reste à la page /crm-sur-mesure-tours/) | proposé (PR à venir) |
 | P2 | Passer du tableur au CRM : la méthode sans perdre ses données | remplacer tableur CRM | à faire |
 | P2 | CRM pour artisan : ce qu'il doit faire, et ce qui est superflu | CRM artisan | à faire |
 
